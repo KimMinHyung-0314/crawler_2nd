@@ -1,47 +1,159 @@
 {
-  "crawled_at": "2026-11-29 02:55",
-  "prev_crawled_at": "2026-11-28 18:44",
+  "crawled_at": "2026-11-29 08:19",
+  "prev_crawled_at": "2026-11-29 02:55",
   "items": [
+    {
+      "title": "Show HN: I made a tiny live replica of SFO",
+      "link": "https://tinysfo.com/",
+      "is_new": true
+    },
+    {
+      "title": "PocketBase has moved off GitHub",
+      "link": "https://github.com/pocketbase/pocketbase/issues/7872",
+      "is_new": true
+    },
     {
       "title": "Audible removes download option for purchased audiobooks",
       "link": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
-      "is_new": true
+      "is_new": false
     },
     {
-      "title": "Claude Code sabotage: preliminary benchmarking",
-      "link": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
-      "is_new": true
-    },
-    {
-      "title": "Computer Disease",
+      "title": "Computer Disease (2020)",
       "link": "https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/",
+      "is_new": false
+    },
+    {
+      "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
+      "link": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+      "is_new": false
+    },
+    {
+      "title": "M 5.0 earthquake - 5 km SW of Manhattan Beach, CA",
+      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive",
       "is_new": true
     },
     {
-      "title": "Physics Breakthrough Simulator",
-      "link": "https://pages.ethanmdavidson.com/ai-physics-breakthrough",
-      "is_new": true
-    },
-    {
-      "title": "Silently degrading the model's capabilities IS sabotage",
+      "title": "Silently degrading the model's capabilities is sabotage",
       "link": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
+      "is_new": false
+    },
+    {
+      "title": "What Changes When You Upgrade from PostgreSQL 18 to 19",
+      "link": "https://rishigoomar.com/postgresql-19-what-changes-when-you-upgrade-from-18",
+      "is_new": true
+    },
+    {
+      "title": "Gmail \"Send as\" ends January 2027",
+      "link": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
+      "is_new": true
+    },
+    {
+      "title": "Language Modeling Is Compression [pdf]",
+      "link": "https://proceedings.iclr.cc/paper_files/paper/2024/file/3cbf627fa24fb6cb576e04e689b9428b-Paper-Conference.pdf",
+      "is_new": true
+    },
+    {
+      "title": "Rez Dreamcast, Its Prototypes: When Psychedelic Gaming Came to Consoles",
+      "link": "https://www.sega-dreamcast-info.com/en/rez-dreamcast-development-history-prototypes-minidv-archive",
+      "is_new": true
+    },
+    {
+      "title": "Show HN: Venndetta, daily Venn diagram puzzles about real-world data",
+      "link": "https://trost.co/venndetta/",
+      "is_new": true
+    },
+    {
+      "title": "Werner Vogels' Tech predictions for 2027 and beyond",
+      "link": "https://www.allthingsdistributed.com/2026/11/tech-predictions-for-2027-and-beyond.html",
       "is_new": true
     },
     {
       "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
       "link": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+      "is_new": false
+    },
+    {
+      "title": "Show HN: Pippin – Message your agents from any device",
+      "link": "https://pippin.chat",
       "is_new": true
+    },
+    {
+      "title": "Show HN: Archive95, an independent archive of the early web",
+      "link": "https://archive95.net/",
+      "is_new": true
+    },
+    {
+      "title": "Tilapia are multi-jawed monsters",
+      "link": "https://signoregalilei.com/2026/11/01/tilapia-are-multi-jawed-monsters/",
+      "is_new": true
+    },
+    {
+      "title": "Moratorium",
+      "link": "https://www-cs-faculty.stanford.edu/~knuth/moratorium.html",
+      "is_new": false
+    },
+    {
+      "title": "Physics Breakthrough Simulator",
+      "link": "https://pages.ethanmdavidson.com/ai-physics-breakthrough",
+      "is_new": false
     },
     {
       "title": "Farewell",
       "link": "https://github.com/p-e-w/heretic/issues/601",
+      "is_new": false
+    },
+    {
+      "title": "Rødhals Man: a life at the end of the Mesolithic world",
+      "link": "https://www.cambridge.org/core/journals/antiquity/article/rdhals-man-a-life-at-the-end-of-the-mesolithic-world/AE71AC4B4D9DE0DA61BF07CC6FC68F13",
       "is_new": true
+    },
+    {
+      "title": "Diablo II",
+      "link": "https://www.filfre.net/2026/11/diablo-ii/",
+      "is_new": false
+    },
+    {
+      "title": "Unkernel: Real Linux kernel, compiled to WebAssembly",
+      "link": "https://unkernel.dev",
+      "is_new": false
+    },
+    {
+      "title": "Connect to a livestream and make a robot toss balls",
+      "link": "https://balltoss.comma.ai/",
+      "is_new": true
+    },
+    {
+      "title": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
+      "link": "https://github.com/RiccardoSottini/AffrescoUI",
+      "is_new": false
+    },
+    {
+      "title": "Loom seamlessly combines weaving, knitting and braiding",
+      "link": "https://news.cornell.edu/stories/2026/11/loom-seamlessly-combines-weaving-knitting-and-braiding",
+      "is_new": false
+    },
+    {
+      "title": "Google's DeepCrossAttention achieves comparable model quality up to 3x faster",
+      "link": "https://research.google/blog/supercharging-transformer-residual-connections/",
+      "is_new": false
+    },
+    {
+      "title": "How Old Electromechanical Pinball Machines Work",
+      "link": "https://how-old-pinball-machines-work.mattmakai.com/",
+      "is_new": false
+    },
+    {
+      "title": "Civet: TypeScript superset that favors more types and less typing",
+      "link": "https://github.com/DanielXMoore/Civet",
+      "is_new": false
     },
     {
       "title": "Show HN: Luciole Mono – terminal font designed for legibility",
       "link": "https://scriptor-pro.github.io/luciole-mono/",
-      "is_new": true
-    },
+      "is_new": false
+    }
+  ],
+  "removed": [
     {
       "title": "10x faster than Spark on a laptop",
       "link": "https://krishiv.ai/blog/krishiv-0-2-10x-faster-than-spark",
@@ -51,41 +163,6 @@
       "title": "Essential Reading in the Age of Math 2.0",
       "link": "https://www.quantabooks.org/essential-reading-in-the-age-of-math-2-0/",
       "is_new": true
-    },
-    {
-      "title": "Unkernel: Real Linux kernel, compiled to WebAssembly",
-      "link": "https://unkernel.dev",
-      "is_new": false
-    },
-    {
-      "title": "Diablo II",
-      "link": "https://www.filfre.net/2026/11/diablo-ii/",
-      "is_new": true
-    },
-    {
-      "title": "How Old Electromechanical Pinball Machines Work",
-      "link": "https://how-old-pinball-machines-work.mattmakai.com/",
-      "is_new": true
-    },
-    {
-      "title": "Knuth: Moratorium on Error Reports",
-      "link": "https://www-cs-faculty.stanford.edu/~knuth/moratorium.html",
-      "is_new": false
-    },
-    {
-      "title": "Loom seamlessly combines weaving, knitting and braiding",
-      "link": "https://news.cornell.edu/stories/2026/11/loom-seamlessly-combines-weaving-knitting-and-braiding",
-      "is_new": false
-    },
-    {
-      "title": "Civet: TypeScript superset that favors more types and less typing",
-      "link": "https://github.com/DanielXMoore/Civet",
-      "is_new": true
-    },
-    {
-      "title": "Google's DeepCrossAttention achieves comparable model quality up to 3x faster",
-      "link": "https://research.google/blog/supercharging-transformer-residual-connections/",
-      "is_new": false
     },
     {
       "title": "IBM MVS 3.8j Community Edition (52-year old OS)",
@@ -143,115 +220,8 @@
       "is_new": false
     },
     {
-      "title": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
-      "link": "https://github.com/RiccardoSottini/AffrescoUI",
-      "is_new": true
-    },
-    {
       "title": "Swapping Jolt's sorted collections to a B+tree",
       "link": "https://yogthos.net/posts/2026-11-23-b+trees.html",
-      "is_new": true
-    }
-  ],
-  "removed": [
-    {
-      "title": "What Is the Metabolism-First Theory for the Origin of Life?",
-      "link": "https://www.quantamagazine.org/what-is-the-metabolism-first-theory-for-the-origin-of-life-20261111/",
-      "is_new": true
-    },
-    {
-      "title": "Citroën Hydraulic System",
-      "link": "https://www.citroenet.org.uk/miscellaneous/hydraulics/hydraulics-1.html",
-      "is_new": false
-    },
-    {
-      "title": "Show HN: bouncemarket – a live prediction market game for a bouncing ball",
-      "link": "https://bouncemarket.minhanhday.com/",
-      "is_new": false
-    },
-    {
-      "title": "9/UX: a Macintosh-inspired desktop for 9front",
-      "link": "https://progrium.github.io/9ux/",
-      "is_new": false
-    },
-    {
-      "title": "Tabernetes: A Kubernetes cluster whose nodes are browser tabs",
-      "link": "https://tabernet.es/",
-      "is_new": false
-    },
-    {
-      "title": "Build your own amp modeler: $78 DIY pedal kit from TONE3000",
-      "link": "https://www.guitarworld.com/gear/guitar-pedals/tone3000-daisy-audio-diy-pedal-kit",
-      "is_new": false
-    },
-    {
-      "title": "Michael Nielsen took down his book on neural nets",
-      "link": "https://neuralnetworksanddeeplearning.com/",
-      "is_new": false
-    },
-    {
-      "title": "First images of the impact of DART asteroid deflection experiment",
-      "link": "https://arstechnica.com/space/2026/11/europes-hera-mission-returns-to-the-chaotic-scene-of-a-cosmic-smashup/",
-      "is_new": false
-    },
-    {
-      "title": "FastLanes: Next-gen File Format [pdf]",
-      "link": "https://research.vu.nl/files/447013431/afroozehphdthesis%20-%2069280d90f0bfd.pdf",
-      "is_new": true
-    },
-    {
-      "title": "The Quantum Omelette Problem",
-      "link": "https://quantumfrontiers.com/2026/10/11/the-quantum-omelette-problem-how-much-energy-belongs-to-the-yolk/",
-      "is_new": true
-    },
-    {
-      "title": "Rayshader 1.0: Exit the Matrix",
-      "link": "https://www.tylermw.com/posts/rayverse/rayshader-1-0-exit-the-matrix.html",
-      "is_new": false
-    },
-    {
-      "title": "Cyberpunk Television Shows",
-      "link": "https://shellzine.net/cyberpunk-television/",
-      "is_new": true
-    },
-    {
-      "title": "Prospero: Bloat-free, native AI coding harness with ImGui",
-      "link": "https://github.com/skeeto/prospero",
-      "is_new": false
-    },
-    {
-      "title": "States sue SpaceX to stop Grok from generating child sex images, revenge porn",
-      "link": "https://www.oag.state.va.us/media-center/news-releases/jay-jones/3162-attorneys-general-jones-and-rayfield-file-suit-against-spacex-parent-company-of-x-xai-and-grok-over-creation-and-promotion-of-child-exploitation-and-non-consensual-images-on-platform",
-      "is_new": false
-    },
-    {
-      "title": "Atari Homebrew Awards Cancelled",
-      "link": "https://forums.atariage.com/topic/394894-atari-homebrew-awards-cancelled/",
-      "is_new": true
-    },
-    {
-      "title": "How WinHelp Files Work",
-      "link": "https://quin.fyi/posts/how-winhelp-files-work.html",
-      "is_new": true
-    },
-    {
-      "title": "Show HN: Analysis of Hacker News predictions since 2008",
-      "link": "https://hnpredictions.com/",
-      "is_new": false
-    },
-    {
-      "title": "Show HN: DragDropMath – Learn math by feel",
-      "link": "https://dragdropmath.com/",
-      "is_new": false
-    },
-    {
-      "title": "False computer-checked proofs",
-      "link": "https://cr.yp.to/proofs/falseccp.html",
-      "is_new": false
-    },
-    {
-      "title": "Same Streets, Different Empires: The Hidden Narrative of Map Copyright",
-      "link": "https://blogs.loc.gov/maps/2026/11/same-streets-different-empires/",
       "is_new": true
     }
   ]
