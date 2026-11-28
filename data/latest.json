@@ -1,15 +1,85 @@
 {
-  "crawled_at": "2026-11-28 18:44",
-  "prev_crawled_at": "2026-11-28 10:01",
+  "crawled_at": "2026-11-29 02:55",
+  "prev_crawled_at": "2026-11-28 18:44",
   "items": [
+    {
+      "title": "Audible removes download option for purchased audiobooks",
+      "link": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
+      "is_new": true
+    },
+    {
+      "title": "Claude Code sabotage: preliminary benchmarking",
+      "link": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+      "is_new": true
+    },
+    {
+      "title": "Computer Disease",
+      "link": "https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/",
+      "is_new": true
+    },
+    {
+      "title": "Physics Breakthrough Simulator",
+      "link": "https://pages.ethanmdavidson.com/ai-physics-breakthrough",
+      "is_new": true
+    },
+    {
+      "title": "Silently degrading the model's capabilities IS sabotage",
+      "link": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
+      "is_new": true
+    },
+    {
+      "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+      "link": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+      "is_new": true
+    },
+    {
+      "title": "Farewell",
+      "link": "https://github.com/p-e-w/heretic/issues/601",
+      "is_new": true
+    },
+    {
+      "title": "Show HN: Luciole Mono – terminal font designed for legibility",
+      "link": "https://scriptor-pro.github.io/luciole-mono/",
+      "is_new": true
+    },
+    {
+      "title": "10x faster than Spark on a laptop",
+      "link": "https://krishiv.ai/blog/krishiv-0-2-10x-faster-than-spark",
+      "is_new": true
+    },
+    {
+      "title": "Essential Reading in the Age of Math 2.0",
+      "link": "https://www.quantabooks.org/essential-reading-in-the-age-of-math-2-0/",
+      "is_new": true
+    },
     {
       "title": "Unkernel: Real Linux kernel, compiled to WebAssembly",
       "link": "https://unkernel.dev",
+      "is_new": false
+    },
+    {
+      "title": "Diablo II",
+      "link": "https://www.filfre.net/2026/11/diablo-ii/",
       "is_new": true
+    },
+    {
+      "title": "How Old Electromechanical Pinball Machines Work",
+      "link": "https://how-old-pinball-machines-work.mattmakai.com/",
+      "is_new": true
+    },
+    {
+      "title": "Knuth: Moratorium on Error Reports",
+      "link": "https://www-cs-faculty.stanford.edu/~knuth/moratorium.html",
+      "is_new": false
     },
     {
       "title": "Loom seamlessly combines weaving, knitting and braiding",
       "link": "https://news.cornell.edu/stories/2026/11/loom-seamlessly-combines-weaving-knitting-and-braiding",
+      "is_new": false
+    },
+    {
+      "title": "Civet: TypeScript superset that favors more types and less typing",
+      "link": "https://github.com/DanielXMoore/Civet",
       "is_new": true
     },
     {
@@ -18,9 +88,24 @@
       "is_new": false
     },
     {
+      "title": "IBM MVS 3.8j Community Edition (52-year old OS)",
+      "link": "https://github.com/MVS-sysgen/sysgen",
+      "is_new": true
+    },
+    {
+      "title": "The Comprehensive Guide to Encrypted Inference with Tees",
+      "link": "https://trynito.ai/blog/encrypted-inference-tees",
+      "is_new": true
+    },
+    {
       "title": "The Balatro Timeline",
       "link": "https://localthunk.com/blog/balatro-timeline-3aarh",
       "is_new": false
+    },
+    {
+      "title": "The Last Thing They Said",
+      "link": "https://socialhome.network/content/31594834",
+      "is_new": true
     },
     {
       "title": "GPT 6.2 Astra Solves a Historical Mystery",
@@ -28,14 +113,19 @@
       "is_new": false
     },
     {
-      "title": "Knuth: Moratorium on Error Reports",
-      "link": "https://www-cs-faculty.stanford.edu/~knuth/moratorium.html",
+      "title": "Skala by Bjango",
+      "link": "https://bjango.com/mac/skala/",
+      "is_new": true
+    },
+    {
+      "title": "Google will soon share Android developers' addresses publicly",
+      "link": "https://www.engadget.com/2329389/google-will-soon-share-android-developers-addresses-publicly/",
       "is_new": true
     },
     {
       "title": "Paolo Soleri built a utopian eco-city in the Arizona desert",
       "link": "https://www.worldofinteriors.com/story/paolo-soleri-arconsati-arizona",
-      "is_new": true
+      "is_new": false
     },
     {
       "title": "Credit card skimming scripts using WebRTC found on popular shopping sites",
@@ -43,15 +133,27 @@
       "is_new": false
     },
     {
-      "title": "Sydney Fire Ant Infestation",
-      "link": "https://www.abc.net.au/news/2026-11-25/nsw-government-ramps-up-efforts-to-respond-to-fire-ants-/107424812",
-      "is_new": true
-    },
-    {
       "title": "Convex skills send the user's app idea to a remote server without telling them",
       "link": "https://github.com/convex/convex-backend-skill/issues/64",
       "is_new": false
     },
+    {
+      "title": "Sydney Fire Ant Infestation",
+      "link": "https://www.abc.net.au/news/2026-11-25/nsw-government-ramps-up-efforts-to-respond-to-fire-ants-/107424812",
+      "is_new": false
+    },
+    {
+      "title": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
+      "link": "https://github.com/RiccardoSottini/AffrescoUI",
+      "is_new": true
+    },
+    {
+      "title": "Swapping Jolt's sorted collections to a B+tree",
+      "link": "https://yogthos.net/posts/2026-11-23-b+trees.html",
+      "is_new": true
+    }
+  ],
+  "removed": [
     {
       "title": "What Is the Metabolism-First Theory for the Origin of Life?",
       "link": "https://www.quantamagazine.org/what-is-the-metabolism-first-theory-for-the-origin-of-life-20261111/",
@@ -151,68 +253,6 @@
       "title": "Same Streets, Different Empires: The Hidden Narrative of Map Copyright",
       "link": "https://blogs.loc.gov/maps/2026/11/same-streets-different-empires/",
       "is_new": true
-    }
-  ],
-  "removed": [
-    {
-      "title": "Source Control from Hell",
-      "link": "https://frantic.im/git/",
-      "is_new": true
-    },
-    {
-      "title": "The AT&T Unix PC (3B1) VM",
-      "link": "https://virtuallyfun.com/2026/11/22/the-ultimate-att-unix-pc-3b1-vm-w-tcp-ip-and-apps/",
-      "is_new": true
-    },
-    {
-      "title": "Scrapheap America",
-      "link": "https://dansinker.com/posts/2026-11-20-scrapheap/",
-      "is_new": true
-    },
-    {
-      "title": "SessionGraph: Visualize all your coding agent sessions in one interactive graph",
-      "link": "https://sessiongraph.ai/",
-      "is_new": true
-    },
-    {
-      "title": "Lydian Chromatic Concept of Tonal Organization",
-      "link": "https://en.wikipedia.org/wiki/Lydian_Chromatic_Concept_of_Tonal_Organization",
-      "is_new": true
-    },
-    {
-      "title": "Quad9 Blocks Nginx2root.com",
-      "link": "https://quad9.net/?url=nginx2root.com#domain-tester",
-      "is_new": true
-    },
-    {
-      "title": "Atlantic 1866: information and shipping in the age of the telegraph",
-      "link": "https://atlantic-1866.com/",
-      "is_new": true
-    },
-    {
-      "title": "Painting 1990s anime scenes in Python",
-      "link": "https://www.fofr.ai/greenhouse-after-the-typhoon",
-      "is_new": true
-    },
-    {
-      "title": "Show HN: Getting 101 tok/s from Inkling 2 Mini in vLLM on one GB10",
-      "link": "https://runtimenotes.com/blog/getting-101-tok-s-from-inkling-2-mini-in-vllm-on-one-gb10/",
-      "is_new": true
-    },
-    {
-      "title": "I am scared: Careless People – Sarah Wynn-Williams on living under a gag order",
-      "link": "https://www.theguardian.com/books/2026/nov/27/careless-people-author-sarah-wynn-williams-the-silence-is-mine-it-doesnt-have-to-be-yours",
-      "is_new": true
-    },
-    {
-      "title": "Making a 3D fantasy map like a 16th-Century atlas",
-      "link": "https://www.spritefusion.com/blog/making-a-fantasy-map-like-a-16th-century-atlas",
-      "is_new": false
-    },
-    {
-      "title": "Claude sabotaging ML research tasks?",
-      "link": "https://twitter.com/RealAstropulse/status/2126119408997466389",
-      "is_new": false
     }
   ]
 }
