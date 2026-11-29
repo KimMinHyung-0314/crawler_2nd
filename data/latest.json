@@ -1,12 +1,159 @@
 {
-  "crawled_at": "2026-11-29 23:58",
-  "prev_crawled_at": "2026-11-29 14:25",
+  "crawled_at": "2026-11-30 07:05",
+  "prev_crawled_at": "2026-11-29 23:58",
   "items": [
+    {
+      "title": "Why I can't sell you a €1 email inbox",
+      "link": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
+      "is_new": true
+    },
+    {
+      "title": "I Fucking Hate Snaps",
+      "link": "https://ifuckinghatesnaps.com/",
+      "is_new": true
+    },
+    {
+      "title": "If you want failover to work well, use it often",
+      "link": "https://bencane.com/posts/2026-11-25-failover-often/",
+      "is_new": true
+    },
+    {
+      "title": "How the US Economy Works – an interactive map",
+      "link": "https://economy.fogpier.com/",
+      "is_new": true
+    },
+    {
+      "title": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
+      "link": "https://arxiv.org/abs/2611.27425",
+      "is_new": true
+    },
+    {
+      "title": "Software Is Dead, Dying, or on Notice",
+      "link": "https://www.codevoid.net/ruminations/2026/11/29/software-is-dead.html",
+      "is_new": true
+    },
+    {
+      "title": "Nearly 2B credentials exposed in a publicly accessible database",
+      "link": "https://www.expressvpn.com/research/2billion-credentials-exposed",
+      "is_new": true
+    },
     {
       "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
       "link": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+      "is_new": false
+    },
+    {
+      "title": "Microplastics in household dust",
+      "link": "https://idw-online.de/en/news881452",
       "is_new": true
     },
+    {
+      "title": "Underrated reasons to be thankful VI",
+      "link": "https://dynomight.net/thanks-6/",
+      "is_new": true
+    },
+    {
+      "title": "Four federal cases trace $974M in Nvidia chips and servers to China",
+      "link": "https://ailately.com/articles/chip-smuggling-route-to-china",
+      "is_new": true
+    },
+    {
+      "title": "Borland's DOS compilers, rebuilt from their own binaries",
+      "link": "https://github.com/abedegno/borland-reborn",
+      "is_new": false
+    },
+    {
+      "title": "\"This message has been on the screen for almost two hours now.\"",
+      "link": "https://unsung.aresluna.org/this-message-has-been-on-the-screen-for-almost-two-hours-now/",
+      "is_new": true
+    },
+    {
+      "title": "An exhaustive review of design tool hover areas",
+      "link": "https://tldraw.dev/blog/a-review-of-design-tool-hover-areas",
+      "is_new": false
+    },
+    {
+      "title": "Nvidia Seeded Pirated Books and Shared Them with Adobe, Authors Allege",
+      "link": "https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/",
+      "is_new": true
+    },
+    {
+      "title": "A Completely Useless Instruction?",
+      "link": "https://www.os2museum.com/wp/a-completely-useless-instruction/",
+      "is_new": true
+    },
+    {
+      "title": "The Math Behind Counter-Strike Surfing",
+      "link": "https://healeycodes.com/the-math-behind-counter-strike-surfing",
+      "is_new": false
+    },
+    {
+      "title": "Your family should have a shared two-factor authentication code",
+      "link": "https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code/",
+      "is_new": false
+    },
+    {
+      "title": "Marmot, an Alternative Go Compiler",
+      "link": "https://marmot.gaurav.zip/",
+      "is_new": true
+    },
+    {
+      "title": "Study explains why radiation-triggered failures occur in electronics",
+      "link": "https://news.ncsu.edu/2026/11/why-single-event-burnout-happens/",
+      "is_new": true
+    },
+    {
+      "title": "FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have",
+      "link": "https://arxiv.org/abs/2609.37693",
+      "is_new": false
+    },
+    {
+      "title": "Salesforce: Turning a Freescale Dev Board into a Macintosh",
+      "link": "https://bbenchoff.com/pages/Salesforce.html",
+      "is_new": true
+    },
+    {
+      "title": "Attention Kmart shoppers – music played over the store PA",
+      "link": "https://www.attentionshoppers.net/",
+      "is_new": false
+    },
+    {
+      "title": "I Like Working on Hard Problems",
+      "link": "https://riccardobusetti.me/posts/why-i-like-working-on-hard-problems",
+      "is_new": true
+    },
+    {
+      "title": "So you want to build a mainstream formally verifiable language",
+      "link": "https://danilafe.com/blog/verifiable_language/",
+      "is_new": false
+    },
+    {
+      "title": "Get a Cable Modem Go to Jail (1999)",
+      "link": "http://telecom.csail.mit.edu/judy-sammel.html",
+      "is_new": false
+    },
+    {
+      "title": "Vernor Vinge: The curse of the mummy's tomb (1992)",
+      "link": "https://akkartik.name/post/straumli",
+      "is_new": false
+    },
+    {
+      "title": "A portable SCTP userland stack",
+      "link": "https://github.com/sctplab/usrsctp",
+      "is_new": true
+    },
+    {
+      "title": "Spectral imaging through time – Elad Orbach",
+      "link": "https://eladorbach.com/writing/rolling-shutter-multispectral/",
+      "is_new": true
+    },
+    {
+      "title": "A curated selection of Arc-inspired browsers",
+      "link": "https://arclikes.com",
+      "is_new": true
+    }
+  ],
+  "removed": [
     {
       "title": "Crowdsourcing AI Agents to Solve P Equals NP",
       "link": "https://pequalnp.com/pnp",
@@ -18,48 +165,8 @@
       "is_new": true
     },
     {
-      "title": "Borland's DOS compilers, rebuilt from their own binaries",
-      "link": "https://github.com/abedegno/borland-reborn",
-      "is_new": true
-    },
-    {
       "title": "Google account banned due to Gemini usage",
       "link": "https://twitter.com/complex_maths/status/2126864616538165581",
-      "is_new": true
-    },
-    {
-      "title": "FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have",
-      "link": "https://arxiv.org/abs/2609.37693",
-      "is_new": true
-    },
-    {
-      "title": "Attention Kmart shoppers – music played over the store PA",
-      "link": "https://www.attentionshoppers.net/",
-      "is_new": false
-    },
-    {
-      "title": "Get a Cable Modem Go to Jail (1999)",
-      "link": "http://telecom.csail.mit.edu/judy-sammel.html",
-      "is_new": true
-    },
-    {
-      "title": "Vernor Vinge: The curse of the mummy's tomb (1992)",
-      "link": "https://akkartik.name/post/straumli",
-      "is_new": true
-    },
-    {
-      "title": "An exhaustive review of design tool hover areas",
-      "link": "https://tldraw.dev/blog/a-review-of-design-tool-hover-areas",
-      "is_new": true
-    },
-    {
-      "title": "So You Want to Build a Mainstream Formally Verifiable Language",
-      "link": "https://danilafe.com/blog/verifiable_language/",
-      "is_new": true
-    },
-    {
-      "title": "The Math Behind Counter-Strike Surfing",
-      "link": "https://healeycodes.com/the-math-behind-counter-strike-surfing",
       "is_new": true
     },
     {
@@ -75,11 +182,6 @@
     {
       "title": "'Enormous fear': Scientist shares arrest by ICE despite pristine paper trail",
       "link": "https://www.science.org/content/article/enormous-fear-scientist-shares-arrest-ice-despite-pristine-paper-trail",
-      "is_new": true
-    },
-    {
-      "title": "Your family should have a shared two-factor authentication code",
-      "link": "https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code/",
       "is_new": true
     },
     {
@@ -151,108 +253,6 @@
       "title": "Netflix viewers to pay BBC license fee even if they don't watch BBC",
       "link": "https://www.theguardian.com/politics/live/2026/nov/29/labour-bbc-iplayer-licence-fee-netflix-disney-amazon-prime-education-misinformation-curriculum-latest-news-updates",
       "is_new": true
-    }
-  ],
-  "removed": [
-    {
-      "title": "The importance of understanding what the fuck is going on",
-      "link": "https://blog.jsbarretto.com/post/understanding",
-      "is_new": true
-    },
-    {
-      "title": "Lua as a Query Language",
-      "link": "https://remy.wang/blog/lua-ql.html",
-      "is_new": true
-    },
-    {
-      "title": "Conductive Dyes Could Turn Hair into EEG Electrodes",
-      "link": "https://spectrum.ieee.org/hair-dye-eeg-electroencephalography",
-      "is_new": true
-    },
-    {
-      "title": "The Rise of Low Precision Floating Point",
-      "link": "https://arxiv.org/abs/2611.00301",
-      "is_new": true
-    },
-    {
-      "title": "M 5.0 earthquake - 5 km SW of Manhattan Beach, CA",
-      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive",
-      "is_new": false
-    },
-    {
-      "title": "Cryptography Incident Review Group",
-      "link": "https://cirg.org/",
-      "is_new": true
-    },
-    {
-      "title": "Show HN: Archive95, an independent archive of the early web",
-      "link": "https://archive95.net/",
-      "is_new": false
-    },
-    {
-      "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
-      "link": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
-      "is_new": false
-    },
-    {
-      "title": "Tilapia are multi-jawed monsters",
-      "link": "https://signoregalilei.com/2026/11/01/tilapia-are-multi-jawed-monsters/",
-      "is_new": false
-    },
-    {
-      "title": "Doug Lea's Malloc",
-      "link": "https://gee.cs.oswego.edu/dl/html/malloc.html",
-      "is_new": true
-    },
-    {
-      "title": "Werner Vogels' Tech predictions for 2027 and beyond",
-      "link": "https://www.allthingsdistributed.com/2026/11/tech-predictions-for-2027-and-beyond.html",
-      "is_new": false
-    },
-    {
-      "title": "What Changes When You Upgrade from PostgreSQL 18 to 19",
-      "link": "https://rishigoomar.com/postgresql-19-what-changes-when-you-upgrade-from-18",
-      "is_new": false
-    },
-    {
-      "title": "Rez Dreamcast, Its Prototypes: When Psychedelic Gaming Came to Consoles",
-      "link": "https://www.sega-dreamcast-info.com/en/rez-dreamcast-development-history-prototypes-minidv-archive",
-      "is_new": false
-    },
-    {
-      "title": "Show HN: Peat, a fork of Neon's serverless Postgres, on Postgres 18 and 19",
-      "link": "https://github.com/Zabaca/peat",
-      "is_new": true
-    },
-    {
-      "title": "A World of Maps, Folded Flat",
-      "link": "https://www.chartography.net/p/a-world-of-maps-folded-flat",
-      "is_new": true
-    },
-    {
-      "title": "Show HN: Venndetta, daily Venn diagram puzzles about real-world data",
-      "link": "https://trost.co/venndetta/",
-      "is_new": false
-    },
-    {
-      "title": "Diablo II",
-      "link": "https://www.filfre.net/2026/11/diablo-ii/",
-      "is_new": false
-    },
-    {
-      "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
-      "link": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
-      "is_new": false
-    },
-    {
-      "title": "Farewell",
-      "link": "https://github.com/p-e-w/heretic/issues/601",
-      "is_new": false
-    },
-    {
-      "title": "Physics Breakthrough Simulator",
-      "link": "https://pages.ethanmdavidson.com/ai-physics-breakthrough",
-      "is_new": false
     }
   ]
 }
