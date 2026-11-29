@@ -1,20 +1,100 @@
 {
-  "crawled_at": "2026-11-29 14:25",
-  "prev_crawled_at": "2026-11-29 08:19",
+  "crawled_at": "2026-11-29 23:58",
+  "prev_crawled_at": "2026-11-29 14:25",
   "items": [
     {
-      "title": "Attention Kmart shoppers – music played over the store PA",
-      "link": "https://www.attentionshoppers.net/",
+      "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+      "link": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
       "is_new": true
     },
     {
-      "title": "Optimizing Rustc's next trait solver",
-      "link": "https://donsz.nl/blog/optimizing-rustcs-next-trait-solver",
+      "title": "Crowdsourcing AI Agents to Solve P Equals NP",
+      "link": "https://pequalnp.com/pnp",
       "is_new": true
+    },
+    {
+      "title": "Disk Utility needs loving care and attention",
+      "link": "https://eclecticlight.co/2026/11/28/disk-utility-needs-loving-care-and-attention/",
+      "is_new": true
+    },
+    {
+      "title": "Borland's DOS compilers, rebuilt from their own binaries",
+      "link": "https://github.com/abedegno/borland-reborn",
+      "is_new": true
+    },
+    {
+      "title": "Google account banned due to Gemini usage",
+      "link": "https://twitter.com/complex_maths/status/2126864616538165581",
+      "is_new": true
+    },
+    {
+      "title": "FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have",
+      "link": "https://arxiv.org/abs/2609.37693",
+      "is_new": true
+    },
+    {
+      "title": "Attention Kmart shoppers – music played over the store PA",
+      "link": "https://www.attentionshoppers.net/",
+      "is_new": false
+    },
+    {
+      "title": "Get a Cable Modem Go to Jail (1999)",
+      "link": "http://telecom.csail.mit.edu/judy-sammel.html",
+      "is_new": true
+    },
+    {
+      "title": "Vernor Vinge: The curse of the mummy's tomb (1992)",
+      "link": "https://akkartik.name/post/straumli",
+      "is_new": true
+    },
+    {
+      "title": "An exhaustive review of design tool hover areas",
+      "link": "https://tldraw.dev/blog/a-review-of-design-tool-hover-areas",
+      "is_new": true
+    },
+    {
+      "title": "So You Want to Build a Mainstream Formally Verifiable Language",
+      "link": "https://danilafe.com/blog/verifiable_language/",
+      "is_new": true
+    },
+    {
+      "title": "The Math Behind Counter-Strike Surfing",
+      "link": "https://healeycodes.com/the-math-behind-counter-strike-surfing",
+      "is_new": true
+    },
+    {
+      "title": "The M-Vave FM-1 FM Synthesizer and the Success of Open Source",
+      "link": "https://www.hashbangcode.com/article/m-vave-fm-1-fm-synthesizer-and-success-open-source",
+      "is_new": true
+    },
+    {
+      "title": "Show HN: A free online PDF editor that runs in the browser",
+      "link": "https://pdfbop.com/",
+      "is_new": true
+    },
+    {
+      "title": "'Enormous fear': Scientist shares arrest by ICE despite pristine paper trail",
+      "link": "https://www.science.org/content/article/enormous-fear-scientist-shares-arrest-ice-despite-pristine-paper-trail",
+      "is_new": true
+    },
+    {
+      "title": "Your family should have a shared two-factor authentication code",
+      "link": "https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code/",
+      "is_new": true
+    },
+    {
+      "title": "Elephant in the Server Room: >50% of WordPress Sites Run PHP That's EOL by Jan",
+      "link": "https://adamgreenough.net/blog/wordpress-php-versions/",
+      "is_new": false
     },
     {
       "title": "PocketBase has moved off GitHub",
       "link": "https://github.com/pocketbase/pocketbase/issues/7872",
+      "is_new": false
+    },
+    {
+      "title": "Optimizing Rustc's next trait solver",
+      "link": "https://donsz.nl/blog/optimizing-rustcs-next-trait-solver",
       "is_new": false
     },
     {
@@ -23,8 +103,13 @@
       "is_new": false
     },
     {
-      "title": "The importance of understanding what the fuck is going on",
-      "link": "https://blog.jsbarretto.com/post/understanding",
+      "title": "Domes",
+      "link": "https://www.shelterpub.com/domes",
+      "is_new": true
+    },
+    {
+      "title": "Torqwave – Open-source C++20/JUCE spectral audio editor and DAW (AGPL-3.0)",
+      "link": "https://github.com/BobClawblaw/torqwave",
       "is_new": true
     },
     {
@@ -33,8 +118,8 @@
       "is_new": false
     },
     {
-      "title": "Elephant in the Server Room: >50% of WordPress Sites Run PHP That's EOL by Jan",
-      "link": "https://adamgreenough.net/blog/wordpress-php-versions/",
+      "title": "Beating Floating Point at Its Own Game: Posit Arithmetic [pdf]",
+      "link": "http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf",
       "is_new": true
     },
     {
@@ -43,19 +128,41 @@
       "is_new": false
     },
     {
+      "title": "Audible removes download option for purchased audiobooks",
+      "link": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
+      "is_new": false
+    },
+    {
       "title": "Computer Disease (2020)",
       "link": "https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/",
       "is_new": false
     },
     {
-      "title": "Lua as a Query Language",
-      "link": "https://remy.wang/blog/lua-ql.html",
+      "title": "Guitar Hero, but for Hand Bells",
+      "link": "https://dingdonghero.com",
       "is_new": true
     },
     {
-      "title": "Audible removes download option for purchased audiobooks",
-      "link": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
+      "title": "Hacker Laws",
+      "link": "https://github.com/dwmkerr/hacker-laws",
       "is_new": false
+    },
+    {
+      "title": "Netflix viewers to pay BBC license fee even if they don't watch BBC",
+      "link": "https://www.theguardian.com/politics/live/2026/nov/29/labour-bbc-iplayer-licence-fee-netflix-disney-amazon-prime-education-misinformation-curriculum-latest-news-updates",
+      "is_new": true
+    }
+  ],
+  "removed": [
+    {
+      "title": "The importance of understanding what the fuck is going on",
+      "link": "https://blog.jsbarretto.com/post/understanding",
+      "is_new": true
+    },
+    {
+      "title": "Lua as a Query Language",
+      "link": "https://remy.wang/blog/lua-ql.html",
+      "is_new": true
     },
     {
       "title": "Conductive Dyes Could Turn Hair into EEG Electrodes",
@@ -81,11 +188,6 @@
       "title": "Show HN: Archive95, an independent archive of the early web",
       "link": "https://archive95.net/",
       "is_new": false
-    },
-    {
-      "title": "Hacker Laws",
-      "link": "https://github.com/dwmkerr/hacker-laws",
-      "is_new": true
     },
     {
       "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
@@ -150,68 +252,6 @@
     {
       "title": "Physics Breakthrough Simulator",
       "link": "https://pages.ethanmdavidson.com/ai-physics-breakthrough",
-      "is_new": false
-    }
-  ],
-  "removed": [
-    {
-      "title": "Language Modeling Is Compression [pdf]",
-      "link": "https://proceedings.iclr.cc/paper_files/paper/2024/file/3cbf627fa24fb6cb576e04e689b9428b-Paper-Conference.pdf",
-      "is_new": true
-    },
-    {
-      "title": "Show HN: Pippin – Message your agents from any device",
-      "link": "https://pippin.chat",
-      "is_new": true
-    },
-    {
-      "title": "Moratorium",
-      "link": "https://www-cs-faculty.stanford.edu/~knuth/moratorium.html",
-      "is_new": false
-    },
-    {
-      "title": "Rødhals Man: a life at the end of the Mesolithic world",
-      "link": "https://www.cambridge.org/core/journals/antiquity/article/rdhals-man-a-life-at-the-end-of-the-mesolithic-world/AE71AC4B4D9DE0DA61BF07CC6FC68F13",
-      "is_new": true
-    },
-    {
-      "title": "Unkernel: Real Linux kernel, compiled to WebAssembly",
-      "link": "https://unkernel.dev",
-      "is_new": false
-    },
-    {
-      "title": "Connect to a livestream and make a robot toss balls",
-      "link": "https://balltoss.comma.ai/",
-      "is_new": true
-    },
-    {
-      "title": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
-      "link": "https://github.com/RiccardoSottini/AffrescoUI",
-      "is_new": false
-    },
-    {
-      "title": "Loom seamlessly combines weaving, knitting and braiding",
-      "link": "https://news.cornell.edu/stories/2026/11/loom-seamlessly-combines-weaving-knitting-and-braiding",
-      "is_new": false
-    },
-    {
-      "title": "Google's DeepCrossAttention achieves comparable model quality up to 3x faster",
-      "link": "https://research.google/blog/supercharging-transformer-residual-connections/",
-      "is_new": false
-    },
-    {
-      "title": "How Old Electromechanical Pinball Machines Work",
-      "link": "https://how-old-pinball-machines-work.mattmakai.com/",
-      "is_new": false
-    },
-    {
-      "title": "Civet: TypeScript superset that favors more types and less typing",
-      "link": "https://github.com/DanielXMoore/Civet",
-      "is_new": false
-    },
-    {
-      "title": "Show HN: Luciole Mono – terminal font designed for legibility",
-      "link": "https://scriptor-pro.github.io/luciole-mono/",
       "is_new": false
     }
   ]
