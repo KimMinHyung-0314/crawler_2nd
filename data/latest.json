@@ -1,35 +1,40 @@
 {
-  "crawled_at": "2026-11-29 08:19",
-  "prev_crawled_at": "2026-11-29 02:55",
+  "crawled_at": "2026-11-29 14:25",
+  "prev_crawled_at": "2026-11-29 08:19",
   "items": [
     {
-      "title": "Show HN: I made a tiny live replica of SFO",
-      "link": "https://tinysfo.com/",
+      "title": "Attention Kmart shoppers – music played over the store PA",
+      "link": "https://www.attentionshoppers.net/",
+      "is_new": true
+    },
+    {
+      "title": "Optimizing Rustc's next trait solver",
+      "link": "https://donsz.nl/blog/optimizing-rustcs-next-trait-solver",
       "is_new": true
     },
     {
       "title": "PocketBase has moved off GitHub",
       "link": "https://github.com/pocketbase/pocketbase/issues/7872",
+      "is_new": false
+    },
+    {
+      "title": "Show HN: I made a tiny live replica of SFO",
+      "link": "https://tinysfo.com/",
+      "is_new": false
+    },
+    {
+      "title": "The importance of understanding what the fuck is going on",
+      "link": "https://blog.jsbarretto.com/post/understanding",
       "is_new": true
     },
     {
-      "title": "Audible removes download option for purchased audiobooks",
-      "link": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
+      "title": "Gmail \"Send as\" ends January 2027",
+      "link": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
       "is_new": false
     },
     {
-      "title": "Computer Disease (2020)",
-      "link": "https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/",
-      "is_new": false
-    },
-    {
-      "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
-      "link": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
-      "is_new": false
-    },
-    {
-      "title": "M 5.0 earthquake - 5 km SW of Manhattan Beach, CA",
-      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive",
+      "title": "Elephant in the Server Room: >50% of WordPress Sites Run PHP That's EOL by Jan",
+      "link": "https://adamgreenough.net/blog/wordpress-php-versions/",
       "is_new": true
     },
     {
@@ -38,33 +43,48 @@
       "is_new": false
     },
     {
-      "title": "What Changes When You Upgrade from PostgreSQL 18 to 19",
-      "link": "https://rishigoomar.com/postgresql-19-what-changes-when-you-upgrade-from-18",
+      "title": "Computer Disease (2020)",
+      "link": "https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/",
+      "is_new": false
+    },
+    {
+      "title": "Lua as a Query Language",
+      "link": "https://remy.wang/blog/lua-ql.html",
       "is_new": true
     },
     {
-      "title": "Gmail \"Send as\" ends January 2027",
-      "link": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
+      "title": "Audible removes download option for purchased audiobooks",
+      "link": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
+      "is_new": false
+    },
+    {
+      "title": "Conductive Dyes Could Turn Hair into EEG Electrodes",
+      "link": "https://spectrum.ieee.org/hair-dye-eeg-electroencephalography",
       "is_new": true
     },
     {
-      "title": "Language Modeling Is Compression [pdf]",
-      "link": "https://proceedings.iclr.cc/paper_files/paper/2024/file/3cbf627fa24fb6cb576e04e689b9428b-Paper-Conference.pdf",
+      "title": "The Rise of Low Precision Floating Point",
+      "link": "https://arxiv.org/abs/2611.00301",
       "is_new": true
     },
     {
-      "title": "Rez Dreamcast, Its Prototypes: When Psychedelic Gaming Came to Consoles",
-      "link": "https://www.sega-dreamcast-info.com/en/rez-dreamcast-development-history-prototypes-minidv-archive",
+      "title": "M 5.0 earthquake - 5 km SW of Manhattan Beach, CA",
+      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive",
+      "is_new": false
+    },
+    {
+      "title": "Cryptography Incident Review Group",
+      "link": "https://cirg.org/",
       "is_new": true
     },
     {
-      "title": "Show HN: Venndetta, daily Venn diagram puzzles about real-world data",
-      "link": "https://trost.co/venndetta/",
-      "is_new": true
+      "title": "Show HN: Archive95, an independent archive of the early web",
+      "link": "https://archive95.net/",
+      "is_new": false
     },
     {
-      "title": "Werner Vogels' Tech predictions for 2027 and beyond",
-      "link": "https://www.allthingsdistributed.com/2026/11/tech-predictions-for-2027-and-beyond.html",
+      "title": "Hacker Laws",
+      "link": "https://github.com/dwmkerr/hacker-laws",
       "is_new": true
     },
     {
@@ -73,28 +93,53 @@
       "is_new": false
     },
     {
-      "title": "Show HN: Pippin – Message your agents from any device",
-      "link": "https://pippin.chat",
-      "is_new": true
-    },
-    {
-      "title": "Show HN: Archive95, an independent archive of the early web",
-      "link": "https://archive95.net/",
-      "is_new": true
-    },
-    {
       "title": "Tilapia are multi-jawed monsters",
       "link": "https://signoregalilei.com/2026/11/01/tilapia-are-multi-jawed-monsters/",
-      "is_new": true
-    },
-    {
-      "title": "Moratorium",
-      "link": "https://www-cs-faculty.stanford.edu/~knuth/moratorium.html",
       "is_new": false
     },
     {
-      "title": "Physics Breakthrough Simulator",
-      "link": "https://pages.ethanmdavidson.com/ai-physics-breakthrough",
+      "title": "Doug Lea's Malloc",
+      "link": "https://gee.cs.oswego.edu/dl/html/malloc.html",
+      "is_new": true
+    },
+    {
+      "title": "Werner Vogels' Tech predictions for 2027 and beyond",
+      "link": "https://www.allthingsdistributed.com/2026/11/tech-predictions-for-2027-and-beyond.html",
+      "is_new": false
+    },
+    {
+      "title": "What Changes When You Upgrade from PostgreSQL 18 to 19",
+      "link": "https://rishigoomar.com/postgresql-19-what-changes-when-you-upgrade-from-18",
+      "is_new": false
+    },
+    {
+      "title": "Rez Dreamcast, Its Prototypes: When Psychedelic Gaming Came to Consoles",
+      "link": "https://www.sega-dreamcast-info.com/en/rez-dreamcast-development-history-prototypes-minidv-archive",
+      "is_new": false
+    },
+    {
+      "title": "Show HN: Peat, a fork of Neon's serverless Postgres, on Postgres 18 and 19",
+      "link": "https://github.com/Zabaca/peat",
+      "is_new": true
+    },
+    {
+      "title": "A World of Maps, Folded Flat",
+      "link": "https://www.chartography.net/p/a-world-of-maps-folded-flat",
+      "is_new": true
+    },
+    {
+      "title": "Show HN: Venndetta, daily Venn diagram puzzles about real-world data",
+      "link": "https://trost.co/venndetta/",
+      "is_new": false
+    },
+    {
+      "title": "Diablo II",
+      "link": "https://www.filfre.net/2026/11/diablo-ii/",
+      "is_new": false
+    },
+    {
+      "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
+      "link": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
       "is_new": false
     },
     {
@@ -103,14 +148,31 @@
       "is_new": false
     },
     {
-      "title": "Rødhals Man: a life at the end of the Mesolithic world",
-      "link": "https://www.cambridge.org/core/journals/antiquity/article/rdhals-man-a-life-at-the-end-of-the-mesolithic-world/AE71AC4B4D9DE0DA61BF07CC6FC68F13",
+      "title": "Physics Breakthrough Simulator",
+      "link": "https://pages.ethanmdavidson.com/ai-physics-breakthrough",
+      "is_new": false
+    }
+  ],
+  "removed": [
+    {
+      "title": "Language Modeling Is Compression [pdf]",
+      "link": "https://proceedings.iclr.cc/paper_files/paper/2024/file/3cbf627fa24fb6cb576e04e689b9428b-Paper-Conference.pdf",
       "is_new": true
     },
     {
-      "title": "Diablo II",
-      "link": "https://www.filfre.net/2026/11/diablo-ii/",
+      "title": "Show HN: Pippin – Message your agents from any device",
+      "link": "https://pippin.chat",
+      "is_new": true
+    },
+    {
+      "title": "Moratorium",
+      "link": "https://www-cs-faculty.stanford.edu/~knuth/moratorium.html",
       "is_new": false
+    },
+    {
+      "title": "Rødhals Man: a life at the end of the Mesolithic world",
+      "link": "https://www.cambridge.org/core/journals/antiquity/article/rdhals-man-a-life-at-the-end-of-the-mesolithic-world/AE71AC4B4D9DE0DA61BF07CC6FC68F13",
+      "is_new": true
     },
     {
       "title": "Unkernel: Real Linux kernel, compiled to WebAssembly",
@@ -151,78 +213,6 @@
       "title": "Show HN: Luciole Mono – terminal font designed for legibility",
       "link": "https://scriptor-pro.github.io/luciole-mono/",
       "is_new": false
-    }
-  ],
-  "removed": [
-    {
-      "title": "10x faster than Spark on a laptop",
-      "link": "https://krishiv.ai/blog/krishiv-0-2-10x-faster-than-spark",
-      "is_new": true
-    },
-    {
-      "title": "Essential Reading in the Age of Math 2.0",
-      "link": "https://www.quantabooks.org/essential-reading-in-the-age-of-math-2-0/",
-      "is_new": true
-    },
-    {
-      "title": "IBM MVS 3.8j Community Edition (52-year old OS)",
-      "link": "https://github.com/MVS-sysgen/sysgen",
-      "is_new": true
-    },
-    {
-      "title": "The Comprehensive Guide to Encrypted Inference with Tees",
-      "link": "https://trynito.ai/blog/encrypted-inference-tees",
-      "is_new": true
-    },
-    {
-      "title": "The Balatro Timeline",
-      "link": "https://localthunk.com/blog/balatro-timeline-3aarh",
-      "is_new": false
-    },
-    {
-      "title": "The Last Thing They Said",
-      "link": "https://socialhome.network/content/31594834",
-      "is_new": true
-    },
-    {
-      "title": "GPT 6.2 Astra Solves a Historical Mystery",
-      "link": "https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical",
-      "is_new": false
-    },
-    {
-      "title": "Skala by Bjango",
-      "link": "https://bjango.com/mac/skala/",
-      "is_new": true
-    },
-    {
-      "title": "Google will soon share Android developers' addresses publicly",
-      "link": "https://www.engadget.com/2329389/google-will-soon-share-android-developers-addresses-publicly/",
-      "is_new": true
-    },
-    {
-      "title": "Paolo Soleri built a utopian eco-city in the Arizona desert",
-      "link": "https://www.worldofinteriors.com/story/paolo-soleri-arconsati-arizona",
-      "is_new": false
-    },
-    {
-      "title": "Credit card skimming scripts using WebRTC found on popular shopping sites",
-      "link": "https://www.infohawk.com/news/2026-11-27-black-friday-webrtc-skimmer",
-      "is_new": false
-    },
-    {
-      "title": "Convex skills send the user's app idea to a remote server without telling them",
-      "link": "https://github.com/convex/convex-backend-skill/issues/64",
-      "is_new": false
-    },
-    {
-      "title": "Sydney Fire Ant Infestation",
-      "link": "https://www.abc.net.au/news/2026-11-25/nsw-government-ramps-up-efforts-to-respond-to-fire-ants-/107424812",
-      "is_new": false
-    },
-    {
-      "title": "Swapping Jolt's sorted collections to a B+tree",
-      "link": "https://yogthos.net/posts/2026-11-23-b+trees.html",
-      "is_new": true
     }
   ]
 }
