@@ -1,60 +1,120 @@
 {
-  "crawled_at": "2026-11-30 07:05",
-  "prev_crawled_at": "2026-11-29 23:58",
+  "crawled_at": "2026-11-30 12:55",
+  "prev_crawled_at": "2026-11-30 07:05",
   "items": [
     {
-      "title": "Why I can't sell you a €1 email inbox",
-      "link": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
+      "title": "Claude and I found a dwarf planet candidate",
+      "link": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
       "is_new": true
     },
     {
-      "title": "I Fucking Hate Snaps",
-      "link": "https://ifuckinghatesnaps.com/",
+      "title": "Post-Quantum Encryption Adoption",
+      "link": "https://radar.cloudflare.com/post-quantum",
+      "is_new": true
+    },
+    {
+      "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
+      "link": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
       "is_new": true
     },
     {
       "title": "If you want failover to work well, use it often",
       "link": "https://bencane.com/posts/2026-11-25-failover-often/",
+      "is_new": false
+    },
+    {
+      "title": "Cyanobacterium can adapt to simulated Martian conditions",
+      "link": "https://bioengineer.org/simulated-martian-conditions-reshape-cyanobacterial-growth-and-lipid-metabolism-for-space-missions/",
       "is_new": true
     },
     {
-      "title": "How the US Economy Works – an interactive map",
-      "link": "https://economy.fogpier.com/",
+      "title": "Researchers make AI text generation up to 7.5x faster without changing output",
+      "link": "https://arxiv.org/abs/2611.33896",
+      "is_new": true
+    },
+    {
+      "title": "Self-hosted software development factory",
+      "link": "https://kudmitry.com/articles/self-hosted-software-development-factory/",
+      "is_new": true
+    },
+    {
+      "title": "Banned from Google?",
+      "link": "https://bannedfromgoogle.com/",
+      "is_new": true
+    },
+    {
+      "title": "How to Brew Solar Powered Coffee",
+      "link": "https://solar.lowtechmagazine.com/2025/11/how-to-brew-solar-powered-coffee/",
       "is_new": true
     },
     {
       "title": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
       "link": "https://arxiv.org/abs/2611.27425",
-      "is_new": true
-    },
-    {
-      "title": "Software Is Dead, Dying, or on Notice",
-      "link": "https://www.codevoid.net/ruminations/2026/11/29/software-is-dead.html",
-      "is_new": true
+      "is_new": false
     },
     {
       "title": "Nearly 2B credentials exposed in a publicly accessible database",
       "link": "https://www.expressvpn.com/research/2billion-credentials-exposed",
+      "is_new": false
+    },
+    {
+      "title": "Mass Destruction of Weapons",
+      "link": "https://computer.rip/2026-11-22-mass-destruction-of-weapons.html",
       "is_new": true
     },
     {
-      "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
-      "link": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+      "title": "So, I rewrote my game in C3",
+      "link": "https://www.madrigalgames.com/blog/so-i-rewrote-my-game-in-c3/",
+      "is_new": true
+    },
+    {
+      "title": "Lessons from Charlie Munger's Harvard School Commencement Speech",
+      "link": "https://www.umr.io/blog/charlie-munger-harvard-speech",
+      "is_new": true
+    },
+    {
+      "title": "Why I can't sell you a €1 email inbox",
+      "link": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
       "is_new": false
     },
     {
       "title": "Microplastics in household dust",
       "link": "https://idw-online.de/en/news881452",
+      "is_new": false
+    },
+    {
+      "title": "Ozempic indirectly boosts fertility, causing surprise pregnancies",
+      "link": "https://health.clevelandclinic.org/ozempic-babies",
       "is_new": true
     },
     {
       "title": "Underrated reasons to be thankful VI",
       "link": "https://dynomight.net/thanks-6/",
+      "is_new": false
+    },
+    {
+      "title": "Nvidia reportedly cuts gaming GPU supply by another 20-30% for Q4",
+      "link": "https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4",
       "is_new": true
     },
     {
-      "title": "Four federal cases trace $974M in Nvidia chips and servers to China",
-      "link": "https://ailately.com/articles/chip-smuggling-route-to-china",
+      "title": "\"This message has been on the screen for almost two hours now.\"",
+      "link": "https://unsung.aresluna.org/this-message-has-been-on-the-screen-for-almost-two-hours-now/",
+      "is_new": false
+    },
+    {
+      "title": "Porting Old Llamasoft Games to iOS",
+      "link": "https://blog.gingerbeardman.com/2026/11/29/porting-old-llamasoft-games-to-ios/",
+      "is_new": true
+    },
+    {
+      "title": "The End of Robot Learning and the Last Research Agenda",
+      "link": "https://vedder.io/misc/end_of_robot_learning.html",
+      "is_new": true
+    },
+    {
+      "title": "Happy 60th Birthday to PDP-10, running ITS and Zork",
+      "link": "https://hyperties.org/machine/games/zork/",
       "is_new": true
     },
     {
@@ -63,8 +123,18 @@
       "is_new": false
     },
     {
-      "title": "\"This message has been on the screen for almost two hours now.\"",
-      "link": "https://unsung.aresluna.org/this-message-has-been-on-the-screen-for-almost-two-hours-now/",
+      "title": "The Math Behind Counter-Strike Surfing",
+      "link": "https://healeycodes.com/the-math-behind-counter-strike-surfing",
+      "is_new": false
+    },
+    {
+      "title": "Four federal cases trace $974M in Nvidia chips and servers to China",
+      "link": "https://ailately.com/articles/chip-smuggling-route-to-china",
+      "is_new": false
+    },
+    {
+      "title": "Rumours about AI lab cracking RSA-2048",
+      "link": "https://tickernews.co/elon-musks-rumours-about-ai-lab-cracking-rsa-2048-remain-unproven/",
       "is_new": true
     },
     {
@@ -73,19 +143,41 @@
       "is_new": false
     },
     {
+      "title": "A Completely Useless Instruction?",
+      "link": "https://www.os2museum.com/wp/a-completely-useless-instruction/",
+      "is_new": false
+    },
+    {
+      "title": "Increased Capacity Amplifies Direction",
+      "link": "https://oak.ninja/blog/2026/11/29/increased-capacity-amplifies-direction.html",
+      "is_new": true
+    }
+  ],
+  "removed": [
+    {
+      "title": "I Fucking Hate Snaps",
+      "link": "https://ifuckinghatesnaps.com/",
+      "is_new": true
+    },
+    {
+      "title": "How the US Economy Works – an interactive map",
+      "link": "https://economy.fogpier.com/",
+      "is_new": true
+    },
+    {
+      "title": "Software Is Dead, Dying, or on Notice",
+      "link": "https://www.codevoid.net/ruminations/2026/11/29/software-is-dead.html",
+      "is_new": true
+    },
+    {
+      "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+      "link": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+      "is_new": false
+    },
+    {
       "title": "Nvidia Seeded Pirated Books and Shared Them with Adobe, Authors Allege",
       "link": "https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/",
       "is_new": true
-    },
-    {
-      "title": "A Completely Useless Instruction?",
-      "link": "https://www.os2museum.com/wp/a-completely-useless-instruction/",
-      "is_new": true
-    },
-    {
-      "title": "The Math Behind Counter-Strike Surfing",
-      "link": "https://healeycodes.com/the-math-behind-counter-strike-surfing",
-      "is_new": false
     },
     {
       "title": "Your family should have a shared two-factor authentication code",
@@ -150,108 +242,6 @@
     {
       "title": "A curated selection of Arc-inspired browsers",
       "link": "https://arclikes.com",
-      "is_new": true
-    }
-  ],
-  "removed": [
-    {
-      "title": "Crowdsourcing AI Agents to Solve P Equals NP",
-      "link": "https://pequalnp.com/pnp",
-      "is_new": true
-    },
-    {
-      "title": "Disk Utility needs loving care and attention",
-      "link": "https://eclecticlight.co/2026/11/28/disk-utility-needs-loving-care-and-attention/",
-      "is_new": true
-    },
-    {
-      "title": "Google account banned due to Gemini usage",
-      "link": "https://twitter.com/complex_maths/status/2126864616538165581",
-      "is_new": true
-    },
-    {
-      "title": "The M-Vave FM-1 FM Synthesizer and the Success of Open Source",
-      "link": "https://www.hashbangcode.com/article/m-vave-fm-1-fm-synthesizer-and-success-open-source",
-      "is_new": true
-    },
-    {
-      "title": "Show HN: A free online PDF editor that runs in the browser",
-      "link": "https://pdfbop.com/",
-      "is_new": true
-    },
-    {
-      "title": "'Enormous fear': Scientist shares arrest by ICE despite pristine paper trail",
-      "link": "https://www.science.org/content/article/enormous-fear-scientist-shares-arrest-ice-despite-pristine-paper-trail",
-      "is_new": true
-    },
-    {
-      "title": "Elephant in the Server Room: >50% of WordPress Sites Run PHP That's EOL by Jan",
-      "link": "https://adamgreenough.net/blog/wordpress-php-versions/",
-      "is_new": false
-    },
-    {
-      "title": "PocketBase has moved off GitHub",
-      "link": "https://github.com/pocketbase/pocketbase/issues/7872",
-      "is_new": false
-    },
-    {
-      "title": "Optimizing Rustc's next trait solver",
-      "link": "https://donsz.nl/blog/optimizing-rustcs-next-trait-solver",
-      "is_new": false
-    },
-    {
-      "title": "Show HN: I made a tiny live replica of SFO",
-      "link": "https://tinysfo.com/",
-      "is_new": false
-    },
-    {
-      "title": "Domes",
-      "link": "https://www.shelterpub.com/domes",
-      "is_new": true
-    },
-    {
-      "title": "Torqwave – Open-source C++20/JUCE spectral audio editor and DAW (AGPL-3.0)",
-      "link": "https://github.com/BobClawblaw/torqwave",
-      "is_new": true
-    },
-    {
-      "title": "Gmail \"Send as\" ends January 2027",
-      "link": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
-      "is_new": false
-    },
-    {
-      "title": "Beating Floating Point at Its Own Game: Posit Arithmetic [pdf]",
-      "link": "http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf",
-      "is_new": true
-    },
-    {
-      "title": "Silently degrading the model's capabilities is sabotage",
-      "link": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
-      "is_new": false
-    },
-    {
-      "title": "Audible removes download option for purchased audiobooks",
-      "link": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
-      "is_new": false
-    },
-    {
-      "title": "Computer Disease (2020)",
-      "link": "https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/",
-      "is_new": false
-    },
-    {
-      "title": "Guitar Hero, but for Hand Bells",
-      "link": "https://dingdonghero.com",
-      "is_new": true
-    },
-    {
-      "title": "Hacker Laws",
-      "link": "https://github.com/dwmkerr/hacker-laws",
-      "is_new": false
-    },
-    {
-      "title": "Netflix viewers to pay BBC license fee even if they don't watch BBC",
-      "link": "https://www.theguardian.com/politics/live/2026/nov/29/labour-bbc-iplayer-licence-fee-netflix-disney-amazon-prime-education-misinformation-curriculum-latest-news-updates",
       "is_new": true
     }
   ]
