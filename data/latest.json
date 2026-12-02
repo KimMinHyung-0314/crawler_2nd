@@ -1,7 +1,159 @@
 {
-  "crawled_at": "2026-12-01 14:28",
-  "prev_crawled_at": "2026-11-30 23:53",
+  "crawled_at": "2026-12-02 10:05",
+  "prev_crawled_at": "2026-12-01 14:28",
   "items": [
+    {
+      "title": "Warren Buffett has died",
+      "link": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
+      "is_new": true
+    },
+    {
+      "title": "Amazon Ergo: A fast, cost-effective open-weights model",
+      "link": "https://www.aboutamazon.com/amazon-ergo",
+      "is_new": true
+    },
+    {
+      "title": "Advent of Code 2026",
+      "link": "https://adventofcode.com/",
+      "is_new": true
+    },
+    {
+      "title": "Bacteria linked to inflammatory bowel disease identified with help from gamers",
+      "link": "https://today.ucsd.edu/story/bacteria-linked-to-inflammatory-bowel-disease-identified-with-help-from-millions-of-gamers",
+      "is_new": true
+    },
+    {
+      "title": "Ty 1.0: Fast Python type checker and language server",
+      "link": "https://astral.sh/blog/ty-1.0",
+      "is_new": true
+    },
+    {
+      "title": "So you just bought a $450M Leonardo da Vinci painting. Now what? (2017)",
+      "link": "https://news.artnet.com/market/so-you-just-bought-a-450-million-da-vinci-now-what-1156268",
+      "is_new": true
+    },
+    {
+      "title": "ATProto's private data protocol is now in beta",
+      "link": "https://atproto.com/blog/the-spaces-public-beta-is-now-live",
+      "is_new": true
+    },
+    {
+      "title": "Michael Levin's \"Platonic Space Hypothesis\" aims to explain emergent behavior",
+      "link": "https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/",
+      "is_new": true
+    },
+    {
+      "title": "Caveling-2-Mini (post-trained/fine-tuned Inkling-2-Mini)",
+      "link": "https://caveman.so/news/introducing-caveling-2-mini",
+      "is_new": true
+    },
+    {
+      "title": "Z2RAM Claims SRAM Memory Speeds at Much Greater Density",
+      "link": "https://spectrum.ieee.org/sram-memory-z2ram",
+      "is_new": true
+    },
+    {
+      "title": "The cost of a story, and how it’s gone since we removed the paywall",
+      "link": "https://www.sltrib.com/annual-report-2026/",
+      "is_new": true
+    },
+    {
+      "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+      "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+      "is_new": true
+    },
+    {
+      "title": "Cryptopocalypse",
+      "link": "https://www.argmin.net/p/cryptopocalypse",
+      "is_new": true
+    },
+    {
+      "title": "TCP/IP over the air with LinHT",
+      "link": "https://m17project.org/2026/11/27/tcp-ip-over-the-air-with-linht/",
+      "is_new": true
+    },
+    {
+      "title": "GTA 6 and the weaponization of copyright",
+      "link": "https://blog.dera.page/posts/gta-6-weaponization-of-copyright/",
+      "is_new": true
+    },
+    {
+      "title": "Micromorts – visualizing your chances of dying doing everyday activities",
+      "link": "https://hugo0.com/micromorts",
+      "is_new": true
+    },
+    {
+      "title": "Unnatural Maths",
+      "link": "https://www.lrb.co.uk/blog/2026/december/unnatural-maths",
+      "is_new": true
+    },
+    {
+      "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
+      "link": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
+      "is_new": true
+    },
+    {
+      "title": "Amazon S3 now supports reading parts of multipart uploads in progress",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-supports-reading-parts-multipart-uploads/",
+      "is_new": true
+    },
+    {
+      "title": "Michael Caine has died",
+      "link": "https://deadline.com/2026/12/michael-caine-dead-2-1237237066/",
+      "is_new": true
+    },
+    {
+      "title": "The invention of the supermarket",
+      "link": "https://www.worksinprogress.news/p/the-invention-of-the-supermarket",
+      "is_new": true
+    },
+    {
+      "title": "The cost of misdiagnosing a performance problem",
+      "link": "https://www.modernleader.is/p/the-cost-of-misdiagnosing-a-performance-problem",
+      "is_new": true
+    },
+    {
+      "title": "Jovial J73 Compiler",
+      "link": "https://github.com/Zaneham/jovial-compiler",
+      "is_new": true
+    },
+    {
+      "title": "Goals don't work. Rely on your values",
+      "link": "https://adam.ci/train/goals-do-not-work/",
+      "is_new": true
+    },
+    {
+      "title": "Cause of FAA systems failure that grounded flights identified, L3Harris says",
+      "link": "https://www.local3news.com/regional-national/cause-of-faa-systems-failure-that-grounded-flights-nationwide-identified-contractor-says/article_194bc6e5-67cd-57e0-9cf9-ee66f381e067.html",
+      "is_new": true
+    },
+    {
+      "title": "How Neo4j built a graph database in 20 years and 10 weeks",
+      "link": "https://gdb-engines.com/blog/how-neo4j-built-a-graph-database/",
+      "is_new": true
+    },
+    {
+      "title": "Baggins End",
+      "link": "https://www.bagginsend.net/",
+      "is_new": true
+    },
+    {
+      "title": "Roald Dahl's contribution to neurosurgery: the Wade-Dahl-Till shunt",
+      "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3029661/",
+      "is_new": true
+    },
+    {
+      "title": "C++ needs to catch up",
+      "link": "https://www.vinniefalco.com/p/c-needs-to-catch-up-and-fast",
+      "is_new": true
+    },
+    {
+      "title": "Coalescing small writes on object storage",
+      "link": "https://s2.dev/blog/segment-packing",
+      "is_new": true
+    }
+  ],
+  "removed": [
     {
       "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
       "link": "https://cirg.org/statements/1/",
@@ -151,143 +303,6 @@
       "title": "FujiKit – Open-source Fujifilm X-series protocol spec, Swift SDK, and CLI",
       "link": "https://github.com/maam00/fujikit",
       "is_new": true
-    }
-  ],
-  "removed": [
-    {
-      "title": "I built an LLM where Gemini 4 wrote the initial weights as code (97% of bytes)",
-      "link": "https://weights-as-code.pages.dev/",
-      "is_new": true
-    },
-    {
-      "title": "AlexNot is a pure-symbolic ARC-AGI-1/2 solver",
-      "link": "https://ncase.me/alexnot-paper/AlexNot2026.pdf",
-      "is_new": true
-    },
-    {
-      "title": "People report Claude sabotages any ML-related projects/tasks",
-      "link": "https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/",
-      "is_new": true
-    },
-    {
-      "title": "Ask HN: Apple suspended my dev account 69 days ago and no human will respond",
-      "link": "https://news.ycombinator.com/item?id=50697631",
-      "is_new": true
-    },
-    {
-      "title": "Open-source, GPU-first EM simulation and automated meshing for KiCad",
-      "link": "https://github.com/0xSufi/fieldforge",
-      "is_new": true
-    },
-    {
-      "title": "Zen of Palm (2003) [pdf]",
-      "link": "https://aresluna.org/ui-style-guides/Palm%20OS/Zen%20of%20Palm%20(2003).pdf",
-      "is_new": true
-    },
-    {
-      "title": "Sudoku's Hidden Rule",
-      "link": "https://cyrusjavan.com/posts/solving-with-uniqueness/",
-      "is_new": true
-    },
-    {
-      "title": "Ready Soldier One: Video Game Incentives and Law of Armed Conflict Compliance",
-      "link": "https://lieber.westpoint.edu/ready-soldier-one-video-game-incentives-law-armed-conflict-compliance/",
-      "is_new": true
-    },
-    {
-      "title": "The state of Rust allocators in 2026: stabilised",
-      "link": "https://cetra3.github.io/blog/state-of-allocators-2026-finally-stabilised/",
-      "is_new": true
-    },
-    {
-      "title": "Post-quantum encryption adoption",
-      "link": "https://radar.cloudflare.com/post-quantum",
-      "is_new": false
-    },
-    {
-      "title": "Claude and I found a dwarf planet candidate",
-      "link": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
-      "is_new": false
-    },
-    {
-      "title": "Universal 3D nanoscale assembly with DNA polycubes",
-      "link": "https://www.science.org/doi/10.1126/scirobotics.aeh7974",
-      "is_new": true
-    },
-    {
-      "title": "Letter to a Junior Technical Writer",
-      "link": "https://passo.uno/letter-to-a-junior-tech-writer/",
-      "is_new": true
-    },
-    {
-      "title": "If you want failover to work well, use it often",
-      "link": "https://bencane.com/posts/2026-11-25-failover-often/",
-      "is_new": false
-    },
-    {
-      "title": "Show HN: gh-stats – one self-hostable SVG card for a GitHub profile README",
-      "link": "https://gh-stats.com/",
-      "is_new": true
-    },
-    {
-      "title": "Self-hosted software development factory",
-      "link": "https://kudmitry.com/articles/self-hosted-software-development-factory/",
-      "is_new": false
-    },
-    {
-      "title": "Cloth Simulation with XBPD",
-      "link": "https://ricar.do/2026/11/26/cloth-sim.html",
-      "is_new": true
-    },
-    {
-      "title": "Show HN: Symphony – sandboxed coding agents you manage like tickets",
-      "link": "https://symphony.stavros.io",
-      "is_new": true
-    },
-    {
-      "title": "Emulator for Symbolics XL-1200 Lisp machine",
-      "link": "https://unya.github.io/xl1200-emu/",
-      "is_new": true
-    },
-    {
-      "title": "Valve's Proton 11.0-3 Brings 15 More Games to Linux",
-      "link": "https://www.linuxjournal.com/content/valves-proton-110-3-brings-15-more-games-linux-better-vr-controller-and-graphics-support",
-      "is_new": true
-    },
-    {
-      "title": "Nearly 2B credentials exposed in a publicly accessible database",
-      "link": "https://www.expressvpn.com/research/2billion-credentials-exposed",
-      "is_new": false
-    },
-    {
-      "title": "Cyanobacterium can adapt to simulated Martian conditions",
-      "link": "https://bioengineer.org/simulated-martian-conditions-reshape-cyanobacterial-growth-and-lipid-metabolism-for-space-missions/",
-      "is_new": false
-    },
-    {
-      "title": "Banned from Google?",
-      "link": "https://bannedfromgoogle.com/",
-      "is_new": false
-    },
-    {
-      "title": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
-      "link": "https://arxiv.org/abs/2611.27425",
-      "is_new": false
-    },
-    {
-      "title": "So, how fast is numerical computation in Lean?",
-      "link": "https://robertboy18.github.io/TorchLean-Verified-Examples/week-09-floatlib-benchmarks/",
-      "is_new": true
-    },
-    {
-      "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
-      "link": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
-      "is_new": false
-    },
-    {
-      "title": "Ozempic indirectly boosts fertility, causing surprise pregnancies",
-      "link": "https://health.clevelandclinic.org/ozempic-babies",
-      "is_new": false
     }
   ]
 }
