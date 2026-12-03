@@ -1,7 +1,159 @@
 {
-  "crawled_at": "2026-12-03 08:48",
-  "prev_crawled_at": "2026-12-02 10:05",
+  "crawled_at": "2026-12-04 08:33",
+  "prev_crawled_at": "2026-12-03 08:48",
   "items": [
+    {
+      "title": "Prelude 9B open European model",
+      "link": "https://openeurollm.eu/blog/prelude-announcement",
+      "is_new": true
+    },
+    {
+      "title": "NixOS 26.11",
+      "link": "https://nixos.org/blog/announcements/2026/nixos-2611/",
+      "is_new": true
+    },
+    {
+      "title": "macOS 27.3: New \"Accessibility\" Permission Warning Is Beyond Ridiculous",
+      "link": "https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous/",
+      "is_new": true
+    },
+    {
+      "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
+      "link": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
+      "is_new": true
+    },
+    {
+      "title": "How Far Behind Are Open-Weight Models?",
+      "link": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+      "is_new": true
+    },
+    {
+      "title": "Rex is now available to everyone",
+      "link": "https://www.superlogical.com/updates/rex-available-to-everyone",
+      "is_new": true
+    },
+    {
+      "title": "Post-quantum key exchange in Tailscale v1.106",
+      "link": "https://tailscale.com/blog/pqc-key-exchange",
+      "is_new": true
+    },
+    {
+      "title": "Laravel for COBOL",
+      "link": "https://github.com/pihedy/laravel-cobol",
+      "is_new": true
+    },
+    {
+      "title": "How to hard-fork to save most funds in a quantum emergency (2024)",
+      "link": "https://ethresear.ch/t/how-to-hard-fork-to-save-most-users-funds-in-a-quantum-emergency/18901",
+      "is_new": true
+    },
+    {
+      "title": "Cloudflare will be fully post-quantum in 2027",
+      "link": "https://blog.cloudflare.com/project-quantum-leap/",
+      "is_new": true
+    },
+    {
+      "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
+      "link": "https://github.com/MiniMax-AI/MiniMax-M4",
+      "is_new": true
+    },
+    {
+      "title": "Man Hooks Up His 1994 Jeep Cherokee to ChatGPT",
+      "link": "https://www.thedrive.com/news/man-hooks-up-his-1994-jeep-cherokee-to-chatgpt-and-the-results-are-astounding",
+      "is_new": true
+    },
+    {
+      "title": "Fingerprinting Chess Players by Their Move Timings",
+      "link": "https://healeycodes.com/fingerprinting-chess-players-by-their-move-timings",
+      "is_new": true
+    },
+    {
+      "title": "Flux 3.1 Image",
+      "link": "https://bfl.ai/blog/flux-3-1",
+      "is_new": true
+    },
+    {
+      "title": "Redmond WA Police secretly implemented AI mass surveillance",
+      "link": "https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance/",
+      "is_new": true
+    },
+    {
+      "title": "Steller's sea cow: First historical extinction of a marine mammal at human hands",
+      "link": "https://www.nhm.ac.uk/discover/stellers-sea-cow-first-historical-extinction-of-marine-mammal-at-human-hands.html",
+      "is_new": true
+    },
+    {
+      "title": "Launching S3 Wormhole",
+      "link": "https://www.daemonology.net/blog/2026-12-02-Launching-S3-Wormhole.html",
+      "is_new": true
+    },
+    {
+      "title": "Video-rate wavefront capture and replay: toward holographic telepresence",
+      "link": "https://www.oejournal.org/oea/article/doi/10.29026/oea.2026.260001",
+      "is_new": true
+    },
+    {
+      "title": "Jensen Huang Bombs in the Senate",
+      "link": "https://www.politico.com/news/2026/12/03/jensen-huang-senate-testimony-01192031",
+      "is_new": true
+    },
+    {
+      "title": "Show HN: ArchLang – floor plans as code, compiled to SVG/DXF/PDF",
+      "link": "https://playground.archlang.uk/",
+      "is_new": true
+    },
+    {
+      "title": "All software sucks (2007)",
+      "link": "https://harmful.cat-v.org/software/",
+      "is_new": true
+    },
+    {
+      "title": "Honeypots that hack the hacking agent back",
+      "link": "https://github.com/NebuSec/ArtexPot",
+      "is_new": true
+    },
+    {
+      "title": "Mistral Crash Dynamics, aka Crashtral",
+      "link": "https://mistral.ai/news/mistral-crash-dynamics/",
+      "is_new": true
+    },
+    {
+      "title": "What Could Object Pascal Look Like in 2030?",
+      "link": "https://blogs.remobjects.com/2026/12/02/a-vision-for-pascal-2030-at-ekon/",
+      "is_new": true
+    },
+    {
+      "title": "Show HN: Nixorium – NixOS fleet management, in daily use in my school's labs",
+      "link": "https://github.com/giovantenne/nixorium",
+      "is_new": true
+    },
+    {
+      "title": "This Lady Is Hitting Every Shop in NYC (2024)",
+      "link": "https://annekadet.substack.com/p/locavore",
+      "is_new": true
+    },
+    {
+      "title": "Show HN: ArkType 3.0 – Set-theoretic precompiled TS validator",
+      "link": "https://arktype.io/docs/blog/3.0",
+      "is_new": true
+    },
+    {
+      "title": "Critical 21-year-old Linux flaw lets hackers bypass firewall rules",
+      "link": "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/",
+      "is_new": true
+    },
+    {
+      "title": "Show HN: misa77 – Up to 3x faster decompression than zstd, with better ratios",
+      "link": "https://github.com/welcome-to-the-sunny-side/misa77/tree/main",
+      "is_new": true
+    },
+    {
+      "title": "How I Stopped Dreading 9000-Line PRs and Remain the Engineer",
+      "link": "https://technology.doximity.com/articles/how-i-stopped-dreading-9000-line-prs-and-remain-the-engineer",
+      "is_new": true
+    }
+  ],
+  "removed": [
     {
       "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
       "link": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
@@ -150,158 +302,6 @@
     {
       "title": "Autostep (YC P26) Is Hiring – AI/Software Engineering Contractor",
       "link": "https://jobs.dover.com/autostep/6464a6d6-7483-4496-83c3-4e373e7b9244",
-      "is_new": true
-    }
-  ],
-  "removed": [
-    {
-      "title": "Warren Buffett has died",
-      "link": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
-      "is_new": true
-    },
-    {
-      "title": "Amazon Ergo: A fast, cost-effective open-weights model",
-      "link": "https://www.aboutamazon.com/amazon-ergo",
-      "is_new": true
-    },
-    {
-      "title": "Advent of Code 2026",
-      "link": "https://adventofcode.com/",
-      "is_new": true
-    },
-    {
-      "title": "Bacteria linked to inflammatory bowel disease identified with help from gamers",
-      "link": "https://today.ucsd.edu/story/bacteria-linked-to-inflammatory-bowel-disease-identified-with-help-from-millions-of-gamers",
-      "is_new": true
-    },
-    {
-      "title": "Ty 1.0: Fast Python type checker and language server",
-      "link": "https://astral.sh/blog/ty-1.0",
-      "is_new": true
-    },
-    {
-      "title": "So you just bought a $450M Leonardo da Vinci painting. Now what? (2017)",
-      "link": "https://news.artnet.com/market/so-you-just-bought-a-450-million-da-vinci-now-what-1156268",
-      "is_new": true
-    },
-    {
-      "title": "ATProto's private data protocol is now in beta",
-      "link": "https://atproto.com/blog/the-spaces-public-beta-is-now-live",
-      "is_new": true
-    },
-    {
-      "title": "Michael Levin's \"Platonic Space Hypothesis\" aims to explain emergent behavior",
-      "link": "https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/",
-      "is_new": true
-    },
-    {
-      "title": "Caveling-2-Mini (post-trained/fine-tuned Inkling-2-Mini)",
-      "link": "https://caveman.so/news/introducing-caveling-2-mini",
-      "is_new": true
-    },
-    {
-      "title": "Z2RAM Claims SRAM Memory Speeds at Much Greater Density",
-      "link": "https://spectrum.ieee.org/sram-memory-z2ram",
-      "is_new": true
-    },
-    {
-      "title": "The cost of a story, and how it’s gone since we removed the paywall",
-      "link": "https://www.sltrib.com/annual-report-2026/",
-      "is_new": true
-    },
-    {
-      "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
-      "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
-      "is_new": true
-    },
-    {
-      "title": "Cryptopocalypse",
-      "link": "https://www.argmin.net/p/cryptopocalypse",
-      "is_new": true
-    },
-    {
-      "title": "TCP/IP over the air with LinHT",
-      "link": "https://m17project.org/2026/11/27/tcp-ip-over-the-air-with-linht/",
-      "is_new": true
-    },
-    {
-      "title": "GTA 6 and the weaponization of copyright",
-      "link": "https://blog.dera.page/posts/gta-6-weaponization-of-copyright/",
-      "is_new": true
-    },
-    {
-      "title": "Micromorts – visualizing your chances of dying doing everyday activities",
-      "link": "https://hugo0.com/micromorts",
-      "is_new": true
-    },
-    {
-      "title": "Unnatural Maths",
-      "link": "https://www.lrb.co.uk/blog/2026/december/unnatural-maths",
-      "is_new": true
-    },
-    {
-      "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
-      "link": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
-      "is_new": true
-    },
-    {
-      "title": "Amazon S3 now supports reading parts of multipart uploads in progress",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-supports-reading-parts-multipart-uploads/",
-      "is_new": true
-    },
-    {
-      "title": "Michael Caine has died",
-      "link": "https://deadline.com/2026/12/michael-caine-dead-2-1237237066/",
-      "is_new": true
-    },
-    {
-      "title": "The invention of the supermarket",
-      "link": "https://www.worksinprogress.news/p/the-invention-of-the-supermarket",
-      "is_new": true
-    },
-    {
-      "title": "The cost of misdiagnosing a performance problem",
-      "link": "https://www.modernleader.is/p/the-cost-of-misdiagnosing-a-performance-problem",
-      "is_new": true
-    },
-    {
-      "title": "Jovial J73 Compiler",
-      "link": "https://github.com/Zaneham/jovial-compiler",
-      "is_new": true
-    },
-    {
-      "title": "Goals don't work. Rely on your values",
-      "link": "https://adam.ci/train/goals-do-not-work/",
-      "is_new": true
-    },
-    {
-      "title": "Cause of FAA systems failure that grounded flights identified, L3Harris says",
-      "link": "https://www.local3news.com/regional-national/cause-of-faa-systems-failure-that-grounded-flights-nationwide-identified-contractor-says/article_194bc6e5-67cd-57e0-9cf9-ee66f381e067.html",
-      "is_new": true
-    },
-    {
-      "title": "How Neo4j built a graph database in 20 years and 10 weeks",
-      "link": "https://gdb-engines.com/blog/how-neo4j-built-a-graph-database/",
-      "is_new": true
-    },
-    {
-      "title": "Baggins End",
-      "link": "https://www.bagginsend.net/",
-      "is_new": true
-    },
-    {
-      "title": "Roald Dahl's contribution to neurosurgery: the Wade-Dahl-Till shunt",
-      "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3029661/",
-      "is_new": true
-    },
-    {
-      "title": "C++ needs to catch up",
-      "link": "https://www.vinniefalco.com/p/c-needs-to-catch-up-and-fast",
-      "is_new": true
-    },
-    {
-      "title": "Coalescing small writes on object storage",
-      "link": "https://s2.dev/blog/segment-packing",
       "is_new": true
     }
   ]
