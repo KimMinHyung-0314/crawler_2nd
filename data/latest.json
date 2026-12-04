@@ -1,27 +1,159 @@
 {
-  "crawled_at": "2026-12-04 21:48",
-  "prev_crawled_at": "2026-12-04 08:33",
+  "crawled_at": "2026-12-05 06:20",
+  "prev_crawled_at": "2026-12-04 21:48",
   "items": [
     {
-      "title": "How I almost found the eMudhra d=4 Private Key",
-      "link": "https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html",
+      "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+      "link": "https://an.dywa.ng/ecc.html",
+      "is_new": true
+    },
+    {
+      "title": "Claude still falls for old jailbreak exploits",
+      "link": "https://spectrum.ieee.org/anthropic-ipo-security",
+      "is_new": true
+    },
+    {
+      "title": "Rare books destroyed in truck crash, upending Oakland man's future",
+      "link": "https://oaklandside.org/2026/11/25/pratum-rare-books-big-rig-crash-wuum/",
+      "is_new": true
+    },
+    {
+      "title": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
+      "link": "https://cleanyour.tv",
+      "is_new": true
+    },
+    {
+      "title": "Into which trinitarian heresy hath ye fallen?",
+      "link": "https://blesswrong.com",
+      "is_new": true
+    },
+    {
+      "title": "Our next chapter: Thunderbird Technologies Corporation",
+      "link": "https://blog.thunderbird.net/2026/12/our-next-chapter-thunderbird-technologies-corporation/",
+      "is_new": true
+    },
+    {
+      "title": "Measuring model capabilities for pacing the frontier",
+      "link": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+      "is_new": true
+    },
+    {
+      "title": "C64 3D first person game written in assembly by an LLM",
+      "link": "https://github.com/needlestack/lest-c64",
+      "is_new": true
+    },
+    {
+      "title": "Darling: Steam, WebKit and the Road to Mac OS 9",
+      "link": "https://blog.darlinghq.org/2026/12/03/steam-webkit-and-the-road-to-mac-os-9/",
+      "is_new": true
+    },
+    {
+      "title": "Open Source Volumetric Capture",
+      "link": "https://ritmps.github.io/chumps/",
+      "is_new": true
+    },
+    {
+      "title": "Icewind Dale",
+      "link": "https://www.filfre.net/2026/12/icewind-dale/",
+      "is_new": true
+    },
+    {
+      "title": "I pen plotted secp256k1 (Bitcoin's elliptic curve)",
+      "link": "https://harmonique.one/posts/i-pen-plotted-secp256k1-bitcoin-s-elliptic-curve",
+      "is_new": true
+    },
+    {
+      "title": "Intellectual Debt After Generative AI",
+      "link": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+      "is_new": false
+    },
+    {
+      "title": "Wax: A User-Friendly Syntax for WebAssembly",
+      "link": "https://tarides.com/blog/2026-11-26-wax/",
       "is_new": true
     },
     {
       "title": "An OS with no threads: The Actor Model",
       "link": "https://www.timdbg.com/posts/dbgos-actor-model/",
+      "is_new": false
+    },
+    {
+      "title": "Got PQC?",
+      "link": "https://www.gotpqc.com",
       "is_new": true
     },
     {
-      "title": "Avoiding embarrassment is getting expensive",
-      "link": "https://tornikeo.com/avoiding-embarrassment/",
+      "title": "The spectrum between coding and vibe coding",
+      "link": "https://dmitryfrank.com/articles/ai_for_coding_in_2026",
+      "is_new": true
+    },
+    {
+      "title": "Rust is being rewritten in C#",
+      "link": "https://rust.facepunch.com/news/skin-deep#RustEngine",
+      "is_new": true
+    },
+    {
+      "title": "Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX",
+      "link": "https://github.com/weavon/weavon",
+      "is_new": true
+    },
+    {
+      "title": "Hafenbaron – an economic simulation in the style of 'Ports of Call'",
+      "link": "https://amiga-news.de/en/news/AN-2026-12-00023-EN.html",
+      "is_new": true
+    },
+    {
+      "title": "Who Is Accountable for the Acts of AI Systems?",
+      "link": "https://www.harvardmagazine.com/ai/ai-legal-responsibility",
+      "is_new": true
+    },
+    {
+      "title": "Acute Effects of Fasting on Cognitive Performance: A Systematic Review",
+      "link": "https://psycnet.apa.org/fulltext/2026-76741-001.html",
+      "is_new": true
+    },
+    {
+      "title": "HN Jobs Trends",
+      "link": "https://hnjobs.mathieularose.com/",
+      "is_new": true
+    },
+    {
+      "title": "How I almost found the eMudhra d=4 Private Key",
+      "link": "https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html",
+      "is_new": false
+    },
+    {
+      "title": "US banks are sharing Social Security numbers with advertising giants Reddit, X",
+      "link": "https://www.melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit/",
+      "is_new": true
+    },
+    {
+      "title": "Show HN: Plastic disk force chain simulator",
+      "link": "https://forcechains.jkool.dev/",
       "is_new": true
     },
     {
       "title": "Keeping HTTPS Connections Safe in Chrome",
       "link": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
+      "is_new": false
+    },
+    {
+      "title": "OpenAI solved a huge problem in computer science and didn't even notice",
+      "link": "https://aitechnews.digital/story/openai-solved-a-huge-problem-in-computer-science-and-didn-t-even-notice-e79d819d6915/",
       "is_new": true
     },
+    {
+      "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+      "link": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
+      "is_new": true
+    },
+    {
+      "title": "Avoiding embarrassment is getting expensive",
+      "link": "https://tornikeo.com/avoiding-embarrassment/",
+      "is_new": false
+    }
+  ],
+  "removed": [
     {
       "title": "How far behind are open-weight models?",
       "link": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
@@ -36,11 +168,6 @@
       "title": "Rex is now available to everyone",
       "link": "https://www.superlogical.com/updates/rex-available-to-everyone",
       "is_new": false
-    },
-    {
-      "title": "Intellectual Debt After Generative AI",
-      "link": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
-      "is_new": true
     },
     {
       "title": "Memtest86+ v9.10 adds NUMA support for multi-socket servers",
@@ -151,68 +278,6 @@
       "title": "Show HN: ArchLang – floor plans as code, compiled to SVG/DXF/PDF",
       "link": "https://playground.archlang.uk/",
       "is_new": false
-    }
-  ],
-  "removed": [
-    {
-      "title": "NixOS 26.11",
-      "link": "https://nixos.org/blog/announcements/2026/nixos-2611/",
-      "is_new": true
-    },
-    {
-      "title": "Redmond WA Police secretly implemented AI mass surveillance",
-      "link": "https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance/",
-      "is_new": true
-    },
-    {
-      "title": "Video-rate wavefront capture and replay: toward holographic telepresence",
-      "link": "https://www.oejournal.org/oea/article/doi/10.29026/oea.2026.260001",
-      "is_new": true
-    },
-    {
-      "title": "All software sucks (2007)",
-      "link": "https://harmful.cat-v.org/software/",
-      "is_new": true
-    },
-    {
-      "title": "Mistral Crash Dynamics, aka Crashtral",
-      "link": "https://mistral.ai/news/mistral-crash-dynamics/",
-      "is_new": true
-    },
-    {
-      "title": "What Could Object Pascal Look Like in 2030?",
-      "link": "https://blogs.remobjects.com/2026/12/02/a-vision-for-pascal-2030-at-ekon/",
-      "is_new": true
-    },
-    {
-      "title": "Show HN: Nixorium – NixOS fleet management, in daily use in my school's labs",
-      "link": "https://github.com/giovantenne/nixorium",
-      "is_new": true
-    },
-    {
-      "title": "This Lady Is Hitting Every Shop in NYC (2024)",
-      "link": "https://annekadet.substack.com/p/locavore",
-      "is_new": true
-    },
-    {
-      "title": "Show HN: ArkType 3.0 – Set-theoretic precompiled TS validator",
-      "link": "https://arktype.io/docs/blog/3.0",
-      "is_new": true
-    },
-    {
-      "title": "Critical 21-year-old Linux flaw lets hackers bypass firewall rules",
-      "link": "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/",
-      "is_new": true
-    },
-    {
-      "title": "Show HN: misa77 – Up to 3x faster decompression than zstd, with better ratios",
-      "link": "https://github.com/welcome-to-the-sunny-side/misa77/tree/main",
-      "is_new": true
-    },
-    {
-      "title": "How I Stopped Dreading 9000-Line PRs and Remain the Engineer",
-      "link": "https://technology.doximity.com/articles/how-i-stopped-dreading-9000-line-prs-and-remain-the-engineer",
-      "is_new": true
     }
   ]
 }
