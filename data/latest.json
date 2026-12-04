@@ -1,75 +1,162 @@
 {
-  "crawled_at": "2026-12-04 08:33",
-  "prev_crawled_at": "2026-12-03 08:48",
+  "crawled_at": "2026-12-04 21:48",
+  "prev_crawled_at": "2026-12-04 08:33",
   "items": [
     {
-      "title": "Prelude 9B open European model",
-      "link": "https://openeurollm.eu/blog/prelude-announcement",
+      "title": "How I almost found the eMudhra d=4 Private Key",
+      "link": "https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html",
       "is_new": true
     },
     {
-      "title": "NixOS 26.11",
-      "link": "https://nixos.org/blog/announcements/2026/nixos-2611/",
+      "title": "An OS with no threads: The Actor Model",
+      "link": "https://www.timdbg.com/posts/dbgos-actor-model/",
       "is_new": true
     },
     {
-      "title": "macOS 27.3: New \"Accessibility\" Permission Warning Is Beyond Ridiculous",
-      "link": "https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous/",
+      "title": "Avoiding embarrassment is getting expensive",
+      "link": "https://tornikeo.com/avoiding-embarrassment/",
       "is_new": true
     },
     {
-      "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
-      "link": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
+      "title": "Keeping HTTPS Connections Safe in Chrome",
+      "link": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
       "is_new": true
     },
     {
-      "title": "How Far Behind Are Open-Weight Models?",
+      "title": "How far behind are open-weight models?",
       "link": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+      "is_new": false
+    },
+    {
+      "title": "I quit big tech to build with AI",
+      "link": "https://drawsolve.com/blog/building-with-ai",
       "is_new": true
     },
     {
       "title": "Rex is now available to everyone",
       "link": "https://www.superlogical.com/updates/rex-available-to-everyone",
+      "is_new": false
+    },
+    {
+      "title": "Intellectual Debt After Generative AI",
+      "link": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+      "is_new": true
+    },
+    {
+      "title": "Memtest86+ v9.10 adds NUMA support for multi-socket servers",
+      "link": "https://github.com/memtest86plus/memtest86plus/releases/tag/v9.10",
+      "is_new": true
+    },
+    {
+      "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
+      "link": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
+      "is_new": false
+    },
+    {
+      "title": "Cloudflare will be fully post-quantum in 2027",
+      "link": "https://blog.cloudflare.com/project-quantum-leap/",
+      "is_new": false
+    },
+    {
+      "title": "Future of Software Is Open Source",
+      "link": "https://bexx.io/post/future-of-software-is-open-source/",
+      "is_new": true
+    },
+    {
+      "title": "Qwen4-35B-A3B",
+      "link": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "is_new": true
     },
     {
       "title": "Post-quantum key exchange in Tailscale v1.106",
       "link": "https://tailscale.com/blog/pqc-key-exchange",
-      "is_new": true
-    },
-    {
-      "title": "Laravel for COBOL",
-      "link": "https://github.com/pihedy/laravel-cobol",
-      "is_new": true
-    },
-    {
-      "title": "How to hard-fork to save most funds in a quantum emergency (2024)",
-      "link": "https://ethresear.ch/t/how-to-hard-fork-to-save-most-users-funds-in-a-quantum-emergency/18901",
-      "is_new": true
-    },
-    {
-      "title": "Cloudflare will be fully post-quantum in 2027",
-      "link": "https://blog.cloudflare.com/project-quantum-leap/",
-      "is_new": true
+      "is_new": false
     },
     {
       "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
       "link": "https://github.com/MiniMax-AI/MiniMax-M4",
+      "is_new": false
+    },
+    {
+      "title": "Laravel for COBOL",
+      "link": "https://github.com/pihedy/laravel-cobol",
+      "is_new": false
+    },
+    {
+      "title": "Am I a developer or just a good Googler? (2013)",
+      "link": "https://www.hanselman.com/blog/am-i-really-a-developer-or-just-a-good-googler",
       "is_new": true
     },
     {
-      "title": "Man Hooks Up His 1994 Jeep Cherokee to ChatGPT",
-      "link": "https://www.thedrive.com/news/man-hooks-up-his-1994-jeep-cherokee-to-chatgpt-and-the-results-are-astounding",
+      "title": "Plain Text Accounting",
+      "link": "https://plaintextaccounting.org/",
       "is_new": true
+    },
+    {
+      "title": "Prelude 9B open European model",
+      "link": "https://openeurollm.eu/blog/prelude-announcement",
+      "is_new": false
+    },
+    {
+      "title": "Man hooks up his 1994 Jeep Cherokee to ChatGPT",
+      "link": "https://www.thedrive.com/news/man-hooks-up-his-1994-jeep-cherokee-to-chatgpt-and-the-results-are-astounding",
+      "is_new": false
+    },
+    {
+      "title": "Launching S3 Wormhole",
+      "link": "https://www.daemonology.net/blog/2026-12-02-Launching-S3-Wormhole.html",
+      "is_new": false
+    },
+    {
+      "title": "How to hard-fork to save most funds in a quantum emergency (2024)",
+      "link": "https://ethresear.ch/t/how-to-hard-fork-to-save-most-users-funds-in-a-quantum-emergency/18901",
+      "is_new": false
     },
     {
       "title": "Fingerprinting Chess Players by Their Move Timings",
       "link": "https://healeycodes.com/fingerprinting-chess-players-by-their-move-timings",
-      "is_new": true
+      "is_new": false
     },
     {
       "title": "Flux 3.1 Image",
       "link": "https://bfl.ai/blog/flux-3-1",
+      "is_new": false
+    },
+    {
+      "title": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
+      "link": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
+      "is_new": true
+    },
+    {
+      "title": "Honeypots that hack the hacking agent back",
+      "link": "https://github.com/NebuSec/ArtexPot",
+      "is_new": false
+    },
+    {
+      "title": "Jensen Huang’s defiant approach during appearance before Senate committee",
+      "link": "https://www.politico.com/news/2026/12/03/jensen-huang-senate-testimony-01192031",
+      "is_new": false
+    },
+    {
+      "title": "Steller's sea cow: First historical extinction of a marine mammal at human hands",
+      "link": "https://www.nhm.ac.uk/discover/stellers-sea-cow-first-historical-extinction-of-marine-mammal-at-human-hands.html",
+      "is_new": false
+    },
+    {
+      "title": "macOS 27.3: New \"Accessibility\" Permission Warning",
+      "link": "https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous/",
+      "is_new": false
+    },
+    {
+      "title": "Show HN: ArchLang – floor plans as code, compiled to SVG/DXF/PDF",
+      "link": "https://playground.archlang.uk/",
+      "is_new": false
+    }
+  ],
+  "removed": [
+    {
+      "title": "NixOS 26.11",
+      "link": "https://nixos.org/blog/announcements/2026/nixos-2611/",
       "is_new": true
     },
     {
@@ -78,38 +165,13 @@
       "is_new": true
     },
     {
-      "title": "Steller's sea cow: First historical extinction of a marine mammal at human hands",
-      "link": "https://www.nhm.ac.uk/discover/stellers-sea-cow-first-historical-extinction-of-marine-mammal-at-human-hands.html",
-      "is_new": true
-    },
-    {
-      "title": "Launching S3 Wormhole",
-      "link": "https://www.daemonology.net/blog/2026-12-02-Launching-S3-Wormhole.html",
-      "is_new": true
-    },
-    {
       "title": "Video-rate wavefront capture and replay: toward holographic telepresence",
       "link": "https://www.oejournal.org/oea/article/doi/10.29026/oea.2026.260001",
       "is_new": true
     },
     {
-      "title": "Jensen Huang Bombs in the Senate",
-      "link": "https://www.politico.com/news/2026/12/03/jensen-huang-senate-testimony-01192031",
-      "is_new": true
-    },
-    {
-      "title": "Show HN: ArchLang – floor plans as code, compiled to SVG/DXF/PDF",
-      "link": "https://playground.archlang.uk/",
-      "is_new": true
-    },
-    {
       "title": "All software sucks (2007)",
       "link": "https://harmful.cat-v.org/software/",
-      "is_new": true
-    },
-    {
-      "title": "Honeypots that hack the hacking agent back",
-      "link": "https://github.com/NebuSec/ArtexPot",
       "is_new": true
     },
     {
@@ -150,158 +212,6 @@
     {
       "title": "How I Stopped Dreading 9000-Line PRs and Remain the Engineer",
       "link": "https://technology.doximity.com/articles/how-i-stopped-dreading-9000-line-prs-and-remain-the-engineer",
-      "is_new": true
-    }
-  ],
-  "removed": [
-    {
-      "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
-      "link": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
-      "is_new": true
-    },
-    {
-      "title": "NSA advises immediate transition to post-quantum cryptography",
-      "link": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
-      "is_new": true
-    },
-    {
-      "title": "What to Make of the NSA Advisory",
-      "link": "https://words.filippo.io/nsa-advisory/",
-      "is_new": true
-    },
-    {
-      "title": "The end of freelance web development",
-      "link": "https://marcarea.com/weblog/2026/11/04/ai-and-me",
-      "is_new": true
-    },
-    {
-      "title": "Anthropic and OpenAI should release their secret internal models",
-      "link": "https://www.dwarkesh.com/p/no-internal-external-gap",
-      "is_new": true
-    },
-    {
-      "title": "The Michigan Left is a clever highway fix for cutting left-turn crashes",
-      "link": "https://www.jalopnik.com/2329199/highway-michigan-left-turn-crashes-median-u-turn/",
-      "is_new": true
-    },
-    {
-      "title": "Amber Eye: a Slay the Spire engine approaching top-level play",
-      "link": "https://8e9f.github.io/amber_eye/",
-      "is_new": true
-    },
-    {
-      "title": "Nvidia partners with SpaceX to launch datacenters into space",
-      "link": "https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880",
-      "is_new": true
-    },
-    {
-      "title": "Zig gets improved float parser/formatter",
-      "link": "https://codeberg.org/ziglang/zig/pulls/37793",
-      "is_new": true
-    },
-    {
-      "title": "AI adoption is an org design problem",
-      "link": "https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem",
-      "is_new": true
-    },
-    {
-      "title": "Laravel Go",
-      "link": "https://github.com/laravel/go",
-      "is_new": true
-    },
-    {
-      "title": "Show HN: Open-source guitar practice studio with stem extraction and NAM rigs",
-      "link": "https://guitarist.tools",
-      "is_new": true
-    },
-    {
-      "title": "The Rights Monster Legal, Ethical, and Scientific Problems with AI Personhood",
-      "link": "https://therightsmonster.org/",
-      "is_new": true
-    },
-    {
-      "title": "Truss: A programming language optimized for agent-written software",
-      "link": "https://github.com/finiteloop/truss",
-      "is_new": true
-    },
-    {
-      "title": "Ask HN: Who is hiring? (December 2026)",
-      "link": "https://news.ycombinator.com/item?id=50716606",
-      "is_new": true
-    },
-    {
-      "title": "Subminute CI",
-      "link": "https://engineering.moab.com/posts/subminute-ci/",
-      "is_new": true
-    },
-    {
-      "title": "CellGemma – Model built to help accelerate discovery of new cancer therapies",
-      "link": "https://deepmind.google/models/gemma/cellgemma/",
-      "is_new": true
-    },
-    {
-      "title": "OpenSSH Post-Quantum Cryptography",
-      "link": "https://www.openssh.org/pq.html",
-      "is_new": true
-    },
-    {
-      "title": "Kagi Us-East4 Outage",
-      "link": "https://status.kagi.com/cmx6g51q90c2t1bp7gdhw9x95",
-      "is_new": true
-    },
-    {
-      "title": "Meta Announces IRL App",
-      "link": "https://irl.meta.com/",
-      "is_new": true
-    },
-    {
-      "title": "B.C. home suspected of hosting North Korean 'laptop farm' raided by RCMP",
-      "link": "https://www.cbc.ca/news/canada/north-korea-remote-workers-home-raid-9.7432396",
-      "is_new": true
-    },
-    {
-      "title": "The Uberization of Software",
-      "link": "https://lsrx.net/blog/the-uberization-of-software",
-      "is_new": true
-    },
-    {
-      "title": "Show HN: Pryzmera – Fast PDF viewer, over 1200x faster rendering than Acrobat",
-      "link": "https://pryzmera.com/",
-      "is_new": true
-    },
-    {
-      "title": "GameMaker adopts Godot's AI policy, hoping to establish consistency",
-      "link": "https://gamemaker.io/en/blog/gamemaker-ai-contributions",
-      "is_new": true
-    },
-    {
-      "title": "NPM crossed 1T monthly downloads in September",
-      "link": "https://jonchurch.com/npm-global-trend/",
-      "is_new": true
-    },
-    {
-      "title": "Getting to Go: The Journey of Go's Garbage Collector (2018)",
-      "link": "https://go.dev/blog/ismmkeynote",
-      "is_new": true
-    },
-    {
-      "title": "Finding faster quantum algorithms with agents and formal verification",
-      "link": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
-      "is_new": true
-    },
-    {
-      "title": "Ask HN: Who wants to be hired? (December 2026)",
-      "link": "https://news.ycombinator.com/item?id=50716605",
-      "is_new": true
-    },
-    {
-      "title": "Canard Digérateur de Vaucanson (Vaucanson's Digesting Duck)",
-      "link": "https://www.atlasobscura.com/places/canard-digerateur-de-vaucanson-vaucansons-digesting-duck",
-      "is_new": true
-    },
-    {
-      "title": "Autostep (YC P26) Is Hiring – AI/Software Engineering Contractor",
-      "link": "https://jobs.dover.com/autostep/6464a6d6-7483-4496-83c3-4e373e7b9244",
       "is_new": true
     }
   ]
