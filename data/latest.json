@@ -1,20 +1,40 @@
 {
-  "crawled_at": "2026-12-05 12:18",
-  "prev_crawled_at": "2026-12-05 06:20",
+  "crawled_at": "2026-12-05 21:53",
+  "prev_crawled_at": "2026-12-05 12:18",
   "items": [
+    {
+      "title": "Attention Costs $100k",
+      "link": "https://tornikeo.com/your-attention-costs-100k/",
+      "is_new": true
+    },
+    {
+      "title": "Google Play Integrity locks out alternative operating systems",
+      "link": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
+      "is_new": true
+    },
+    {
+      "title": "California to require businesses to provide customers with human support",
+      "link": "https://calmatters.digitaldemocracy.org/bills/b-29278",
+      "is_new": true
+    },
     {
       "title": "My OpenAI Dot made a discovery without me asking",
       "link": "https://echo.ls/dots-cwc/",
+      "is_new": false
+    },
+    {
+      "title": "BetterSPICE is a free, open-source SPICE circuit simulator",
+      "link": "https://bspicesim.com/",
       "is_new": true
     },
     {
-      "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
-      "link": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+      "title": "My second-hand 5G router came with a Tailscale backdoor named after me",
+      "link": "https://blog.euhe.eu/posts/second-hand-router-backdoor/",
       "is_new": true
     },
     {
-      "title": "OpenAI math papers: exotic four-spheres, smooth Poincaré conjecture false",
-      "link": "https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026",
+      "title": "What broke when I enabled PQC for Git and SSH",
+      "link": "https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f",
       "is_new": true
     },
     {
@@ -23,23 +43,28 @@
       "is_new": false
     },
     {
+      "title": "NSA, NIST, and post-quantum cryptography",
+      "link": "https://blog.cr.yp.to/20220805-nsa.html",
+      "is_new": true
+    },
+    {
+      "title": "FreeHand",
+      "link": "https://microsoft.github.io/FreeHand/",
+      "is_new": true
+    },
+    {
+      "title": "Making cement in seconds just needs a big microwave",
+      "link": "https://arstechnica.com/science/2026/12/making-cement-in-seconds-just-needs-a-really-big-microwave/",
+      "is_new": true
+    },
+    {
+      "title": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
+      "link": "https://andonlabs.com/evals/mmm-bench",
+      "is_new": true
+    },
+    {
       "title": "How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519",
       "link": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
-      "is_new": true
-    },
-    {
-      "title": "Tinybrowser: A browser running directly in the browser",
-      "link": "https://tinybrowser.ericc.ch/",
-      "is_new": true
-    },
-    {
-      "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
-      "link": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
-      "is_new": true
-    },
-    {
-      "title": "Claude still falls for old jailbreak exploits",
-      "link": "https://spectrum.ieee.org/anthropic-ipo-security",
       "is_new": false
     },
     {
@@ -48,14 +73,91 @@
       "is_new": false
     },
     {
+      "title": "Counting large numbers of events in small floating point registers",
+      "link": "https://dotat.at/@/2026-12-02-approx-count.html",
+      "is_new": true
+    },
+    {
+      "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
+      "link": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
+      "is_new": false
+    },
+    {
       "title": "Into which trinitarian heresy hath ye fallen?",
       "link": "https://blesswrong.com",
+      "is_new": false
+    },
+    {
+      "title": "Tinybrowser: A browser running directly in the browser",
+      "link": "https://tinybrowser.ericc.ch/",
+      "is_new": false
+    },
+    {
+      "title": "Intellectual Debt After Generative AI",
+      "link": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+      "is_new": false
+    },
+    {
+      "title": "Dufuna canoe: world's second-oldest known boat",
+      "link": "https://en.wikipedia.org/wiki/Dufuna_canoe",
+      "is_new": true
+    },
+    {
+      "title": "Claude still falls for old jailbreak exploits",
+      "link": "https://spectrum.ieee.org/anthropic-ipo-security",
+      "is_new": false
+    },
+    {
+      "title": "Modern ThinkPads suck and I feel like a loser for buying new X1",
+      "link": "https://www.reddit.com/r/thinkpad/s/NPoyFragud",
+      "is_new": true
+    },
+    {
+      "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+      "link": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
       "is_new": false
     },
     {
       "title": "Rare books destroyed in truck crash, upending Oakland man's future",
       "link": "https://oaklandside.org/2026/11/25/pratum-rare-books-big-rig-crash-wuum/",
       "is_new": false
+    },
+    {
+      "title": "Silence at NIST, Panic on X: Who Gets to Tell Us Our Encryption Is Broken?",
+      "link": "https://soghoian.net/blog/silence-at-nist-panic-on-x/",
+      "is_new": true
+    },
+    {
+      "title": "Building Z86: Lessons from Implementing an Out-of-Order x86 CPU on FPGA",
+      "link": "https://nand2mario.github.io/posts/2026/z86/",
+      "is_new": true
+    },
+    {
+      "title": "An OS with no threads: The Actor Model",
+      "link": "https://www.timdbg.com/posts/dbgos-actor-model/",
+      "is_new": false
+    },
+    {
+      "title": "The spectrum between coding and vibe coding",
+      "link": "https://dmitryfrank.com/articles/ai_for_coding_in_2026",
+      "is_new": false
+    },
+    {
+      "title": "Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX",
+      "link": "https://github.com/weavon/weavon",
+      "is_new": false
+    },
+    {
+      "title": "Diving Lock 21: a submerged Victorian canal lock on the St Lawrence River",
+      "link": "https://davidgibbins.com/journal/2016/4/8/diving-lock-21-a-submerged-victorian-canal-lock-on-the-st-lawrence-river-canada",
+      "is_new": true
+    }
+  ],
+  "removed": [
+    {
+      "title": "OpenAI math papers: exotic four-spheres, smooth Poincaré conjecture false",
+      "link": "https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026",
+      "is_new": true
     },
     {
       "title": "Our next chapter: Thunderbird Technologies Corporation",
@@ -73,11 +175,6 @@
       "is_new": true
     },
     {
-      "title": "Intellectual Debt After Generative AI",
-      "link": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
-      "is_new": false
-    },
-    {
       "title": "Open Source Volumetric Capture",
       "link": "https://ritmps.github.io/chumps/",
       "is_new": false
@@ -88,16 +185,6 @@
       "is_new": true
     },
     {
-      "title": "The spectrum between coding and vibe coding",
-      "link": "https://dmitryfrank.com/articles/ai_for_coding_in_2026",
-      "is_new": false
-    },
-    {
-      "title": "An OS with no threads: The Actor Model",
-      "link": "https://www.timdbg.com/posts/dbgos-actor-model/",
-      "is_new": false
-    },
-    {
       "title": "Got PQC?",
       "link": "https://www.gotpqc.com",
       "is_new": false
@@ -105,11 +192,6 @@
     {
       "title": "Rust (game) is being rewritten in C#",
       "link": "https://rust.facepunch.com/news/skin-deep#RustEngine",
-      "is_new": false
-    },
-    {
-      "title": "Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX",
-      "link": "https://github.com/weavon/weavon",
       "is_new": false
     },
     {
@@ -151,58 +233,6 @@
       "title": "Avoiding embarrassment is getting expensive",
       "link": "https://tornikeo.com/avoiding-embarrassment/",
       "is_new": false
-    }
-  ],
-  "removed": [
-    {
-      "title": "Icewind Dale",
-      "link": "https://www.filfre.net/2026/12/icewind-dale/",
-      "is_new": true
-    },
-    {
-      "title": "Hafenbaron – an economic simulation in the style of 'Ports of Call'",
-      "link": "https://amiga-news.de/en/news/AN-2026-12-00023-EN.html",
-      "is_new": true
-    },
-    {
-      "title": "Who Is Accountable for the Acts of AI Systems?",
-      "link": "https://www.harvardmagazine.com/ai/ai-legal-responsibility",
-      "is_new": true
-    },
-    {
-      "title": "Acute Effects of Fasting on Cognitive Performance: A Systematic Review",
-      "link": "https://psycnet.apa.org/fulltext/2026-76741-001.html",
-      "is_new": true
-    },
-    {
-      "title": "HN Jobs Trends",
-      "link": "https://hnjobs.mathieularose.com/",
-      "is_new": true
-    },
-    {
-      "title": "US banks are sharing Social Security numbers with advertising giants Reddit, X",
-      "link": "https://www.melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit/",
-      "is_new": true
-    },
-    {
-      "title": "Show HN: Plastic disk force chain simulator",
-      "link": "https://forcechains.jkool.dev/",
-      "is_new": true
-    },
-    {
-      "title": "Keeping HTTPS Connections Safe in Chrome",
-      "link": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
-      "is_new": false
-    },
-    {
-      "title": "OpenAI solved a huge problem in computer science and didn't even notice",
-      "link": "https://aitechnews.digital/story/openai-solved-a-huge-problem-in-computer-science-and-didn-t-even-notice-e79d819d6915/",
-      "is_new": true
-    },
-    {
-      "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
-      "link": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
-      "is_new": true
     }
   ]
 }
