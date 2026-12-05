@@ -1,22 +1,159 @@
 {
-  "crawled_at": "2026-12-05 21:53",
-  "prev_crawled_at": "2026-12-05 12:18",
+  "crawled_at": "2026-12-06 06:06",
+  "prev_crawled_at": "2026-12-05 21:53",
   "items": [
     {
-      "title": "Attention Costs $100k",
-      "link": "https://tornikeo.com/your-attention-costs-100k/",
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "link": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "is_new": true
+    },
+    {
+      "title": "DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166",
+      "link": "https://dreamstation.systems/personal/dkimdebian.html",
+      "is_new": true
+    },
+    {
+      "title": "Mistral Vibe: The coding agent for chonky codebases",
+      "link": "https://mistral.ai/products/vibe/",
+      "is_new": true
+    },
+    {
+      "title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
+      "link": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
+      "is_new": true
+    },
+    {
+      "title": "Anthropic is not living up to its ideals",
+      "link": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
+      "is_new": true
+    },
+    {
+      "title": "Yes, P-256 is probably cooked",
+      "link": "https://www.int08h.com/post/how-cooked-are-your-keys/",
       "is_new": true
     },
     {
       "title": "Google Play Integrity locks out alternative operating systems",
       "link": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
+      "is_new": false
+    },
+    {
+      "title": "Why not rewrite ESLint in Rust?",
+      "link": "https://github.com/eslint/eslint/discussions/21626",
       "is_new": true
+    },
+    {
+      "title": "Reinforcement Learning from Verifiable Rewards (eBook)",
+      "link": "https://rlvrbook.com/",
+      "is_new": true
+    },
+    {
+      "title": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
+      "link": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
+      "is_new": true
+    },
+    {
+      "title": "OpenEMR Electronic Health Record Platform Under Siege",
+      "link": "https://www.vulncheck.com/blog/openemr-under-siege",
+      "is_new": true
+    },
+    {
+      "title": "Just know stuff, or how to achieve success in a machine learning Ph.D (2023)",
+      "link": "https://kidger.site/thoughts/just-know-stuff/",
+      "is_new": true
+    },
+    {
+      "title": "For random numbers on the GPU, encrypt a counter",
+      "link": "https://klauria.tech/for-random-numbers-on-the-gpu-encrypt-a-counter/",
+      "is_new": true
+    },
+    {
+      "title": "13 Years' Data Fuels NASA's Prithvi AI Model",
+      "link": "https://quantumzeitgeist.com/nasa-prithvi-ai-years-data/",
+      "is_new": true
+    },
+    {
+      "title": "OpenAI mcpfs: MCP Filesystem Tools",
+      "link": "https://github.com/openai/mcpfs",
+      "is_new": true
+    },
+    {
+      "title": "Congress Could Put Encrypted Messaging at Risk in Next Week's Defense Vote",
+      "link": "https://www.eff.org/deeplinks/2026/12/congress-could-put-encrypted-messaging-risk-next-weeks-defense-vote",
+      "is_new": true
+    },
+    {
+      "title": "FreeHand",
+      "link": "https://microsoft.github.io/FreeHand/",
+      "is_new": false
+    },
+    {
+      "title": "Show HN: Ibex a C++ engine for Polars and standalone DSL",
+      "link": "https://ibexlang.org/polars.html",
+      "is_new": true
+    },
+    {
+      "title": "Show HN: Scene.p10node – A handbook of camera angles, shots and film technique",
+      "link": "https://scene.p10node.org/en",
+      "is_new": true
+    },
+    {
+      "title": "Show HN: Post-quantum secure boot for the ESP32 and Pico 2",
+      "link": "https://github.com/microtun/microtun-boot",
+      "is_new": true
+    },
+    {
+      "title": "Continuous reinvention: Volumes that fit",
+      "link": "https://www.allthingsdistributed.com/2026/12/continuous-reinvention-volumes-that-fit.html",
+      "is_new": true
+    },
+    {
+      "title": "Are Your Hardware Keys Still Safe? Steelmanning the NSA Panic",
+      "link": "https://vpetersson.com/2026/12/05/are-your-hardware-keys-still-safe/",
+      "is_new": true
+    },
+    {
+      "title": "A growing number of heists target cargoes of kit for data centres",
+      "link": "https://www.economist.com/united-states/2026/12/03/the-other-tech-smuggling-scheme",
+      "is_new": true
+    },
+    {
+      "title": "Your Attention Costs $100k",
+      "link": "https://tornikeo.com/your-attention-costs-100k/",
+      "is_new": false
     },
     {
       "title": "California to require businesses to provide customers with human support",
       "link": "https://calmatters.digitaldemocracy.org/bills/b-29278",
+      "is_new": false
+    },
+    {
+      "title": "Forced Colour Testing",
+      "link": "https://www.24a11y.com/2026/forced-colour-testing/",
       "is_new": true
     },
+    {
+      "title": "Exercise may increase muscle size primarily by reducing protein breakdown",
+      "link": "https://www.cell.com/iscience/fulltext/S2589-0042(26)03807-1",
+      "is_new": true
+    },
+    {
+      "title": "Making cement in seconds just needs a big microwave",
+      "link": "https://arstechnica.com/science/2026/12/making-cement-in-seconds-just-needs-a-really-big-microwave/",
+      "is_new": false
+    },
+    {
+      "title": "Website where an animated cat generates your password",
+      "link": "https://www.catpassword.com",
+      "is_new": true
+    },
+    {
+      "title": "NSA, NIST, and post-quantum cryptography (2022)",
+      "link": "https://blog.cr.yp.to/20220805-nsa.html",
+      "is_new": false
+    }
+  ],
+  "removed": [
     {
       "title": "My OpenAI Dot made a discovery without me asking",
       "link": "https://echo.ls/dots-cwc/",
@@ -41,21 +178,6 @@
       "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
       "link": "https://an.dywa.ng/ecc.html",
       "is_new": false
-    },
-    {
-      "title": "NSA, NIST, and post-quantum cryptography",
-      "link": "https://blog.cr.yp.to/20220805-nsa.html",
-      "is_new": true
-    },
-    {
-      "title": "FreeHand",
-      "link": "https://microsoft.github.io/FreeHand/",
-      "is_new": true
-    },
-    {
-      "title": "Making cement in seconds just needs a big microwave",
-      "link": "https://arstechnica.com/science/2026/12/making-cement-in-seconds-just-needs-a-really-big-microwave/",
-      "is_new": true
     },
     {
       "title": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
@@ -151,88 +273,6 @@
       "title": "Diving Lock 21: a submerged Victorian canal lock on the St Lawrence River",
       "link": "https://davidgibbins.com/journal/2016/4/8/diving-lock-21-a-submerged-victorian-canal-lock-on-the-st-lawrence-river-canada",
       "is_new": true
-    }
-  ],
-  "removed": [
-    {
-      "title": "OpenAI math papers: exotic four-spheres, smooth Poincaré conjecture false",
-      "link": "https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026",
-      "is_new": true
-    },
-    {
-      "title": "Our next chapter: Thunderbird Technologies Corporation",
-      "link": "https://blog.thunderbird.net/2026/12/our-next-chapter-thunderbird-technologies-corporation/",
-      "is_new": false
-    },
-    {
-      "title": "Measuring model capabilities for pacing the frontier",
-      "link": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
-      "is_new": false
-    },
-    {
-      "title": "Boris and Tibo: Silicon Valley Embraces the Franchise Player",
-      "link": "https://www.dbreunig.com/2026/12/02/silicon-valley-embraces-the-franchise-player.html",
-      "is_new": true
-    },
-    {
-      "title": "Open Source Volumetric Capture",
-      "link": "https://ritmps.github.io/chumps/",
-      "is_new": false
-    },
-    {
-      "title": "I just heard from a reliable source that ECC P-256 was broken",
-      "link": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html",
-      "is_new": true
-    },
-    {
-      "title": "Got PQC?",
-      "link": "https://www.gotpqc.com",
-      "is_new": false
-    },
-    {
-      "title": "Rust (game) is being rewritten in C#",
-      "link": "https://rust.facepunch.com/news/skin-deep#RustEngine",
-      "is_new": false
-    },
-    {
-      "title": "C64 3D first person game written in assembly by an LLM",
-      "link": "https://github.com/needlestack/lest-c64",
-      "is_new": false
-    },
-    {
-      "title": "Darling: Steam, WebKit and the Road to Mac OS 9",
-      "link": "https://blog.darlinghq.org/2026/12/03/steam-webkit-and-the-road-to-mac-os-9/",
-      "is_new": false
-    },
-    {
-      "title": "Wax: A User-Friendly Syntax for WebAssembly",
-      "link": "https://tarides.com/blog/2026-11-26-wax/",
-      "is_new": false
-    },
-    {
-      "title": "Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls",
-      "link": "https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645",
-      "is_new": true
-    },
-    {
-      "title": "How I almost found the eMudhra d=4 Private Key",
-      "link": "https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html",
-      "is_new": false
-    },
-    {
-      "title": "Minimax M4 Benchmarks on Artificial Analysis",
-      "link": "https://artificialanalysis.ai/models/minimax-m4",
-      "is_new": true
-    },
-    {
-      "title": "I pen plotted secp256k1 (Bitcoin's elliptic curve)",
-      "link": "https://harmonique.one/posts/i-pen-plotted-secp256k1-bitcoin-s-elliptic-curve",
-      "is_new": false
-    },
-    {
-      "title": "Avoiding embarrassment is getting expensive",
-      "link": "https://tornikeo.com/avoiding-embarrassment/",
-      "is_new": false
     }
   ]
 }
