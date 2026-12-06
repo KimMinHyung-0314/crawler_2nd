@@ -1,35 +1,125 @@
 {
-  "crawled_at": "2026-12-06 20:28",
-  "prev_crawled_at": "2026-12-06 11:56",
+  "crawled_at": "2026-12-07 04:49",
+  "prev_crawled_at": "2026-12-06 20:28",
   "items": [
     {
-      "title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
-      "link": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
+      "title": "Making Open-Source Models Reliable Research Assistants for Mathematicians",
+      "link": "https://hy.tencent.ai/research/hymath?langVersion=en",
       "is_new": true
     },
     {
-      "title": "Intel confirms Hyper-Threading flaw in several CPUs",
-      "link": "https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m",
+      "title": "Cracking the cryptogram in a Zürich law firm's window",
+      "link": "https://www.dogatekin.com/blog/zurich-cryptogram/",
+      "is_new": true
+    },
+    {
+      "title": "How fast can you break an elliptic curve?",
+      "link": "https://ecdlp.live/",
+      "is_new": true
+    },
+    {
+      "title": "I Randomly Started Caring About Coconut Water",
+      "link": "https://natewooding.com/blog/how-i-randomly-started-caring-about-coconut-water.html",
+      "is_new": true
+    },
+    {
+      "title": "Mt. Gox still hasn't finished paying creditors, 12 years on",
+      "link": "https://blog.everstrike.io/mt-gox-repayment-timeline/",
+      "is_new": true
+    },
+    {
+      "title": "Mid-conversation system instructions in the Gemini API",
+      "link": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+      "is_new": true
+    },
+    {
+      "title": "LLM UI Smells and How to Avoid Them",
+      "link": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+      "is_new": true
+    },
+    {
+      "title": "Using Kindle Paperwhite first gen (5th gen) in 2026",
+      "link": "https://issei.space/blog/kindle-paperwhite-5th-gen-2026/",
+      "is_new": true
+    },
+    {
+      "title": "How Hot Are Mitochondria?",
+      "link": "https://matthewleighton.substack.com/p/how-hot-are-mitochondria",
+      "is_new": true
+    },
+    {
+      "title": "Robotic Dog Designed to Scare Off Bears, Research Team in Akita, Japan",
+      "link": "https://japannews.yomiuri.co.jp/science-nature/technology/20261018-354306/",
+      "is_new": true
+    },
+    {
+      "title": "Artie (YC S23) Is Hiring Senior/Staff Engineers and Enterprise AES",
+      "link": "https://artie.com/careers",
+      "is_new": true
+    },
+    {
+      "title": "Mirage: VLM and OCR and Detection and Segment and Decide in 22 MB",
+      "link": "https://cactuscompute.com/blog/mirage",
+      "is_new": true
+    },
+    {
+      "title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
+      "link": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
+      "is_new": false
+    },
+    {
+      "title": "Snakes can cartwheel, hilarious new slow-motion footage shows",
+      "link": "https://www.sciencefocus.com/news/snakes-cartwheel-footage",
+      "is_new": false
+    },
+    {
+      "title": "Making It Easier to Build and Ship Games on Xbox",
+      "link": "https://news.xbox.com/en-us/2026/12/02/making-easier-build-and-ship-games-xbox/",
+      "is_new": true
+    },
+    {
+      "title": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off ONE DAY",
+      "link": "https://twitter.com/ns123abc/status/2128911006709457268",
       "is_new": true
     },
     {
       "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
       "link": "https://microsoft.ai/news/mai-transcribe-2-5/",
-      "is_new": true
-    },
-    {
-      "title": "Evidence for the Tomb of Alexander the Great at Alexandria's Shallalat Gardens",
-      "link": "https://www.academia.edu/182065274/The_Sema_of_Alexandria_Archaeological_Architectural_and_Topographical_Evidence_for_the_Monumental_Mausoleum_at_the_Shallalat_Gardens",
-      "is_new": true
-    },
-    {
-      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-      "link": "https://www.anthropic.com/news/joint-statement-cryptography",
       "is_new": false
+    },
+    {
+      "title": "Local models are good enough now",
+      "link": "https://www.potluria.com/blog/local-models-are-good-enough-now",
+      "is_new": true
+    },
+    {
+      "title": "Project Gutenberg stuck offline after vandal turns book pages into link farm",
+      "link": "https://www.theregister.com/security/2026/12/04/project-gutenberg-stuck-offline-after-vandal-turns-book-pages-into-smut-link-farm/5314326",
+      "is_new": true
     },
     {
       "title": "Minisign 2 Is Here",
       "link": "https://00f.net/2026/12/04/minisign2/",
+      "is_new": false
+    },
+    {
+      "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
+      "link": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
+      "is_new": false
+    },
+    {
+      "title": "Show HN: Opsh – A terminal AI assistant for Linux servers over SSH",
+      "link": "https://opsh.dev/",
+      "is_new": true
+    },
+    {
+      "title": "Intel confirms Hyper-Threading flaw in several CPUs",
+      "link": "https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m",
+      "is_new": false
+    },
+    {
+      "title": "Cem's Bottle Caps – a childhood collection, browsable by drink, color and year",
+      "link": "https://denizcemonduygu.com/caps/",
       "is_new": true
     },
     {
@@ -38,14 +128,36 @@
       "is_new": false
     },
     {
-      "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
-      "link": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
+      "title": "An Antikythera Field Trip",
+      "link": "https://analogue.press/p/an-antikythera-field-trip",
       "is_new": true
     },
     {
-      "title": "Snakes can cartwheel, hilarious new slow-motion footage shows",
-      "link": "https://www.sciencefocus.com/news/snakes-cartwheel-footage",
+      "title": "Evidence for the Tomb of Alexander the Great at Alexandria's Shallalat Gardens",
+      "link": "https://www.academia.edu/182065274/The_Sema_of_Alexandria_Archaeological_Architectural_and_Topographical_Evidence_for_the_Monumental_Mausoleum_at_the_Shallalat_Gardens",
+      "is_new": false
+    },
+    {
+      "title": "Killed Any Mutants Lately?",
+      "link": "https://entropicthoughts.com/killed-any-mutants-recently",
       "is_new": true
+    },
+    {
+      "title": "Mountain Lion Killsite Forensics: Identify Predation Scavenging Kleptoparasitism",
+      "link": "https://mountainlion.org/2020/11/03/mountain-lion-kill-site-forensics-identifying-predation-scavenging-and-kleptoparasitism/",
+      "is_new": true
+    },
+    {
+      "title": "The need for at least a third mobile OS option",
+      "link": "https://blog.ovalerio.net/archives/3359",
+      "is_new": false
+    }
+  ],
+  "removed": [
+    {
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "link": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "is_new": false
     },
     {
       "title": "I gave Claude a $100 drone and some instructions",
@@ -55,11 +167,6 @@
     {
       "title": "OpenBridge, a modern standard for industrial UIs",
       "link": "https://www.openbridge.no",
-      "is_new": false
-    },
-    {
-      "title": "The need for at least a third mobile OS option",
-      "link": "https://blog.ovalerio.net/archives/3359",
       "is_new": false
     },
     {
@@ -150,93 +257,6 @@
     {
       "title": "A Statement on Replacing Ed25519, and on Quantum-Secure Polyproto",
       "link": "https://polyproto.org/blog/2026/12/04/pqc-situation/",
-      "is_new": true
-    }
-  ],
-  "removed": [
-    {
-      "title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
-      "link": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
-      "is_new": false
-    },
-    {
-      "title": "NSF – Accelerated Bachelor's to PhD (AccelPhD)",
-      "link": "https://www.nsf.gov/funding/opportunities/accelphd-accelerated-bachelors-phd",
-      "is_new": true
-    },
-    {
-      "title": "Show HN: Bebox – back end in a box, inside a single process",
-      "link": "https://bebox.run",
-      "is_new": true
-    },
-    {
-      "title": "Secret Elliptic Curveballs",
-      "link": "https://www.netmeister.org/blog/curveballs.html",
-      "is_new": true
-    },
-    {
-      "title": "“I know better than you”: Evaluating silent instruction overrides",
-      "link": "https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612",
-      "is_new": true
-    },
-    {
-      "title": "RSS Still Works",
-      "link": "https://toolbox.rss.here.now/",
-      "is_new": true
-    },
-    {
-      "title": "Claude Coke: Would Al agents buy cocaine from the dark web?",
-      "link": "https://ghollbeck.github.io/claude-coke-blog/",
-      "is_new": true
-    },
-    {
-      "title": "Royal Society Publishing Photography Competition Finalists 2026",
-      "link": "https://royalsociety.org/journals/publishing-activities/photo-competition/2026-winners-runners-up/",
-      "is_new": true
-    },
-    {
-      "title": "I'm Archiving the GTK Bindings",
-      "link": "https://forum.crystal-lang.org/t/im-archiving-the-gtk-bindings/9601",
-      "is_new": true
-    },
-    {
-      "title": "Proof-oriented programming in Verus vs. Lean",
-      "link": "https://willcrichton.net/notes/verus-lean-bitset/",
-      "is_new": true
-    },
-    {
-      "title": "Implementing 128-bit atomics in Cranelift",
-      "link": "https://trifectatech.org/blog/implementing-128-bit-atomics-in-cranelift/",
-      "is_new": true
-    },
-    {
-      "title": "Celestial Navigation",
-      "link": "https://calebkruse.com/10-projects/sextant/",
-      "is_new": true
-    },
-    {
-      "title": "Why not rewrite ESLint in Rust?",
-      "link": "https://github.com/eslint/eslint/discussions/21626",
-      "is_new": false
-    },
-    {
-      "title": "All-Attention Transformer",
-      "link": "https://arxiv.org/abs/1907.01470",
-      "is_new": true
-    },
-    {
-      "title": "Anthropic is not living up to its ideals",
-      "link": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
-      "is_new": false
-    },
-    {
-      "title": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
-      "link": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
-      "is_new": false
-    },
-    {
-      "title": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
-      "link": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/",
       "is_new": true
     }
   ]
