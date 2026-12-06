@@ -1,10 +1,25 @@
 {
-  "crawled_at": "2026-12-06 11:56",
-  "prev_crawled_at": "2026-12-06 06:06",
+  "crawled_at": "2026-12-06 20:28",
+  "prev_crawled_at": "2026-12-06 11:56",
   "items": [
     {
-      "title": "Owls in Towels",
-      "link": "https://owlsintowels.org/",
+      "title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
+      "link": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
+      "is_new": true
+    },
+    {
+      "title": "Intel confirms Hyper-Threading flaw in several CPUs",
+      "link": "https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m",
+      "is_new": true
+    },
+    {
+      "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
+      "link": "https://microsoft.ai/news/mai-transcribe-2-5/",
+      "is_new": true
+    },
+    {
+      "title": "Evidence for the Tomb of Alexander the Great at Alexandria's Shallalat Gardens",
+      "link": "https://www.academia.edu/182065274/The_Sema_of_Alexandria_Archaeological_Architectural_and_Topographical_Evidence_for_the_Monumental_Mausoleum_at_the_Shallalat_Gardens",
       "is_new": true
     },
     {
@@ -13,43 +28,58 @@
       "is_new": false
     },
     {
+      "title": "Minisign 2 Is Here",
+      "link": "https://00f.net/2026/12/04/minisign2/",
+      "is_new": true
+    },
+    {
       "title": "The bitter lesson for agent memory",
       "link": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+      "is_new": false
+    },
+    {
+      "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
+      "link": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
       "is_new": true
     },
     {
-      "title": "Linux 7.3 on a stock 4 MB Macintosh Plus",
-      "link": "https://github.com/ActionRetro/nugget-linux",
-      "is_new": true
-    },
-    {
-      "title": "OpenBridge, a modern standard for industrial UIs",
-      "link": "https://www.openbridge.no",
+      "title": "Snakes can cartwheel, hilarious new slow-motion footage shows",
+      "link": "https://www.sciencefocus.com/news/snakes-cartwheel-footage",
       "is_new": true
     },
     {
       "title": "I gave Claude a $100 drone and some instructions",
       "link": "https://oleksgorpynich.com/blog/claude-drone",
-      "is_new": true
+      "is_new": false
+    },
+    {
+      "title": "OpenBridge, a modern standard for industrial UIs",
+      "link": "https://www.openbridge.no",
+      "is_new": false
+    },
+    {
+      "title": "The need for at least a third mobile OS option",
+      "link": "https://blog.ovalerio.net/archives/3359",
+      "is_new": false
     },
     {
       "title": "Open Music Theory",
       "link": "https://viva.pressbooks.pub/openmusictheory/",
+      "is_new": false
+    },
+    {
+      "title": "Stanford Lecture: Dr. Don Knuth – Claude and the Art of Computer Programming",
+      "link": "https://www.youtube.com/watch?v=-1AajkwngqM",
       "is_new": true
     },
     {
-      "title": "Your Attention Costs $100k",
-      "link": "https://tornikeo.com/your-attention-costs-100k/",
-      "is_new": false
+      "title": "WordPress Plugin WP Rocket CVE-2026-125812: Exploits in the Wild, Dissected",
+      "link": "https://noc.org/articles/wp-rocket-vulnerability-exploit-cve-2026-125812",
+      "is_new": true
     },
     {
-      "title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
-      "link": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
-      "is_new": false
-    },
-    {
-      "title": "DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166",
-      "link": "https://dreamstation.systems/personal/dkimdebian.html",
+      "title": "Linux 7.3 on a stock 4 MB Macintosh Plus",
+      "link": "https://github.com/ActionRetro/nugget-linux",
       "is_new": false
     },
     {
@@ -58,9 +88,76 @@
       "is_new": false
     },
     {
-      "title": "The need for at least a third mobile OS option",
-      "link": "https://blog.ovalerio.net/archives/3359",
+      "title": "Two-Photon Mesoscope",
+      "link": "https://github.com/benkrasnow/Two_photon_mesoscope",
       "is_new": true
+    },
+    {
+      "title": "Unlimited SVG Works: Projection of Visual Worlds into SVG-Anything",
+      "link": "https://github.com/baidu/Unlimited-SVG/",
+      "is_new": true
+    },
+    {
+      "title": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
+      "link": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
+      "is_new": true
+    },
+    {
+      "title": "Handling dates and times in SQL queries with PostgreSQL",
+      "link": "https://www.mon-code.net/post/186/handling-dates-and-times-in-sql-queries-with-postgresql",
+      "is_new": true
+    },
+    {
+      "title": "Yes, P-256 is probably cooked",
+      "link": "https://www.int08h.com/post/how-cooked-are-your-keys/",
+      "is_new": false
+    },
+    {
+      "title": "DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166",
+      "link": "https://dreamstation.systems/personal/dkimdebian.html",
+      "is_new": false
+    },
+    {
+      "title": "Cryptography rumors are getting more specific",
+      "link": "https://www.johndcook.com/blog/2026/12/05/dlp-attack/",
+      "is_new": true
+    },
+    {
+      "title": "Owls in Towels",
+      "link": "https://owlsintowels.org/",
+      "is_new": false
+    },
+    {
+      "title": "They should be dead: how snow insects survive freezing temps",
+      "link": "https://www.quantamagazine.org/they-should-be-dead-how-snow-insects-survive-freezing-temps-20261204/",
+      "is_new": true
+    },
+    {
+      "title": "Science fiction for people who hate science fiction",
+      "link": "https://classicsofsciencefiction.com/2026/12/05/science-fiction-for-people-who-hate-science-fiction/",
+      "is_new": false
+    },
+    {
+      "title": "Does a worm have thoughts? A conversation with biologist Michael Levin",
+      "link": "https://new.life.com/stories-details/michael-levin-consciousness",
+      "is_new": true
+    },
+    {
+      "title": "Your Attention Costs $100k",
+      "link": "https://tornikeo.com/your-attention-costs-100k/",
+      "is_new": false
+    },
+    {
+      "title": "A Statement on Replacing Ed25519, and on Quantum-Secure Polyproto",
+      "link": "https://polyproto.org/blog/2026/12/04/pqc-situation/",
+      "is_new": true
+    }
+  ],
+  "removed": [
+    {
+      "title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
+      "link": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
+      "is_new": false
     },
     {
       "title": "NSF – Accelerated Bachelor's to PhD (AccelPhD)",
@@ -73,18 +170,8 @@
       "is_new": true
     },
     {
-      "title": "Yes, P-256 is probably cooked",
-      "link": "https://www.int08h.com/post/how-cooked-are-your-keys/",
-      "is_new": false
-    },
-    {
       "title": "Secret Elliptic Curveballs",
       "link": "https://www.netmeister.org/blog/curveballs.html",
-      "is_new": true
-    },
-    {
-      "title": "Science fiction for people who hate science fiction",
-      "link": "https://classicsofsciencefiction.com/2026/12/05/science-fiction-for-people-who-hate-science-fiction/",
       "is_new": true
     },
     {
@@ -151,113 +238,6 @@
       "title": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
       "link": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/",
       "is_new": true
-    }
-  ],
-  "removed": [
-    {
-      "title": "Google Play Integrity locks out alternative operating systems",
-      "link": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
-      "is_new": false
-    },
-    {
-      "title": "Reinforcement Learning from Verifiable Rewards (eBook)",
-      "link": "https://rlvrbook.com/",
-      "is_new": true
-    },
-    {
-      "title": "OpenEMR Electronic Health Record Platform Under Siege",
-      "link": "https://www.vulncheck.com/blog/openemr-under-siege",
-      "is_new": true
-    },
-    {
-      "title": "Just know stuff, or how to achieve success in a machine learning Ph.D (2023)",
-      "link": "https://kidger.site/thoughts/just-know-stuff/",
-      "is_new": true
-    },
-    {
-      "title": "For random numbers on the GPU, encrypt a counter",
-      "link": "https://klauria.tech/for-random-numbers-on-the-gpu-encrypt-a-counter/",
-      "is_new": true
-    },
-    {
-      "title": "13 Years' Data Fuels NASA's Prithvi AI Model",
-      "link": "https://quantumzeitgeist.com/nasa-prithvi-ai-years-data/",
-      "is_new": true
-    },
-    {
-      "title": "OpenAI mcpfs: MCP Filesystem Tools",
-      "link": "https://github.com/openai/mcpfs",
-      "is_new": true
-    },
-    {
-      "title": "Congress Could Put Encrypted Messaging at Risk in Next Week's Defense Vote",
-      "link": "https://www.eff.org/deeplinks/2026/12/congress-could-put-encrypted-messaging-risk-next-weeks-defense-vote",
-      "is_new": true
-    },
-    {
-      "title": "FreeHand",
-      "link": "https://microsoft.github.io/FreeHand/",
-      "is_new": false
-    },
-    {
-      "title": "Show HN: Ibex a C++ engine for Polars and standalone DSL",
-      "link": "https://ibexlang.org/polars.html",
-      "is_new": true
-    },
-    {
-      "title": "Show HN: Scene.p10node – A handbook of camera angles, shots and film technique",
-      "link": "https://scene.p10node.org/en",
-      "is_new": true
-    },
-    {
-      "title": "Show HN: Post-quantum secure boot for the ESP32 and Pico 2",
-      "link": "https://github.com/microtun/microtun-boot",
-      "is_new": true
-    },
-    {
-      "title": "Continuous reinvention: Volumes that fit",
-      "link": "https://www.allthingsdistributed.com/2026/12/continuous-reinvention-volumes-that-fit.html",
-      "is_new": true
-    },
-    {
-      "title": "Are Your Hardware Keys Still Safe? Steelmanning the NSA Panic",
-      "link": "https://vpetersson.com/2026/12/05/are-your-hardware-keys-still-safe/",
-      "is_new": true
-    },
-    {
-      "title": "A growing number of heists target cargoes of kit for data centres",
-      "link": "https://www.economist.com/united-states/2026/12/03/the-other-tech-smuggling-scheme",
-      "is_new": true
-    },
-    {
-      "title": "California to require businesses to provide customers with human support",
-      "link": "https://calmatters.digitaldemocracy.org/bills/b-29278",
-      "is_new": false
-    },
-    {
-      "title": "Forced Colour Testing",
-      "link": "https://www.24a11y.com/2026/forced-colour-testing/",
-      "is_new": true
-    },
-    {
-      "title": "Exercise may increase muscle size primarily by reducing protein breakdown",
-      "link": "https://www.cell.com/iscience/fulltext/S2589-0042(26)03807-1",
-      "is_new": true
-    },
-    {
-      "title": "Making cement in seconds just needs a big microwave",
-      "link": "https://arstechnica.com/science/2026/12/making-cement-in-seconds-just-needs-a-really-big-microwave/",
-      "is_new": false
-    },
-    {
-      "title": "Website where an animated cat generates your password",
-      "link": "https://www.catpassword.com",
-      "is_new": true
-    },
-    {
-      "title": "NSA, NIST, and post-quantum cryptography (2022)",
-      "link": "https://blog.cr.yp.to/20220805-nsa.html",
-      "is_new": false
     }
   ]
 }
