@@ -1,60 +1,162 @@
 {
-  "crawled_at": "2026-12-07 04:49",
-  "prev_crawled_at": "2026-12-06 20:28",
+  "crawled_at": "2026-12-07 10:43",
+  "prev_crawled_at": "2026-12-07 04:49",
   "items": [
     {
-      "title": "Making Open-Source Models Reliable Research Assistants for Mathematicians",
+      "title": "Making open-source models reliable research assistants for mathematicians",
       "link": "https://hy.tencent.ai/research/hymath?langVersion=en",
+      "is_new": false
+    },
+    {
+      "title": "Open source firmware for MediaTek MT7601U USB WiFi cards",
+      "link": "https://github.com/matu6968/open-mt7601u-fw",
       "is_new": true
     },
     {
       "title": "Cracking the cryptogram in a Zürich law firm's window",
       "link": "https://www.dogatekin.com/blog/zurich-cryptogram/",
+      "is_new": false
+    },
+    {
+      "title": "Show HN: German Enigma Machine Walkthrough",
+      "link": "https://raemond.com/enigma/",
       "is_new": true
+    },
+    {
+      "title": "I randomly started caring about coconut water",
+      "link": "https://natewooding.com/blog/how-i-randomly-started-caring-about-coconut-water.html",
+      "is_new": false
+    },
+    {
+      "title": "NSA weighing restrictions on AI-powered cryptography work",
+      "link": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
+      "is_new": true
+    },
+    {
+      "title": "LLM UI smells and how to avoid them",
+      "link": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+      "is_new": false
     },
     {
       "title": "How fast can you break an elliptic curve?",
       "link": "https://ecdlp.live/",
-      "is_new": true
+      "is_new": false
     },
     {
-      "title": "I Randomly Started Caring About Coconut Water",
-      "link": "https://natewooding.com/blog/how-i-randomly-started-caring-about-coconut-water.html",
+      "title": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
+      "link": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
       "is_new": true
     },
     {
       "title": "Mt. Gox still hasn't finished paying creditors, 12 years on",
       "link": "https://blog.everstrike.io/mt-gox-repayment-timeline/",
+      "is_new": false
+    },
+    {
+      "title": "Quantization Everywhere with Rotated Fourier Surrogate",
+      "link": "https://arxiv.org/abs/2612.00568",
       "is_new": true
     },
     {
-      "title": "Mid-conversation system instructions in the Gemini API",
-      "link": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+      "title": "A Wave of Data Leaks in Japan Comes from a Single Marketing Tool",
+      "link": "https://unseen-japan.com/karte-data-leak-japan-banks/",
       "is_new": true
     },
     {
-      "title": "LLM UI Smells and How to Avoid Them",
-      "link": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+      "title": "\"ARR\" Stands for \"Fraud\"",
+      "link": "https://maddo.xxx/thoughts/arr-stands-for-fraud.html",
       "is_new": true
     },
     {
-      "title": "Using Kindle Paperwhite first gen (5th gen) in 2026",
-      "link": "https://issei.space/blog/kindle-paperwhite-5th-gen-2026/",
+      "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
+      "link": "https://twitter.com/game00dev/status/2129709935953076495",
+      "is_new": true
+    },
+    {
+      "title": "Opus 5.5 quietly changed business instructions in 42.8% of enterprise prompts",
+      "link": "https://twitter.com/rohanpaul_ai/status/2128994665320079536",
       "is_new": true
     },
     {
       "title": "How Hot Are Mitochondria?",
       "link": "https://matthewleighton.substack.com/p/how-hot-are-mitochondria",
+      "is_new": false
+    },
+    {
+      "title": "Using Kindle Paperwhite first gen (5th gen) in 2026",
+      "link": "https://issei.space/blog/kindle-paperwhite-5th-gen-2026/",
+      "is_new": false
+    },
+    {
+      "title": "Learnings from running an LLM honeypot network",
+      "link": "https://vectoral.com/blog/llm-honeypot-network",
       "is_new": true
     },
     {
-      "title": "Robotic Dog Designed to Scare Off Bears, Research Team in Akita, Japan",
+      "title": "FyshOS v0.1 – The First Fyne Desktop Distribution Makes a Splash",
+      "link": "http://fyne.io/blog/2026/12/06/fyshos-0.1/",
+      "is_new": true
+    },
+    {
+      "title": "The bitter lesson for agent memory",
+      "link": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+      "is_new": false
+    },
+    {
+      "title": "Robotic dog designed to scare off bears",
       "link": "https://japannews.yomiuri.co.jp/science-nature/technology/20261018-354306/",
+      "is_new": false
+    },
+    {
+      "title": "French chateau owner takes Google to court over fake reviews",
+      "link": "https://www.connexionfrance.com/news/french-chateau-owner-takes-google-to-court-over-fake-reviews/823140",
       "is_new": true
     },
     {
       "title": "Artie (YC S23) Is Hiring Senior/Staff Engineers and Enterprise AES",
       "link": "https://artie.com/careers",
+      "is_new": false
+    },
+    {
+      "title": "Chrome's P-256 CA distrust is about the intermediate's key, not your site key",
+      "link": "https://cybersecuritynewsreport.com/2026-12-04-chrome-p256-ca-key-distrust-march-2027-check-your-chain.html",
+      "is_new": true
+    },
+    {
+      "title": "Local models are good enough now",
+      "link": "https://www.potluria.com/blog/local-models-are-good-enough-now",
+      "is_new": false
+    },
+    {
+      "title": "Mainline Linux 7.1 on the $29 Cubie A7Z – Dual 4-Lane ISP and Open NPU",
+      "link": "http://allthingsembedded.blogspot.com/2026/12/cubie-a7z-v2-boot-up-on-mainline-linux.html",
+      "is_new": true
+    },
+    {
+      "title": "Show HN: Plastic disk force chain simulator",
+      "link": "https://forcechains.jkool.dev/",
+      "is_new": true
+    },
+    {
+      "title": "Build a 100% Local Family Medical Companion on Mac with Google MedGemma 2",
+      "link": "https://ashutoshai.com/showcase/guides/local-family-medical-companion",
+      "is_new": true
+    },
+    {
+      "title": "What It Takes to Make Critical Mineral Recovery Bankable and Insurable",
+      "link": "https://ccsi.columbia.edu/news/what-it-takes-to-make-critical-mineral-recovery-bankable-and-insurable/",
+      "is_new": true
+    },
+    {
+      "title": "Style in body is now valid HTML",
+      "link": "https://olliewilliams.xyz/blog/style-in-body-now-valid/",
+      "is_new": true
+    }
+  ],
+  "removed": [
+    {
+      "title": "Mid-conversation system instructions in the Gemini API",
+      "link": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
       "is_new": true
     },
     {
@@ -88,11 +190,6 @@
       "is_new": false
     },
     {
-      "title": "Local models are good enough now",
-      "link": "https://www.potluria.com/blog/local-models-are-good-enough-now",
-      "is_new": true
-    },
-    {
       "title": "Project Gutenberg stuck offline after vandal turns book pages into link farm",
       "link": "https://www.theregister.com/security/2026/12/04/project-gutenberg-stuck-offline-after-vandal-turns-book-pages-into-smut-link-farm/5314326",
       "is_new": true
@@ -123,11 +220,6 @@
       "is_new": true
     },
     {
-      "title": "The bitter lesson for agent memory",
-      "link": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
-      "is_new": false
-    },
-    {
       "title": "An Antikythera Field Trip",
       "link": "https://analogue.press/p/an-antikythera-field-trip",
       "is_new": true
@@ -151,113 +243,6 @@
       "title": "The need for at least a third mobile OS option",
       "link": "https://blog.ovalerio.net/archives/3359",
       "is_new": false
-    }
-  ],
-  "removed": [
-    {
-      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-      "link": "https://www.anthropic.com/news/joint-statement-cryptography",
-      "is_new": false
-    },
-    {
-      "title": "I gave Claude a $100 drone and some instructions",
-      "link": "https://oleksgorpynich.com/blog/claude-drone",
-      "is_new": false
-    },
-    {
-      "title": "OpenBridge, a modern standard for industrial UIs",
-      "link": "https://www.openbridge.no",
-      "is_new": false
-    },
-    {
-      "title": "Open Music Theory",
-      "link": "https://viva.pressbooks.pub/openmusictheory/",
-      "is_new": false
-    },
-    {
-      "title": "Stanford Lecture: Dr. Don Knuth – Claude and the Art of Computer Programming",
-      "link": "https://www.youtube.com/watch?v=-1AajkwngqM",
-      "is_new": true
-    },
-    {
-      "title": "WordPress Plugin WP Rocket CVE-2026-125812: Exploits in the Wild, Dissected",
-      "link": "https://noc.org/articles/wp-rocket-vulnerability-exploit-cve-2026-125812",
-      "is_new": true
-    },
-    {
-      "title": "Linux 7.3 on a stock 4 MB Macintosh Plus",
-      "link": "https://github.com/ActionRetro/nugget-linux",
-      "is_new": false
-    },
-    {
-      "title": "Mistral Vibe: The coding agent for chonky codebases",
-      "link": "https://mistral.ai/products/vibe/",
-      "is_new": false
-    },
-    {
-      "title": "Two-Photon Mesoscope",
-      "link": "https://github.com/benkrasnow/Two_photon_mesoscope",
-      "is_new": true
-    },
-    {
-      "title": "Unlimited SVG Works: Projection of Visual Worlds into SVG-Anything",
-      "link": "https://github.com/baidu/Unlimited-SVG/",
-      "is_new": true
-    },
-    {
-      "title": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
-      "link": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
-      "is_new": true
-    },
-    {
-      "title": "Handling dates and times in SQL queries with PostgreSQL",
-      "link": "https://www.mon-code.net/post/186/handling-dates-and-times-in-sql-queries-with-postgresql",
-      "is_new": true
-    },
-    {
-      "title": "Yes, P-256 is probably cooked",
-      "link": "https://www.int08h.com/post/how-cooked-are-your-keys/",
-      "is_new": false
-    },
-    {
-      "title": "DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166",
-      "link": "https://dreamstation.systems/personal/dkimdebian.html",
-      "is_new": false
-    },
-    {
-      "title": "Cryptography rumors are getting more specific",
-      "link": "https://www.johndcook.com/blog/2026/12/05/dlp-attack/",
-      "is_new": true
-    },
-    {
-      "title": "Owls in Towels",
-      "link": "https://owlsintowels.org/",
-      "is_new": false
-    },
-    {
-      "title": "They should be dead: how snow insects survive freezing temps",
-      "link": "https://www.quantamagazine.org/they-should-be-dead-how-snow-insects-survive-freezing-temps-20261204/",
-      "is_new": true
-    },
-    {
-      "title": "Science fiction for people who hate science fiction",
-      "link": "https://classicsofsciencefiction.com/2026/12/05/science-fiction-for-people-who-hate-science-fiction/",
-      "is_new": false
-    },
-    {
-      "title": "Does a worm have thoughts? A conversation with biologist Michael Levin",
-      "link": "https://new.life.com/stories-details/michael-levin-consciousness",
-      "is_new": true
-    },
-    {
-      "title": "Your Attention Costs $100k",
-      "link": "https://tornikeo.com/your-attention-costs-100k/",
-      "is_new": false
-    },
-    {
-      "title": "A Statement on Replacing Ed25519, and on Quantum-Secure Polyproto",
-      "link": "https://polyproto.org/blog/2026/12/04/pqc-situation/",
-      "is_new": true
     }
   ]
 }
