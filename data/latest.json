@@ -1,65 +1,167 @@
 {
-  "crawled_at": "2026-12-08 09:19",
-  "prev_crawled_at": "2026-12-07 19:56",
+  "crawled_at": "2026-12-08 20:36",
+  "prev_crawled_at": "2026-12-08 09:19",
   "items": [
     {
-      "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
-      "link": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
+      "title": "Ten years ago I asked HN for help",
+      "link": "https://news.ycombinator.com/item?id=50805617",
       "is_new": true
     },
     {
       "title": "Thank You HN: Six Years of Mathematics",
       "link": "https://news.ycombinator.com/item?id=50798828",
+      "is_new": false
+    },
+    {
+      "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
+      "link": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
+      "is_new": false
+    },
+    {
+      "title": "Ask HN: Is learning a waste of time?",
+      "link": "https://news.ycombinator.com/item?id=50797973",
+      "is_new": false
+    },
+    {
+      "title": "Jeveration: A frozen vision-language model –> 512 px image as one decision",
+      "link": "https://carol-lyh.github.io/Jeveration/",
       "is_new": true
     },
     {
-      "title": "21-Year-Old Linux Kernel Flaw Enables Firewall Bypass via Crafted IPv6 Packets",
+      "title": "Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'",
+      "link": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/",
+      "is_new": true
+    },
+    {
+      "title": "Finding a zero-day RCE in Zoom's custom video codec",
+      "link": "https://mrbruh.com/zoom/",
+      "is_new": true
+    },
+    {
+      "title": "Alpöge claims proofs for ABC, Vojta, and other major number theory conjectures",
+      "link": "https://twitter.com/__alpoge__/status/2130080183470411888",
+      "is_new": true
+    },
+    {
+      "title": "21-year-old Linux kernel flaw enables firewall bypass via crafted IPv6 packets",
       "link": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/",
+      "is_new": false
+    },
+    {
+      "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
+      "link": "https://news.ycombinator.com/item?id=50796504",
+      "is_new": false
+    },
+    {
+      "title": "They are vibecoding in the field",
+      "link": "https://fig.blue/posts/they-are-vibecoding-in-the-field/",
+      "is_new": false
+    },
+    {
+      "title": "Wikipedia pageviews in R: statistics articles lost >50% of readers in 4 years",
+      "link": "https://datascienceplus.com/wikipedia-pageviews-in-r-statistics-articles-lost-more-than-half-their-readers-in-four-years/",
+      "is_new": true
+    },
+    {
+      "title": "Neural Deformable Optimizer: a learned iterative solver for cloth simulation",
+      "link": "https://zhoujingyu.com/nedo/",
+      "is_new": true
+    },
+    {
+      "title": "Clx 0.6.0: Lua native compiler passes Lua 5.5.1 test suite",
+      "link": "https://news.ycombinator.com/item?id=50782864",
+      "is_new": true
+    },
+    {
+      "title": "Zeit AI (YC S24) is hiring a product engineer (London)",
+      "link": "https://jobs.ashbyhq.com/zeit-ai/92c655b7-3369-4a8d-8bff-07c53beda593",
       "is_new": true
     },
     {
       "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
       "link": "https://cohere.com/blog/transcribe-2",
+      "is_new": false
+    },
+    {
+      "title": "Chrome Prerendering Is Weird",
+      "link": "https://tombennet.dev/blog/chrome-prerendering-is-weird",
       "is_new": true
     },
     {
-      "title": "They are vibecoding in the field",
-      "link": "https://fig.blue/posts/they-are-vibecoding-in-the-field/",
+      "title": "Show HN: I found a dead Microsoft URL on a $3 shirt and registered it",
+      "link": "https://defyallchallenges.com/",
+      "is_new": false
+    },
+    {
+      "title": "Small acts of kindness matter more than you think (2023)",
+      "link": "https://www.vox.com/even-better/23670005/small-acts-kindness-matter-liking-gap",
+      "is_new": false
+    },
+    {
+      "title": "Real Tracks Are Becoming Too Expensive for Racing Games",
+      "link": "https://www.thedrive.com/news/real-tracks-are-becoming-too-expensive-for-racing-games",
       "is_new": true
+    },
+    {
+      "title": "Critical Vulnerability Chain in TeamViewer Clients",
+      "link": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
+      "is_new": false
+    },
+    {
+      "title": "From a 2000 Motorola T900 pager to an ESP32 Meshtastic node",
+      "link": "https://est900.com/writeup",
+      "is_new": true
+    },
+    {
+      "title": "Asked coding agents to record the problems while working, they recorded nothing",
+      "link": "https://deepsense.ai/blog/harness-engineering-for-coding-agents-9-patterns-for-more-reliable-ai-assisted-development/",
+      "is_new": true
+    },
+    {
+      "title": "Nokia Composer in 512 Bytes",
+      "link": "https://zserge.com/posts/nokia/",
+      "is_new": true
+    },
+    {
+      "title": "First footage of an anglerfish sucking prey into its toothed maw",
+      "link": "https://www.cbc.ca/lite/story/9.7447059",
+      "is_new": false
+    },
+    {
+      "title": "No Internet, No Problem: LoRa for an Off-Grid Alpine Hut",
+      "link": "https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/",
+      "is_new": false
     },
     {
       "title": "Beyond the Theorem Economy",
       "link": "https://davidbessis.substack.com/p/beyond-the-theorem-economy",
+      "is_new": false
+    },
+    {
+      "title": "Let's Make a Theremin",
+      "link": "https://blog.coredump.cx/p/lets-make-a-theremin",
       "is_new": true
     },
     {
-      "title": "Ask HN: Is Learning a Waste of Time?",
-      "link": "https://news.ycombinator.com/item?id=50797973",
-      "is_new": true
+      "title": "So all software is free as in money now?",
+      "link": "https://matduggan.com/so-all-software-is-free-as-in-money-now/",
+      "is_new": false
     },
+    {
+      "title": "Tesla and SpaceX end talks over merger",
+      "link": "https://www.ft.com/content/28e30186-b30d-43b6-bb07-c03611ba39b2",
+      "is_new": false
+    }
+  ],
+  "removed": [
     {
       "title": "AI circular financing, mapped: is there an AI bubble?",
       "link": "https://ai-circular-economy.com/",
       "is_new": true
     },
     {
-      "title": "Small acts of kindness matter more than you think (2023)",
-      "link": "https://www.vox.com/even-better/23670005/small-acts-kindness-matter-liking-gap",
-      "is_new": true
-    },
-    {
-      "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
-      "link": "https://news.ycombinator.com/item?id=50796504",
-      "is_new": true
-    },
-    {
       "title": "OpenRouter has GPT-4 and GPT-3.5 endpoints but they go to GPT-4.1 mini/4o",
       "link": "https://bsky.app/profile/emollick.bsky.social/post/3n3wtotp3ps2d",
-      "is_new": true
-    },
-    {
-      "title": "Critical Vulnerability Chain in TeamViewer Clients",
-      "link": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
       "is_new": true
     },
     {
@@ -108,23 +210,8 @@
       "is_new": true
     },
     {
-      "title": "First footage of an anglerfish sucking prey into its toothed maw",
-      "link": "https://www.cbc.ca/lite/story/9.7447059",
-      "is_new": true
-    },
-    {
-      "title": "No Internet, No Problem: LoRa for an Off-Grid Alpine Hut",
-      "link": "https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/",
-      "is_new": true
-    },
-    {
       "title": "Disruption with GitHub Actions",
       "link": "https://www.githubstatus.com/incidents/53t083fsgv4t",
-      "is_new": true
-    },
-    {
-      "title": "Tesla and SpaceX end talks over merger",
-      "link": "https://www.ft.com/content/28e30186-b30d-43b6-bb07-c03611ba39b2",
       "is_new": true
     },
     {
@@ -133,176 +220,14 @@
       "is_new": true
     },
     {
-      "title": "Show HN: I found a dead Microsoft URL on a $3 shirt and registered it",
-      "link": "https://defyallchallenges.com/",
-      "is_new": true
-    },
-    {
       "title": "Show HN: A map of where your savings would last a lifetime",
       "link": "https://wheretoretire.app",
-      "is_new": true
-    },
-    {
-      "title": "So all software is free as in money now?",
-      "link": "https://matduggan.com/so-all-software-is-free-as-in-money-now/",
       "is_new": true
     },
     {
       "title": "Amiga Books: All models are covered from the A1000 to the A4000",
       "link": "https://commodore.bombjack.org/amiga/",
       "is_new": true
-    }
-  ],
-  "removed": [
-    {
-      "title": "Hardware design rules you should never break",
-      "link": "https://predictabledesigns.com/hardware-design-rules-never-break/",
-      "is_new": true
-    },
-    {
-      "title": "Making open-source models reliable research assistants for mathematicians",
-      "link": "https://hy.tencent.ai/research/hymath?langVersion=en",
-      "is_new": false
-    },
-    {
-      "title": "FreeCAD 26.3 released, moving to three releases a year",
-      "link": "https://github.com/FreeCAD/FreeCAD/releases/tag/26.3",
-      "is_new": true
-    },
-    {
-      "title": "Chess Openings",
-      "link": "https://chess-visualization.joshuadam.com/",
-      "is_new": true
-    },
-    {
-      "title": "I spent $715 trying to claim the Pangram bounty using the LessWrong corpus",
-      "link": "https://www.lesswrong.com/posts/JgPRrqnRHqENDmTCy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the",
-      "is_new": true
-    },
-    {
-      "title": "Visited Links Are Purple",
-      "link": "https://dbushell.com/2026/11/16/visited-links/",
-      "is_new": true
-    },
-    {
-      "title": "Pelican Ride – a 3D ASCII pelican on a bicycle, rendered in a single <pre>",
-      "link": "https://chetaslua.github.io/pelican-ride/",
-      "is_new": true
-    },
-    {
-      "title": "NSA weighing restrictions on AI-powered cryptography work",
-      "link": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
-      "is_new": false
-    },
-    {
-      "title": "Anonymous Lean proof of resolution of singularities",
-      "link": "https://www.math.ias.edu/~bhatt/resolutions/index.html",
-      "is_new": true
-    },
-    {
-      "title": "Cracking the cryptogram in a Zürich law firm's window",
-      "link": "https://www.dogatekin.com/blog/zurich-cryptogram/",
-      "is_new": false
-    },
-    {
-      "title": "Formally verifying Erlang/Elixir programs with embedded Lean proofs",
-      "link": "https://dashbit.co/blog/formally-verifying-erlang-elixir-programs-with-lean",
-      "is_new": true
-    },
-    {
-      "title": "I randomly started caring about coconut water",
-      "link": "https://natewooding.com/blog/how-i-randomly-started-caring-about-coconut-water.html",
-      "is_new": false
-    },
-    {
-      "title": "Open source firmware for MediaTek MT7601U USB WiFi cards",
-      "link": "https://github.com/matu6968/open-mt7601u-fw",
-      "is_new": false
-    },
-    {
-      "title": "Build a 100% Local Family Medical Companion on Mac with Google MedGemma 2",
-      "link": "https://ashutoshai.com/showcase/guides/local-family-medical-companion",
-      "is_new": false
-    },
-    {
-      "title": "Intel confirms hyper-threading flaw across multiple CPU generations",
-      "link": "https://www.techpowerup.com/355512/intel-confirms-hyper-threading-flaw-across-multiple-cpu-generations-no-fix-planned",
-      "is_new": true
-    },
-    {
-      "title": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
-      "link": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
-      "is_new": true
-    },
-    {
-      "title": "Funny Bugs: DMA Myths",
-      "link": "https://blog.tigris.fr/2026/12/02/funny-bugs-dma-myths/",
-      "is_new": true
-    },
-    {
-      "title": "When your kids cut snowflakes this December, teach them prime factorization",
-      "link": "https://moultano.wordpress.com/2026/05/01/cutting-snowflakes-and-prime-factorization/",
-      "is_new": true
-    },
-    {
-      "title": "Show HN: German Enigma Machine Walkthrough",
-      "link": "https://raemond.com/enigma/",
-      "is_new": false
-    },
-    {
-      "title": "Maxwell made DeepSeek-v4.1-Flash on B200s faster than comparable GB300s",
-      "link": "https://www.doubleai.com/research/gb300-speed-on-b200-hardware",
-      "is_new": true
-    },
-    {
-      "title": "The bitter lesson for agent memory",
-      "link": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
-      "is_new": false
-    },
-    {
-      "title": "Quantifying the Mathocalypse",
-      "link": "https://defensesindepth.bio/quantifying-the-mathocalypse/",
-      "is_new": true
-    },
-    {
-      "title": "The Arraylist That Never Moves",
-      "link": "https://shkhuz.github.io/blog/the-arraylist-that-never-moves.html",
-      "is_new": true
-    },
-    {
-      "title": "A Design for a Mechanical Computer",
-      "link": "https://timhutton.github.io/2026/11/30/mechanical-computer.html",
-      "is_new": true
-    },
-    {
-      "title": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
-      "link": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
-      "is_new": false
-    },
-    {
-      "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
-      "link": "https://twitter.com/game00dev/status/2129709935953076495",
-      "is_new": false
-    },
-    {
-      "title": "LLM UI smells and how to avoid them",
-      "link": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
-      "is_new": false
-    },
-    {
-      "title": "How fast can you break an elliptic curve?",
-      "link": "https://ecdlp.live/",
-      "is_new": false
-    },
-    {
-      "title": "Sovereign Agents: The Pathway to Irreversible Loss of Control",
-      "link": "https://www.cnas.org/publications/reports/sovereign-agents",
-      "is_new": true
-    },
-    {
-      "title": "A Wave of Data Leaks in Japan Comes from a Single Marketing Tool",
-      "link": "https://unseen-japan.com/karte-data-leak-japan-banks/",
-      "is_new": false
     }
   ]
 }
