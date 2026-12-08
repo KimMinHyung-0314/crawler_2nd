@@ -1,7 +1,159 @@
 {
-  "crawled_at": "2026-12-07 19:56",
-  "prev_crawled_at": "2026-12-07 10:43",
+  "crawled_at": "2026-12-08 09:19",
+  "prev_crawled_at": "2026-12-07 19:56",
   "items": [
+    {
+      "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
+      "link": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
+      "is_new": true
+    },
+    {
+      "title": "Thank You HN: Six Years of Mathematics",
+      "link": "https://news.ycombinator.com/item?id=50798828",
+      "is_new": true
+    },
+    {
+      "title": "21-Year-Old Linux Kernel Flaw Enables Firewall Bypass via Crafted IPv6 Packets",
+      "link": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/",
+      "is_new": true
+    },
+    {
+      "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
+      "link": "https://cohere.com/blog/transcribe-2",
+      "is_new": true
+    },
+    {
+      "title": "They are vibecoding in the field",
+      "link": "https://fig.blue/posts/they-are-vibecoding-in-the-field/",
+      "is_new": true
+    },
+    {
+      "title": "Beyond the Theorem Economy",
+      "link": "https://davidbessis.substack.com/p/beyond-the-theorem-economy",
+      "is_new": true
+    },
+    {
+      "title": "Ask HN: Is Learning a Waste of Time?",
+      "link": "https://news.ycombinator.com/item?id=50797973",
+      "is_new": true
+    },
+    {
+      "title": "AI circular financing, mapped: is there an AI bubble?",
+      "link": "https://ai-circular-economy.com/",
+      "is_new": true
+    },
+    {
+      "title": "Small acts of kindness matter more than you think (2023)",
+      "link": "https://www.vox.com/even-better/23670005/small-acts-kindness-matter-liking-gap",
+      "is_new": true
+    },
+    {
+      "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
+      "link": "https://news.ycombinator.com/item?id=50796504",
+      "is_new": true
+    },
+    {
+      "title": "OpenRouter has GPT-4 and GPT-3.5 endpoints but they go to GPT-4.1 mini/4o",
+      "link": "https://bsky.app/profile/emollick.bsky.social/post/3n3wtotp3ps2d",
+      "is_new": true
+    },
+    {
+      "title": "Critical Vulnerability Chain in TeamViewer Clients",
+      "link": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
+      "is_new": true
+    },
+    {
+      "title": "Xbox CLI",
+      "link": "https://github.com/xbox/cli/blob/main/docs/README.md",
+      "is_new": true
+    },
+    {
+      "title": "Dehydrated 'water bears' may be able to survive a millennium on Mars",
+      "link": "https://www.psu.edu/news/research/story/dehydrated-water-bears-may-be-able-survive-millennium-mars",
+      "is_new": true
+    },
+    {
+      "title": "P-256, Workhorse Elliptic Curve, Dies at 29",
+      "link": "https://www.int08h.com/post/p-256-obituary/",
+      "is_new": true
+    },
+    {
+      "title": "A Better UTF-8 Automaton",
+      "link": "https://orlp.net/blog/utf8-dfa/",
+      "is_new": true
+    },
+    {
+      "title": "GitHub needs collective moderation primitives",
+      "link": "https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives",
+      "is_new": true
+    },
+    {
+      "title": "No New Crops",
+      "link": "https://ambrook.com/offrange/perspective/no-new-crops",
+      "is_new": true
+    },
+    {
+      "title": "Lawmakers Probe Data Security at ID Verification Firms",
+      "link": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
+      "is_new": true
+    },
+    {
+      "title": "Exit Signs: A deep dive into the backhaul infrastructure of residential proxies",
+      "link": "https://arxiv.org/abs/2612.07426",
+      "is_new": true
+    },
+    {
+      "title": "Converge (YC S23) is hiring a product engineer (NYC)",
+      "link": "https://www.runconverge.com/careers/product-engineer",
+      "is_new": true
+    },
+    {
+      "title": "First footage of an anglerfish sucking prey into its toothed maw",
+      "link": "https://www.cbc.ca/lite/story/9.7447059",
+      "is_new": true
+    },
+    {
+      "title": "No Internet, No Problem: LoRa for an Off-Grid Alpine Hut",
+      "link": "https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/",
+      "is_new": true
+    },
+    {
+      "title": "Disruption with GitHub Actions",
+      "link": "https://www.githubstatus.com/incidents/53t083fsgv4t",
+      "is_new": true
+    },
+    {
+      "title": "Tesla and SpaceX end talks over merger",
+      "link": "https://www.ft.com/content/28e30186-b30d-43b6-bb07-c03611ba39b2",
+      "is_new": true
+    },
+    {
+      "title": "Show HN:GVX - Unprivileged Linux Containers via gVisor (macOS, Windows, Android)",
+      "link": "https://github.com/gfire-sigs/gvx",
+      "is_new": true
+    },
+    {
+      "title": "Show HN: I found a dead Microsoft URL on a $3 shirt and registered it",
+      "link": "https://defyallchallenges.com/",
+      "is_new": true
+    },
+    {
+      "title": "Show HN: A map of where your savings would last a lifetime",
+      "link": "https://wheretoretire.app",
+      "is_new": true
+    },
+    {
+      "title": "So all software is free as in money now?",
+      "link": "https://matduggan.com/so-all-software-is-free-as-in-money-now/",
+      "is_new": true
+    },
+    {
+      "title": "Amiga Books: All models are covered from the A1000 to the A4000",
+      "link": "https://commodore.bombjack.org/amiga/",
+      "is_new": true
+    }
+  ],
+  "removed": [
     {
       "title": "Hardware design rules you should never break",
       "link": "https://predictabledesigns.com/hardware-design-rules-never-break/",
@@ -151,93 +303,6 @@
       "title": "A Wave of Data Leaks in Japan Comes from a Single Marketing Tool",
       "link": "https://unseen-japan.com/karte-data-leak-japan-banks/",
       "is_new": false
-    }
-  ],
-  "removed": [
-    {
-      "title": "Mt. Gox still hasn't finished paying creditors, 12 years on",
-      "link": "https://blog.everstrike.io/mt-gox-repayment-timeline/",
-      "is_new": false
-    },
-    {
-      "title": "Quantization Everywhere with Rotated Fourier Surrogate",
-      "link": "https://arxiv.org/abs/2612.00568",
-      "is_new": true
-    },
-    {
-      "title": "\"ARR\" Stands for \"Fraud\"",
-      "link": "https://maddo.xxx/thoughts/arr-stands-for-fraud.html",
-      "is_new": true
-    },
-    {
-      "title": "Opus 5.5 quietly changed business instructions in 42.8% of enterprise prompts",
-      "link": "https://twitter.com/rohanpaul_ai/status/2128994665320079536",
-      "is_new": true
-    },
-    {
-      "title": "How Hot Are Mitochondria?",
-      "link": "https://matthewleighton.substack.com/p/how-hot-are-mitochondria",
-      "is_new": false
-    },
-    {
-      "title": "Using Kindle Paperwhite first gen (5th gen) in 2026",
-      "link": "https://issei.space/blog/kindle-paperwhite-5th-gen-2026/",
-      "is_new": false
-    },
-    {
-      "title": "Learnings from running an LLM honeypot network",
-      "link": "https://vectoral.com/blog/llm-honeypot-network",
-      "is_new": true
-    },
-    {
-      "title": "FyshOS v0.1 – The First Fyne Desktop Distribution Makes a Splash",
-      "link": "http://fyne.io/blog/2026/12/06/fyshos-0.1/",
-      "is_new": true
-    },
-    {
-      "title": "Robotic dog designed to scare off bears",
-      "link": "https://japannews.yomiuri.co.jp/science-nature/technology/20261018-354306/",
-      "is_new": false
-    },
-    {
-      "title": "French chateau owner takes Google to court over fake reviews",
-      "link": "https://www.connexionfrance.com/news/french-chateau-owner-takes-google-to-court-over-fake-reviews/823140",
-      "is_new": true
-    },
-    {
-      "title": "Artie (YC S23) Is Hiring Senior/Staff Engineers and Enterprise AES",
-      "link": "https://artie.com/careers",
-      "is_new": false
-    },
-    {
-      "title": "Chrome's P-256 CA distrust is about the intermediate's key, not your site key",
-      "link": "https://cybersecuritynewsreport.com/2026-12-04-chrome-p256-ca-key-distrust-march-2027-check-your-chain.html",
-      "is_new": true
-    },
-    {
-      "title": "Local models are good enough now",
-      "link": "https://www.potluria.com/blog/local-models-are-good-enough-now",
-      "is_new": false
-    },
-    {
-      "title": "Mainline Linux 7.1 on the $29 Cubie A7Z – Dual 4-Lane ISP and Open NPU",
-      "link": "http://allthingsembedded.blogspot.com/2026/12/cubie-a7z-v2-boot-up-on-mainline-linux.html",
-      "is_new": true
-    },
-    {
-      "title": "Show HN: Plastic disk force chain simulator",
-      "link": "https://forcechains.jkool.dev/",
-      "is_new": true
-    },
-    {
-      "title": "What It Takes to Make Critical Mineral Recovery Bankable and Insurable",
-      "link": "https://ccsi.columbia.edu/news/what-it-takes-to-make-critical-mineral-recovery-bankable-and-insurable/",
-      "is_new": true
-    },
-    {
-      "title": "Style in body is now valid HTML",
-      "link": "https://olliewilliams.xyz/blog/style-in-body-now-valid/",
-      "is_new": true
     }
   ]
 }
