@@ -1,12 +1,159 @@
 {
-  "crawled_at": "2026-12-08 20:36",
-  "prev_crawled_at": "2026-12-08 09:19",
+  "crawled_at": "2026-12-09 08:01",
+  "prev_crawled_at": "2026-12-08 20:36",
   "items": [
     {
-      "title": "Ten years ago I asked HN for help",
-      "link": "https://news.ycombinator.com/item?id=50805617",
+      "title": "After the Lead Detonation in Iowa",
+      "link": "https://www.science.org/content/blog-post/after-lead-detonation-iowa",
       "is_new": true
     },
+    {
+      "title": "Nano Banana 3",
+      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+      "is_new": true
+    },
+    {
+      "title": "Vega",
+      "link": "https://www.nianticspatial.com/blog/vega",
+      "is_new": true
+    },
+    {
+      "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
+      "link": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+      "is_new": true
+    },
+    {
+      "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+      "link": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+      "is_new": true
+    },
+    {
+      "title": "State of AI, 2026",
+      "link": "https://openrouter.ai/state-of-ai/2026",
+      "is_new": true
+    },
+    {
+      "title": "The New Autodidacts",
+      "link": "https://yalereview.org/article/charlie-tyson-new-autodidacts",
+      "is_new": true
+    },
+    {
+      "title": "Why did big pharmaceutical companies abandon antibiotics?",
+      "link": "https://www.construction-physics.com/p/why-did-big-pharmaceutical-companies",
+      "is_new": true
+    },
+    {
+      "title": "Life has seven secrets but I can only remember one at a time",
+      "link": "https://www.experimental-history.com/p/life-has-seven-secrets-but-i-can",
+      "is_new": true
+    },
+    {
+      "title": "Local LLM development is here?",
+      "link": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
+      "is_new": true
+    },
+    {
+      "title": "Tell HN: Ten years ago I asked HN for help",
+      "link": "https://news.ycombinator.com/item?id=50805617",
+      "is_new": false
+    },
+    {
+      "title": "Ask HN: I'm burned out",
+      "link": "https://news.ycombinator.com/item?id=50808749",
+      "is_new": true
+    },
+    {
+      "title": "The EU is sneaking Chat Control through the backdoor",
+      "link": "https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance",
+      "is_new": true
+    },
+    {
+      "title": "Copilot Fusion",
+      "link": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+      "is_new": true
+    },
+    {
+      "title": "Updates to our Usage Policy and cyber safeguards for cryptanalysis",
+      "link": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
+      "is_new": true
+    },
+    {
+      "title": "Frank Miller has died",
+      "link": "https://www.hollywoodreporter.com/movies/movie-news/frank-miller-dead-batman-dark-knight-returns-sin-city-1236771716/",
+      "is_new": true
+    },
+    {
+      "title": "Security Update Regarding HashiCorp CI Systems",
+      "link": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
+      "is_new": true
+    },
+    {
+      "title": "The War Thunder Forum Closure",
+      "link": "https://forum.warthunder.com/t/the-war-thunder-forum-closure/370315",
+      "is_new": true
+    },
+    {
+      "title": "Alpöge claims proofs for ABC, Vojta, and other major number theory conjectures",
+      "link": "https://twitter.com/__alpoge__/status/2130080183470411888",
+      "is_new": false
+    },
+    {
+      "title": "Plasma physics progress towards fusion energy",
+      "link": "https://www.fusionenergybase.com/articles/fusion-physics-part-2-plasma-physics-progress-towards-fusion-energy-lawson-criteria",
+      "is_new": true
+    },
+    {
+      "title": "Solving the 1B Concurrent Connections (C1B) Problem on My Laptop",
+      "link": "https://kyle.cascade.family/posts/solving-the-1-billion-concurrent-connections-c1b-problem-on-my-laptop/",
+      "is_new": true
+    },
+    {
+      "title": "Repair vs. Replace",
+      "link": "https://kaverennedy.substack.com/p/repair-vs-replace",
+      "is_new": true
+    },
+    {
+      "title": "Every infra tool eventually hosts a Minecraft server",
+      "link": "https://zydra.sh/articles/every-infra-tool-eventually-hosts-a-minecraft-server/",
+      "is_new": true
+    },
+    {
+      "title": "Show HN: FiiO Snowsky Disc player custom firmware",
+      "link": "https://github.com/olegantonyan/discfw",
+      "is_new": true
+    },
+    {
+      "title": "Repurposing dark fiber for high-resolution surveillance of urban wildlife",
+      "link": "https://www.nature.com/articles/s43247-025-02904-y",
+      "is_new": true
+    },
+    {
+      "title": "Show HN: Platen Reader, a free and OSS EPUB Reader for iOS and Mac",
+      "link": "https://shahidhussain.com/projects/platen-reader/",
+      "is_new": true
+    },
+    {
+      "title": "The Singularity",
+      "link": "https://www.math.columbia.edu/~woit/wordpress/?p=16037",
+      "is_new": true
+    },
+    {
+      "title": "QuestDB (YC S20) Is Hiring a Core Database Engineer",
+      "link": "https://questdb.com/careers/core-database-engineer/",
+      "is_new": true
+    },
+    {
+      "title": "Show HN: Gaussian Splat of a Blue Morpho Didius",
+      "link": "https://superspl.at/scene/5a0f9818",
+      "is_new": true
+    },
+    {
+      "title": "Measuring the impact of ads on Netflix",
+      "link": "https://netflixtechblog.com/to-catch-an-uplift-measuring-the-impact-of-ads-on-netflix-b5f3e838b56d",
+      "is_new": true
+    }
+  ],
+  "removed": [
     {
       "title": "Thank You HN: Six Years of Mathematics",
       "link": "https://news.ycombinator.com/item?id=50798828",
@@ -35,11 +182,6 @@
     {
       "title": "Finding a zero-day RCE in Zoom's custom video codec",
       "link": "https://mrbruh.com/zoom/",
-      "is_new": true
-    },
-    {
-      "title": "Alpöge claims proofs for ABC, Vojta, and other major number theory conjectures",
-      "link": "https://twitter.com/__alpoge__/status/2130080183470411888",
       "is_new": true
     },
     {
@@ -151,83 +293,6 @@
       "title": "Tesla and SpaceX end talks over merger",
       "link": "https://www.ft.com/content/28e30186-b30d-43b6-bb07-c03611ba39b2",
       "is_new": false
-    }
-  ],
-  "removed": [
-    {
-      "title": "AI circular financing, mapped: is there an AI bubble?",
-      "link": "https://ai-circular-economy.com/",
-      "is_new": true
-    },
-    {
-      "title": "OpenRouter has GPT-4 and GPT-3.5 endpoints but they go to GPT-4.1 mini/4o",
-      "link": "https://bsky.app/profile/emollick.bsky.social/post/3n3wtotp3ps2d",
-      "is_new": true
-    },
-    {
-      "title": "Xbox CLI",
-      "link": "https://github.com/xbox/cli/blob/main/docs/README.md",
-      "is_new": true
-    },
-    {
-      "title": "Dehydrated 'water bears' may be able to survive a millennium on Mars",
-      "link": "https://www.psu.edu/news/research/story/dehydrated-water-bears-may-be-able-survive-millennium-mars",
-      "is_new": true
-    },
-    {
-      "title": "P-256, Workhorse Elliptic Curve, Dies at 29",
-      "link": "https://www.int08h.com/post/p-256-obituary/",
-      "is_new": true
-    },
-    {
-      "title": "A Better UTF-8 Automaton",
-      "link": "https://orlp.net/blog/utf8-dfa/",
-      "is_new": true
-    },
-    {
-      "title": "GitHub needs collective moderation primitives",
-      "link": "https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives",
-      "is_new": true
-    },
-    {
-      "title": "No New Crops",
-      "link": "https://ambrook.com/offrange/perspective/no-new-crops",
-      "is_new": true
-    },
-    {
-      "title": "Lawmakers Probe Data Security at ID Verification Firms",
-      "link": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
-      "is_new": true
-    },
-    {
-      "title": "Exit Signs: A deep dive into the backhaul infrastructure of residential proxies",
-      "link": "https://arxiv.org/abs/2612.07426",
-      "is_new": true
-    },
-    {
-      "title": "Converge (YC S23) is hiring a product engineer (NYC)",
-      "link": "https://www.runconverge.com/careers/product-engineer",
-      "is_new": true
-    },
-    {
-      "title": "Disruption with GitHub Actions",
-      "link": "https://www.githubstatus.com/incidents/53t083fsgv4t",
-      "is_new": true
-    },
-    {
-      "title": "Show HN:GVX - Unprivileged Linux Containers via gVisor (macOS, Windows, Android)",
-      "link": "https://github.com/gfire-sigs/gvx",
-      "is_new": true
-    },
-    {
-      "title": "Show HN: A map of where your savings would last a lifetime",
-      "link": "https://wheretoretire.app",
-      "is_new": true
-    },
-    {
-      "title": "Amiga Books: All models are covered from the A1000 to the A4000",
-      "link": "https://commodore.bombjack.org/amiga/",
-      "is_new": true
     }
   ]
 }
