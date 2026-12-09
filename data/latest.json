@@ -1,80 +1,167 @@
 {
-  "crawled_at": "2026-12-09 08:01",
-  "prev_crawled_at": "2026-12-08 20:36",
+  "crawled_at": "2026-12-09 18:25",
+  "prev_crawled_at": "2026-12-09 08:01",
   "items": [
     {
-      "title": "After the Lead Detonation in Iowa",
-      "link": "https://www.science.org/content/blog-post/after-lead-detonation-iowa",
+      "title": "Anneal – Formal verification for Rust programs in Lean 4",
+      "link": "https://github.com/google/anneal",
       "is_new": true
     },
     {
       "title": "Nano Banana 3",
       "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+      "is_new": false
+    },
+    {
+      "title": "Kodak Revives Microfilm for Long-Term Records Preservation",
+      "link": "https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/",
       "is_new": true
     },
     {
-      "title": "Vega",
-      "link": "https://www.nianticspatial.com/blog/vega",
+      "title": "The Intel 8087 chip: logarithm algorithms",
+      "link": "http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html",
       "is_new": true
     },
     {
       "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
       "link": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+      "is_new": false
+    },
+    {
+      "title": "Chrome switched config signing from P-256 to hybrid post-quantum MLDSA and P-256",
+      "link": "https://twitter.com/paulmillr/status/2129049156719427881",
       "is_new": true
     },
     {
       "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
       "link": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+      "is_new": false
+    },
+    {
+      "title": "The 10 Levels of Shader Math",
+      "link": "https://fragcoord.xyz/t/tf1bv2g5",
+      "is_new": true
+    },
+    {
+      "title": "Vega",
+      "link": "https://www.nianticspatial.com/blog/vega",
+      "is_new": false
+    },
+    {
+      "title": "Building a networking switch ASIC chip",
+      "link": "https://essenceia.github.io/projects/expresso/",
       "is_new": true
     },
     {
       "title": "State of AI, 2026",
       "link": "https://openrouter.ai/state-of-ai/2026",
-      "is_new": true
+      "is_new": false
     },
     {
-      "title": "The New Autodidacts",
-      "link": "https://yalereview.org/article/charlie-tyson-new-autodidacts",
+      "title": "Daemonless.io: Over 160 native FreeBSD OCI containers",
+      "link": "https://daemonless.io/",
       "is_new": true
     },
     {
       "title": "Why did big pharmaceutical companies abandon antibiotics?",
       "link": "https://www.construction-physics.com/p/why-did-big-pharmaceutical-companies",
-      "is_new": true
-    },
-    {
-      "title": "Life has seven secrets but I can only remember one at a time",
-      "link": "https://www.experimental-history.com/p/life-has-seven-secrets-but-i-can",
-      "is_new": true
+      "is_new": false
     },
     {
       "title": "Local LLM development is here?",
       "link": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
+      "is_new": false
+    },
+    {
+      "title": "Lapis Lazuli Found in Japan for First Time in Niigata",
+      "link": "https://japan-forward.com/lapis-lazuli-niigata-itoigawa-first-discovery/",
       "is_new": true
     },
+    {
+      "title": "Ask HN: I'm burned out",
+      "link": "https://news.ycombinator.com/item?id=50808749",
+      "is_new": false
+    },
+    {
+      "title": "Cloudflare CLI (cf) 1.0 is now generally available",
+      "link": "https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/",
+      "is_new": true
+    },
+    {
+      "title": "I am curious about the anti-AI motivations",
+      "link": "https://twitter.com/ID_AA_Carmack/status/2130364067005251907",
+      "is_new": true
+    },
+    {
+      "title": "The New Autodidacts",
+      "link": "https://yalereview.org/article/charlie-tyson-new-autodidacts",
+      "is_new": false
+    },
+    {
+      "title": "Plasma physics progress towards fusion energy",
+      "link": "https://www.fusionenergybase.com/articles/fusion-physics-part-2-plasma-physics-progress-towards-fusion-energy-lawson-criteria",
+      "is_new": false
+    },
+    {
+      "title": "Life has seven secrets but I can only remember one at a time",
+      "link": "https://www.experimental-history.com/p/life-has-seven-secrets-but-i-can",
+      "is_new": false
+    },
+    {
+      "title": "Ed448 – Goldilocks and Elliptic Curve Cryptography",
+      "link": "https://www.johndcook.com/blog/2026/12/06/ed448/",
+      "is_new": true
+    },
+    {
+      "title": "The War Thunder Forum Closure",
+      "link": "https://forum.warthunder.com/t/the-war-thunder-forum-closure/370315",
+      "is_new": false
+    },
+    {
+      "title": "Updates to our Usage Policy and cyber safeguards for cryptanalysis",
+      "link": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
+      "is_new": false
+    },
+    {
+      "title": "Windows Subsystem for macOS",
+      "link": "https://github.com/mxhm11cr/WSM",
+      "is_new": true
+    },
+    {
+      "title": "The drive to 'daylight' London's buried waterways",
+      "link": "https://www.theguardian.com/environment/2026/dec/06/london-buried-rivers-should-we-dig-them-up-daylight",
+      "is_new": true
+    },
+    {
+      "title": "The EU is sneaking Chat Control through the backdoor",
+      "link": "https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance",
+      "is_new": false
+    },
+    {
+      "title": "Solving the 1B Concurrent Connections (C1B) Problem on My Laptop",
+      "link": "https://kyle.cascade.family/posts/solving-the-1-billion-concurrent-connections-c1b-problem-on-my-laptop/",
+      "is_new": false
+    },
+    {
+      "title": "Security Update Regarding HashiCorp CI Systems",
+      "link": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
+      "is_new": false
+    },
+    {
+      "title": "After the Lead Detonation in Iowa",
+      "link": "https://www.science.org/content/blog-post/after-lead-detonation-iowa",
+      "is_new": false
+    }
+  ],
+  "removed": [
     {
       "title": "Tell HN: Ten years ago I asked HN for help",
       "link": "https://news.ycombinator.com/item?id=50805617",
       "is_new": false
     },
     {
-      "title": "Ask HN: I'm burned out",
-      "link": "https://news.ycombinator.com/item?id=50808749",
-      "is_new": true
-    },
-    {
-      "title": "The EU is sneaking Chat Control through the backdoor",
-      "link": "https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance",
-      "is_new": true
-    },
-    {
       "title": "Copilot Fusion",
       "link": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
-      "is_new": true
-    },
-    {
-      "title": "Updates to our Usage Policy and cyber safeguards for cryptanalysis",
-      "link": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
       "is_new": true
     },
     {
@@ -83,29 +170,9 @@
       "is_new": true
     },
     {
-      "title": "Security Update Regarding HashiCorp CI Systems",
-      "link": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
-      "is_new": true
-    },
-    {
-      "title": "The War Thunder Forum Closure",
-      "link": "https://forum.warthunder.com/t/the-war-thunder-forum-closure/370315",
-      "is_new": true
-    },
-    {
       "title": "Alpöge claims proofs for ABC, Vojta, and other major number theory conjectures",
       "link": "https://twitter.com/__alpoge__/status/2130080183470411888",
       "is_new": false
-    },
-    {
-      "title": "Plasma physics progress towards fusion energy",
-      "link": "https://www.fusionenergybase.com/articles/fusion-physics-part-2-plasma-physics-progress-towards-fusion-energy-lawson-criteria",
-      "is_new": true
-    },
-    {
-      "title": "Solving the 1B Concurrent Connections (C1B) Problem on My Laptop",
-      "link": "https://kyle.cascade.family/posts/solving-the-1-billion-concurrent-connections-c1b-problem-on-my-laptop/",
-      "is_new": true
     },
     {
       "title": "Repair vs. Replace",
@@ -151,148 +218,6 @@
       "title": "Measuring the impact of ads on Netflix",
       "link": "https://netflixtechblog.com/to-catch-an-uplift-measuring-the-impact-of-ads-on-netflix-b5f3e838b56d",
       "is_new": true
-    }
-  ],
-  "removed": [
-    {
-      "title": "Thank You HN: Six Years of Mathematics",
-      "link": "https://news.ycombinator.com/item?id=50798828",
-      "is_new": false
-    },
-    {
-      "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
-      "link": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
-      "is_new": false
-    },
-    {
-      "title": "Ask HN: Is learning a waste of time?",
-      "link": "https://news.ycombinator.com/item?id=50797973",
-      "is_new": false
-    },
-    {
-      "title": "Jeveration: A frozen vision-language model –> 512 px image as one decision",
-      "link": "https://carol-lyh.github.io/Jeveration/",
-      "is_new": true
-    },
-    {
-      "title": "Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'",
-      "link": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/",
-      "is_new": true
-    },
-    {
-      "title": "Finding a zero-day RCE in Zoom's custom video codec",
-      "link": "https://mrbruh.com/zoom/",
-      "is_new": true
-    },
-    {
-      "title": "21-year-old Linux kernel flaw enables firewall bypass via crafted IPv6 packets",
-      "link": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/",
-      "is_new": false
-    },
-    {
-      "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
-      "link": "https://news.ycombinator.com/item?id=50796504",
-      "is_new": false
-    },
-    {
-      "title": "They are vibecoding in the field",
-      "link": "https://fig.blue/posts/they-are-vibecoding-in-the-field/",
-      "is_new": false
-    },
-    {
-      "title": "Wikipedia pageviews in R: statistics articles lost >50% of readers in 4 years",
-      "link": "https://datascienceplus.com/wikipedia-pageviews-in-r-statistics-articles-lost-more-than-half-their-readers-in-four-years/",
-      "is_new": true
-    },
-    {
-      "title": "Neural Deformable Optimizer: a learned iterative solver for cloth simulation",
-      "link": "https://zhoujingyu.com/nedo/",
-      "is_new": true
-    },
-    {
-      "title": "Clx 0.6.0: Lua native compiler passes Lua 5.5.1 test suite",
-      "link": "https://news.ycombinator.com/item?id=50782864",
-      "is_new": true
-    },
-    {
-      "title": "Zeit AI (YC S24) is hiring a product engineer (London)",
-      "link": "https://jobs.ashbyhq.com/zeit-ai/92c655b7-3369-4a8d-8bff-07c53beda593",
-      "is_new": true
-    },
-    {
-      "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
-      "link": "https://cohere.com/blog/transcribe-2",
-      "is_new": false
-    },
-    {
-      "title": "Chrome Prerendering Is Weird",
-      "link": "https://tombennet.dev/blog/chrome-prerendering-is-weird",
-      "is_new": true
-    },
-    {
-      "title": "Show HN: I found a dead Microsoft URL on a $3 shirt and registered it",
-      "link": "https://defyallchallenges.com/",
-      "is_new": false
-    },
-    {
-      "title": "Small acts of kindness matter more than you think (2023)",
-      "link": "https://www.vox.com/even-better/23670005/small-acts-kindness-matter-liking-gap",
-      "is_new": false
-    },
-    {
-      "title": "Real Tracks Are Becoming Too Expensive for Racing Games",
-      "link": "https://www.thedrive.com/news/real-tracks-are-becoming-too-expensive-for-racing-games",
-      "is_new": true
-    },
-    {
-      "title": "Critical Vulnerability Chain in TeamViewer Clients",
-      "link": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
-      "is_new": false
-    },
-    {
-      "title": "From a 2000 Motorola T900 pager to an ESP32 Meshtastic node",
-      "link": "https://est900.com/writeup",
-      "is_new": true
-    },
-    {
-      "title": "Asked coding agents to record the problems while working, they recorded nothing",
-      "link": "https://deepsense.ai/blog/harness-engineering-for-coding-agents-9-patterns-for-more-reliable-ai-assisted-development/",
-      "is_new": true
-    },
-    {
-      "title": "Nokia Composer in 512 Bytes",
-      "link": "https://zserge.com/posts/nokia/",
-      "is_new": true
-    },
-    {
-      "title": "First footage of an anglerfish sucking prey into its toothed maw",
-      "link": "https://www.cbc.ca/lite/story/9.7447059",
-      "is_new": false
-    },
-    {
-      "title": "No Internet, No Problem: LoRa for an Off-Grid Alpine Hut",
-      "link": "https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/",
-      "is_new": false
-    },
-    {
-      "title": "Beyond the Theorem Economy",
-      "link": "https://davidbessis.substack.com/p/beyond-the-theorem-economy",
-      "is_new": false
-    },
-    {
-      "title": "Let's Make a Theremin",
-      "link": "https://blog.coredump.cx/p/lets-make-a-theremin",
-      "is_new": true
-    },
-    {
-      "title": "So all software is free as in money now?",
-      "link": "https://matduggan.com/so-all-software-is-free-as-in-money-now/",
-      "is_new": false
-    },
-    {
-      "title": "Tesla and SpaceX end talks over merger",
-      "link": "https://www.ft.com/content/28e30186-b30d-43b6-bb07-c03611ba39b2",
-      "is_new": false
     }
   ]
 }
