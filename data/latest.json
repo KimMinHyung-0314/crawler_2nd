@@ -1,32 +1,159 @@
 {
-  "crawled_at": "2026-12-10 09:33",
-  "prev_crawled_at": "2026-12-09 18:25",
+  "crawled_at": "2026-12-10 23:59",
+  "prev_crawled_at": "2026-12-10 09:33",
   "items": [
+    {
+      "title": "GitHub Sponsors took a $1k fee on a $1k donation",
+      "link": "https://hyperknot.com/blog/github-sponsors-fee-bug/",
+      "is_new": true
+    },
+    {
+      "title": "Danish nonprofit Facebook alternative passed its two-year user goal in two days",
+      "link": "https://maccus.fr/en/theta-danish-social-network/",
+      "is_new": true
+    },
+    {
+      "title": "Qwen-SVG",
+      "link": "https://github.com/QwenLM/Qwen-SVG",
+      "is_new": true
+    },
+    {
+      "title": "Cloudflare's forced withdrawal of 1.1.1.1 from Belgium",
+      "link": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
+      "is_new": true
+    },
+    {
+      "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+      "link": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+      "is_new": true
+    },
+    {
+      "title": "Raspberry Pi 5 sees suspend to RAM support",
+      "link": "https://blog.adafruit.com/2026/12/07/raspberry-pi-5-finally-sees-suspend-to-ram-support/",
+      "is_new": true
+    },
+    {
+      "title": "Programming Vehicles in Games",
+      "link": "https://wassimulator.com/blog/programming-vehicles-in-games",
+      "is_new": true
+    },
+    {
+      "title": "Apple tests locking iPhone apps over missed device payments",
+      "link": "https://geekspin.co/apple-tests-locking-iphone-apps-over-missed-device-payments/",
+      "is_new": true
+    },
+    {
+      "title": "Run iOS 27 as an App on Android",
+      "link": "https://github.com/tiann/iDroid",
+      "is_new": true
+    },
+    {
+      "title": "Wonder where generic drug names come from? Two women in Chicago, that's where",
+      "link": "https://www.latimes.com/business/lazarus/la-fi-lazarus-drug-names-20190719-story.html",
+      "is_new": true
+    },
     {
       "title": "The internet needs new locks. Don't let NSA pick them",
       "link": "https://soghoian.net/blog/internet-needs-new-locks/",
+      "is_new": false
+    },
+    {
+      "title": "Vevo Is Ending Operations, but the Music Videos Will Remain",
+      "link": "https://www.rollingstone.com/music/music-news/vevo-ending-operations-music-videos-1235672327/",
+      "is_new": true
+    },
+    {
+      "title": "Why Postgres synchronous replication doesn't have to cost 3x",
+      "link": "https://clickhouse.com/blog/why-postgres-synchronous-replication-doesnt-have-to-cost-3x",
+      "is_new": true
+    },
+    {
+      "title": "Surviving the RAMpocalypse: swap, zram and zswap on Linux",
+      "link": "https://blog.bosscher.ch/posts/linux_memory_hierarchy/",
+      "is_new": true
+    },
+    {
+      "title": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
+      "link": "https://github.com/facebookresearch/universal-brain",
+      "is_new": true
+    },
+    {
+      "title": "Stolen ebike recovery, the FLIT way",
+      "link": "https://flit.bike/stolen-ebike-recovery-the-flit-way/",
+      "is_new": true
+    },
+    {
+      "title": "Unpatched Critical Vulnerabilities in Orjson",
+      "link": "https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/",
       "is_new": true
     },
     {
       "title": "Olo – A whole desktop for Linux, in the spirit of BeOS",
       "link": "https://olo-desktop.com/",
+      "is_new": false
+    },
+    {
+      "title": "Fortinet confirms FortiManager auth bypass exploited in the wild (CVSS 9.6)",
+      "link": "https://www.fortiguard.com/psirt/FG-IR-26-290",
       "is_new": true
     },
     {
-      "title": "After Oakland installed classroom air purifiers, kids missed less school",
-      "link": "https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/",
+      "title": "How to Cite a Fried Egg",
+      "link": "https://joinreboot.org/p/how-to-cite-a-fried-egg",
       "is_new": true
     },
     {
-      "title": "Theta – A foundation model trained on neural network weights directly",
-      "link": "https://weightspacelabs.ai/theta/",
+      "title": "Toaster – Turns whatever’s playing into live Strudel code",
+      "link": "https://toaster.locust.lol",
+      "is_new": true
+    },
+    {
+      "title": "Learning differential equations from noisy time series on CPU in O(1) memory",
+      "link": "https://causisresearch.com/notes/odes-in-constant-memory/",
+      "is_new": true
+    },
+    {
+      "title": "Unbricking six Google WiFi pucks for $7, by rubberducking Claude past every wall",
+      "link": "https://ollyconn.com/2026/05/27/unbricking-six-google-wifi-pucks/",
       "is_new": true
     },
     {
       "title": ".NET Framework flaw lets unauthenticated attackers run code",
       "link": "https://radar.cloudflare.com/zero-wire/dotnet-framework-aspnet-iis-rce",
+      "is_new": false
+    },
+    {
+      "title": "Theta – A foundation model trained on neural network weights directly",
+      "link": "https://weightspacelabs.ai/theta/",
+      "is_new": false
+    },
+    {
+      "title": "Simplefold2: Efficient Biomolecular Co-Folding with Transformers",
+      "link": "https://github.com/apple-aiml-research/ml-simplefold",
       "is_new": true
     },
+    {
+      "title": "Cisco Secure Email Gateway: unauthenticated root RCE under active exploitation",
+      "link": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW",
+      "is_new": false
+    },
+    {
+      "title": "A better description of LSM trees",
+      "link": "https://www.scattered-thoughts.net/writing/a-better-description-of-lsm-trees/",
+      "is_new": true
+    },
+    {
+      "title": "After Oakland installed classroom air purifiers, kids missed less school",
+      "link": "https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/",
+      "is_new": false
+    },
+    {
+      "title": "FBI hack hit more than 100k people, including judges, White House staff",
+      "link": "https://www.reuters.com/legal/government/shinyhunters-fbi-hack-hit-more-than-100000-people-including-judges-white-house-2026-12-10/",
+      "is_new": true
+    }
+  ],
+  "removed": [
     {
       "title": "GPUI Has Its Own Repository",
       "link": "https://zed.dev/blog/gpui-own-repository",
@@ -65,11 +192,6 @@
     {
       "title": "Backblaze customer found a tracking pixel that sent user file names to LinkedIn",
       "link": "https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/",
-      "is_new": true
-    },
-    {
-      "title": "Cisco Secure Email Gateway: unauthenticated root RCE under active exploitation",
-      "link": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW",
       "is_new": true
     },
     {
@@ -151,153 +273,6 @@
       "title": "Moon Bounce Elint: The monitoring of Soviet radars by way of the moon [pdf]",
       "link": "https://www.cia.gov/resources/csi/static/Moon-Bounce-Elint.pdf",
       "is_new": true
-    }
-  ],
-  "removed": [
-    {
-      "title": "Anneal – Formal verification for Rust programs in Lean 4",
-      "link": "https://github.com/google/anneal",
-      "is_new": true
-    },
-    {
-      "title": "Nano Banana 3",
-      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
-      "is_new": false
-    },
-    {
-      "title": "Kodak Revives Microfilm for Long-Term Records Preservation",
-      "link": "https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/",
-      "is_new": true
-    },
-    {
-      "title": "The Intel 8087 chip: logarithm algorithms",
-      "link": "http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html",
-      "is_new": true
-    },
-    {
-      "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
-      "link": "https://web.eecs.umich.edu/~paulgrub/essay.html",
-      "is_new": false
-    },
-    {
-      "title": "Chrome switched config signing from P-256 to hybrid post-quantum MLDSA and P-256",
-      "link": "https://twitter.com/paulmillr/status/2129049156719427881",
-      "is_new": true
-    },
-    {
-      "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
-      "link": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
-      "is_new": false
-    },
-    {
-      "title": "Vega",
-      "link": "https://www.nianticspatial.com/blog/vega",
-      "is_new": false
-    },
-    {
-      "title": "Building a networking switch ASIC chip",
-      "link": "https://essenceia.github.io/projects/expresso/",
-      "is_new": true
-    },
-    {
-      "title": "State of AI, 2026",
-      "link": "https://openrouter.ai/state-of-ai/2026",
-      "is_new": false
-    },
-    {
-      "title": "Daemonless.io: Over 160 native FreeBSD OCI containers",
-      "link": "https://daemonless.io/",
-      "is_new": true
-    },
-    {
-      "title": "Why did big pharmaceutical companies abandon antibiotics?",
-      "link": "https://www.construction-physics.com/p/why-did-big-pharmaceutical-companies",
-      "is_new": false
-    },
-    {
-      "title": "Local LLM development is here?",
-      "link": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
-      "is_new": false
-    },
-    {
-      "title": "Lapis Lazuli Found in Japan for First Time in Niigata",
-      "link": "https://japan-forward.com/lapis-lazuli-niigata-itoigawa-first-discovery/",
-      "is_new": true
-    },
-    {
-      "title": "Ask HN: I'm burned out",
-      "link": "https://news.ycombinator.com/item?id=50808749",
-      "is_new": false
-    },
-    {
-      "title": "Cloudflare CLI (cf) 1.0 is now generally available",
-      "link": "https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/",
-      "is_new": true
-    },
-    {
-      "title": "I am curious about the anti-AI motivations",
-      "link": "https://twitter.com/ID_AA_Carmack/status/2130364067005251907",
-      "is_new": true
-    },
-    {
-      "title": "The New Autodidacts",
-      "link": "https://yalereview.org/article/charlie-tyson-new-autodidacts",
-      "is_new": false
-    },
-    {
-      "title": "Plasma physics progress towards fusion energy",
-      "link": "https://www.fusionenergybase.com/articles/fusion-physics-part-2-plasma-physics-progress-towards-fusion-energy-lawson-criteria",
-      "is_new": false
-    },
-    {
-      "title": "Life has seven secrets but I can only remember one at a time",
-      "link": "https://www.experimental-history.com/p/life-has-seven-secrets-but-i-can",
-      "is_new": false
-    },
-    {
-      "title": "Ed448 – Goldilocks and Elliptic Curve Cryptography",
-      "link": "https://www.johndcook.com/blog/2026/12/06/ed448/",
-      "is_new": true
-    },
-    {
-      "title": "The War Thunder Forum Closure",
-      "link": "https://forum.warthunder.com/t/the-war-thunder-forum-closure/370315",
-      "is_new": false
-    },
-    {
-      "title": "Updates to our Usage Policy and cyber safeguards for cryptanalysis",
-      "link": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
-      "is_new": false
-    },
-    {
-      "title": "Windows Subsystem for macOS",
-      "link": "https://github.com/mxhm11cr/WSM",
-      "is_new": true
-    },
-    {
-      "title": "The drive to 'daylight' London's buried waterways",
-      "link": "https://www.theguardian.com/environment/2026/dec/06/london-buried-rivers-should-we-dig-them-up-daylight",
-      "is_new": true
-    },
-    {
-      "title": "The EU is sneaking Chat Control through the backdoor",
-      "link": "https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance",
-      "is_new": false
-    },
-    {
-      "title": "Solving the 1B Concurrent Connections (C1B) Problem on My Laptop",
-      "link": "https://kyle.cascade.family/posts/solving-the-1-billion-concurrent-connections-c1b-problem-on-my-laptop/",
-      "is_new": false
-    },
-    {
-      "title": "Security Update Regarding HashiCorp CI Systems",
-      "link": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
-      "is_new": false
-    },
-    {
-      "title": "After the Lead Detonation in Iowa",
-      "link": "https://www.science.org/content/blog-post/after-lead-detonation-iowa",
-      "is_new": false
     }
   ]
 }
