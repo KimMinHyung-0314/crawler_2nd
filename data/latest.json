@@ -1,7 +1,159 @@
 {
-  "crawled_at": "2026-12-09 18:25",
-  "prev_crawled_at": "2026-12-09 08:01",
+  "crawled_at": "2026-12-10 09:33",
+  "prev_crawled_at": "2026-12-09 18:25",
   "items": [
+    {
+      "title": "The internet needs new locks. Don't let NSA pick them",
+      "link": "https://soghoian.net/blog/internet-needs-new-locks/",
+      "is_new": true
+    },
+    {
+      "title": "Olo – A whole desktop for Linux, in the spirit of BeOS",
+      "link": "https://olo-desktop.com/",
+      "is_new": true
+    },
+    {
+      "title": "After Oakland installed classroom air purifiers, kids missed less school",
+      "link": "https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/",
+      "is_new": true
+    },
+    {
+      "title": "Theta – A foundation model trained on neural network weights directly",
+      "link": "https://weightspacelabs.ai/theta/",
+      "is_new": true
+    },
+    {
+      "title": ".NET Framework flaw lets unauthenticated attackers run code",
+      "link": "https://radar.cloudflare.com/zero-wire/dotnet-framework-aspnet-iis-rce",
+      "is_new": true
+    },
+    {
+      "title": "GPUI Has Its Own Repository",
+      "link": "https://zed.dev/blog/gpui-own-repository",
+      "is_new": true
+    },
+    {
+      "title": "LibreOffice downloads and donations surge as Europe grows wary of US tech",
+      "link": "https://www.theregister.com/software/2026/12/08/libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech/5315394",
+      "is_new": true
+    },
+    {
+      "title": "Proofs for Free",
+      "link": "https://elm-lang.org/news/proofs-for-free",
+      "is_new": true
+    },
+    {
+      "title": "Dario Amodei approved torrenting 5M books from LibGen, lawsuit filings say",
+      "link": "https://twitter.com/i/trending/2130681329087906197",
+      "is_new": true
+    },
+    {
+      "title": "Plants That Live Off Fungi",
+      "link": "https://www.mushroom-appreciation.com/mycoheterotrophic-plants.html",
+      "is_new": true
+    },
+    {
+      "title": "Show HN: NearAuth – Your phone being next to your laptop is the second factor",
+      "link": "https://nearauth.ai/continuous-authentication",
+      "is_new": true
+    },
+    {
+      "title": "HashiCorp has identified unauthorized access to HCP Terraform",
+      "link": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844",
+      "is_new": true
+    },
+    {
+      "title": "Backblaze customer found a tracking pixel that sent user file names to LinkedIn",
+      "link": "https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/",
+      "is_new": true
+    },
+    {
+      "title": "Cisco Secure Email Gateway: unauthenticated root RCE under active exploitation",
+      "link": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW",
+      "is_new": true
+    },
+    {
+      "title": "Ask HN: What are the best resources/examples for writing well?",
+      "link": "https://news.ycombinator.com/item?id=50820868",
+      "is_new": true
+    },
+    {
+      "title": "SwiftCrossUI",
+      "link": "https://swiftcrossui.dev",
+      "is_new": true
+    },
+    {
+      "title": "How much water and electricity does AI use?",
+      "link": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/",
+      "is_new": true
+    },
+    {
+      "title": "Google AI Ultra plan in eligible coding agents",
+      "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+      "is_new": true
+    },
+    {
+      "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
+      "link": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+      "is_new": true
+    },
+    {
+      "title": "Bluefin goes distroless, rebuilt on GNOME OS from source",
+      "link": "https://docs.projectbluefin.io/blog/welcome-to-the-all-new-bluefin/",
+      "is_new": true
+    },
+    {
+      "title": "Microsoft Patches 1,300 Flaws, Warns of Exchange Zero-Day",
+      "link": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
+      "is_new": true
+    },
+    {
+      "title": "Understanding the VP ≠ VNP Proof",
+      "link": "https://www.daniellowengrub.com/blog/2026/11/29/vnp",
+      "is_new": true
+    },
+    {
+      "title": "Nvidia 10Q",
+      "link": "https://www.sec.gov/edgar/browse/?CIK=1045810",
+      "is_new": true
+    },
+    {
+      "title": "Quantum attacks on ECC within the block times of most cryptocurrencies",
+      "link": "https://arxiv.org/abs/2612.13694",
+      "is_new": true
+    },
+    {
+      "title": "The 10 Levels of Shader Math",
+      "link": "https://fragcoord.xyz/t/tf1bv2g5",
+      "is_new": false
+    },
+    {
+      "title": "Anthropic announces Explore, a Claude artifacts app store",
+      "link": "https://claude.com/resources/articles/explore-artifacts",
+      "is_new": true
+    },
+    {
+      "title": "Zerostack Client SDK – the Unix-like library for building agents",
+      "link": "https://crates.io/crates/zerostack-client-sdk",
+      "is_new": true
+    },
+    {
+      "title": "Solving the K8s-1M Problem",
+      "link": "https://kyle.cascade.family/posts/solving-the-k8s-1m-problem/",
+      "is_new": true
+    },
+    {
+      "title": "Show HN: A modeling kernel for architecture based on paper surfaces, built solo",
+      "link": "https://commonplace-technologies.github.io/kernel/testbed/",
+      "is_new": true
+    },
+    {
+      "title": "Moon Bounce Elint: The monitoring of Soviet radars by way of the moon [pdf]",
+      "link": "https://www.cia.gov/resources/csi/static/Moon-Bounce-Elint.pdf",
+      "is_new": true
+    }
+  ],
+  "removed": [
     {
       "title": "Anneal – Formal verification for Rust programs in Lean 4",
       "link": "https://github.com/google/anneal",
@@ -36,11 +188,6 @@
       "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
       "link": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
       "is_new": false
-    },
-    {
-      "title": "The 10 Levels of Shader Math",
-      "link": "https://fragcoord.xyz/t/tf1bv2g5",
-      "is_new": true
     },
     {
       "title": "Vega",
@@ -151,73 +298,6 @@
       "title": "After the Lead Detonation in Iowa",
       "link": "https://www.science.org/content/blog-post/after-lead-detonation-iowa",
       "is_new": false
-    }
-  ],
-  "removed": [
-    {
-      "title": "Tell HN: Ten years ago I asked HN for help",
-      "link": "https://news.ycombinator.com/item?id=50805617",
-      "is_new": false
-    },
-    {
-      "title": "Copilot Fusion",
-      "link": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
-      "is_new": true
-    },
-    {
-      "title": "Frank Miller has died",
-      "link": "https://www.hollywoodreporter.com/movies/movie-news/frank-miller-dead-batman-dark-knight-returns-sin-city-1236771716/",
-      "is_new": true
-    },
-    {
-      "title": "Alpöge claims proofs for ABC, Vojta, and other major number theory conjectures",
-      "link": "https://twitter.com/__alpoge__/status/2130080183470411888",
-      "is_new": false
-    },
-    {
-      "title": "Repair vs. Replace",
-      "link": "https://kaverennedy.substack.com/p/repair-vs-replace",
-      "is_new": true
-    },
-    {
-      "title": "Every infra tool eventually hosts a Minecraft server",
-      "link": "https://zydra.sh/articles/every-infra-tool-eventually-hosts-a-minecraft-server/",
-      "is_new": true
-    },
-    {
-      "title": "Show HN: FiiO Snowsky Disc player custom firmware",
-      "link": "https://github.com/olegantonyan/discfw",
-      "is_new": true
-    },
-    {
-      "title": "Repurposing dark fiber for high-resolution surveillance of urban wildlife",
-      "link": "https://www.nature.com/articles/s43247-025-02904-y",
-      "is_new": true
-    },
-    {
-      "title": "Show HN: Platen Reader, a free and OSS EPUB Reader for iOS and Mac",
-      "link": "https://shahidhussain.com/projects/platen-reader/",
-      "is_new": true
-    },
-    {
-      "title": "The Singularity",
-      "link": "https://www.math.columbia.edu/~woit/wordpress/?p=16037",
-      "is_new": true
-    },
-    {
-      "title": "QuestDB (YC S20) Is Hiring a Core Database Engineer",
-      "link": "https://questdb.com/careers/core-database-engineer/",
-      "is_new": true
-    },
-    {
-      "title": "Show HN: Gaussian Splat of a Blue Morpho Didius",
-      "link": "https://superspl.at/scene/5a0f9818",
-      "is_new": true
-    },
-    {
-      "title": "Measuring the impact of ads on Netflix",
-      "link": "https://netflixtechblog.com/to-catch-an-uplift-measuring-the-impact-of-ads-on-netflix-b5f3e838b56d",
-      "is_new": true
     }
   ]
 }
