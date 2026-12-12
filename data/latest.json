@@ -1,7 +1,159 @@
 {
-  "crawled_at": "2026-12-11 16:33",
-  "prev_crawled_at": "2026-12-10 23:59",
+  "crawled_at": "2026-12-12 10:06",
+  "prev_crawled_at": "2026-12-11 16:33",
   "items": [
+    {
+      "title": "GPT-6.3 Astra",
+      "link": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "is_new": true
+    },
+    {
+      "title": "Cosmopolitan v5.0",
+      "link": "https://github.com/jart/cosmopolitan/releases/tag/5.0.0",
+      "is_new": true
+    },
+    {
+      "title": "Portable Markdown – A PDF Alternative",
+      "link": "https://portablemarkdown.com",
+      "is_new": true
+    },
+    {
+      "title": "Show HN: I built a retro game console for my kids",
+      "link": "https://simedw.com/2026/12/10/skiva-retro-console/",
+      "is_new": true
+    },
+    {
+      "title": "Jank is being renamed to ClojureNative",
+      "link": "https://jank-lang.org/blog/2026-12-11-clojurenative/",
+      "is_new": true
+    },
+    {
+      "title": "Detecting unreported random number generation in scientific papers",
+      "link": "https://moreisdifferent.blog/p/detecting-random-number-generator",
+      "is_new": true
+    },
+    {
+      "title": "OpenFace – A permanent archive for open-source AI models",
+      "link": "https://openface.co/",
+      "is_new": true
+    },
+    {
+      "title": "PostHog got attacked and what we're doing about it",
+      "link": "https://posthog.com/blog/posthog-attack-dec-2026",
+      "is_new": true
+    },
+    {
+      "title": "A kind thing more people should do",
+      "link": "https://unturnedhovel.bearblog.dev/a-really-kind-thing-more-people-should-do/",
+      "is_new": true
+    },
+    {
+      "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+      "link": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+      "is_new": true
+    },
+    {
+      "title": "MSNightmare, researcher who disclosed 14 Windows zero days, reportedly dead",
+      "link": "https://blog.projectnightcrawler.dev/posts/2026-12-10-yes-he-is-indeed-gone-and-it-is-difficult-to-process/",
+      "is_new": true
+    },
+    {
+      "title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
+      "link": "https://arxiv.org/abs/2509.24372",
+      "is_new": true
+    },
+    {
+      "title": "Lean is cool, but have you heard of Dafny?",
+      "link": "https://gavinray97.github.io/blog/lean-is-cool-but-have-you-heard-of-dafny",
+      "is_new": true
+    },
+    {
+      "title": "Crush v1.0",
+      "link": "https://github.com/charmbracelet/crush/releases/tag/v1.0.0",
+      "is_new": true
+    },
+    {
+      "title": "Radius",
+      "link": "https://earendil.com/posts/radius/",
+      "is_new": true
+    },
+    {
+      "title": "A Statement from Cryptography Researchers",
+      "link": "https://cryptography-letter.ai",
+      "is_new": true
+    },
+    {
+      "title": "France's first electronic instrument library to open in Saint-Denis",
+      "link": "https://djmag.com/news/frances-first-electronic-instrument-library-open-saint-denis",
+      "is_new": true
+    },
+    {
+      "title": "My bike was stolen. I tracked it down and got it back",
+      "link": "https://duggan.ie/posts/my-bike-was-stolen-i-tracked-it-down-and-got-it-back",
+      "is_new": true
+    },
+    {
+      "title": "IBM banning communications about HashiCorp incident",
+      "link": "https://twitter.com/GergelyOrosz/status/2131474363119800642",
+      "is_new": true
+    },
+    {
+      "title": "RISC-V ISA Manuals Ratified as ISO/IEC 26791 International Standards",
+      "link": "https://riscv.org/blog/riscv-isa-iso-iec-26791-international-standard/",
+      "is_new": true
+    },
+    {
+      "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
+      "link": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+      "is_new": true
+    },
+    {
+      "title": "Ask HN: Technical books for learning AI?",
+      "link": "https://news.ycombinator.com/item?id=50854831",
+      "is_new": true
+    },
+    {
+      "title": "Compromising Global Passport, Visa and Immigration Systems",
+      "link": "https://eaton-works.com/2026/12/10/god-mode-at-the-border/",
+      "is_new": true
+    },
+    {
+      "title": "Claude suspected I was removing DRM from Kindle books I own and shut itself down",
+      "link": "https://twitter.com/jcenters/status/2131159012800626885",
+      "is_new": true
+    },
+    {
+      "title": "Drones that land on live power lines and recharge from the magnetic field",
+      "link": "https://blog.adafruit.com/2026/11/18/drones-that-land-on-live-power-lines-and-recharge-from-the-magnetic-field/",
+      "is_new": true
+    },
+    {
+      "title": "Secret Squares: Why Do Quadratic Forms Rule Physics?",
+      "link": "https://galileo-unbound.blog/2026/12/02/secret-squares-why-do-quadratic-forms-rule-physics/",
+      "is_new": true
+    },
+    {
+      "title": "Designing fault-tolerant industrial networks: Lessons learned the hard way",
+      "link": "https://iiotjob.com/blog/designing-fault-tolerant-industrial-networks-lessons-only-senior-engineers-learn",
+      "is_new": true
+    },
+    {
+      "title": "Earliest evidence of human ancestors butchering an elephant, 2.6M years ago",
+      "link": "https://www.smithsonianmag.com/smart-news/researchers-in-ethiopia-unearthed-the-earliest-evidence-of-human-ancestors-butchering-an-elephant-2-millions-years-ago-180990020/",
+      "is_new": true
+    },
+    {
+      "title": "Show HN: Danish public transport isochrones computed in the browser",
+      "link": "https://www.isochrone.dk/",
+      "is_new": true
+    },
+    {
+      "title": "The Oscillating Pendulum Is Bamboozling",
+      "link": "https://chillphysicsenjoyer.substack.com/p/the-oscillating-pendulum-is-bamboozling",
+      "is_new": true
+    }
+  ],
+  "removed": [
     {
       "title": "Is your son an open source AI hacker?",
       "link": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
@@ -151,148 +303,6 @@
       "title": "Qwen-SVG",
       "link": "https://github.com/QwenLM/Qwen-SVG",
       "is_new": false
-    }
-  ],
-  "removed": [
-    {
-      "title": "GitHub Sponsors took a $1k fee on a $1k donation",
-      "link": "https://hyperknot.com/blog/github-sponsors-fee-bug/",
-      "is_new": true
-    },
-    {
-      "title": "Danish nonprofit Facebook alternative passed its two-year user goal in two days",
-      "link": "https://maccus.fr/en/theta-danish-social-network/",
-      "is_new": true
-    },
-    {
-      "title": "Cloudflare's forced withdrawal of 1.1.1.1 from Belgium",
-      "link": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
-      "is_new": true
-    },
-    {
-      "title": "Raspberry Pi 5 sees suspend to RAM support",
-      "link": "https://blog.adafruit.com/2026/12/07/raspberry-pi-5-finally-sees-suspend-to-ram-support/",
-      "is_new": true
-    },
-    {
-      "title": "Programming Vehicles in Games",
-      "link": "https://wassimulator.com/blog/programming-vehicles-in-games",
-      "is_new": true
-    },
-    {
-      "title": "Apple tests locking iPhone apps over missed device payments",
-      "link": "https://geekspin.co/apple-tests-locking-iphone-apps-over-missed-device-payments/",
-      "is_new": true
-    },
-    {
-      "title": "Run iOS 27 as an App on Android",
-      "link": "https://github.com/tiann/iDroid",
-      "is_new": true
-    },
-    {
-      "title": "Wonder where generic drug names come from? Two women in Chicago, that's where",
-      "link": "https://www.latimes.com/business/lazarus/la-fi-lazarus-drug-names-20190719-story.html",
-      "is_new": true
-    },
-    {
-      "title": "The internet needs new locks. Don't let NSA pick them",
-      "link": "https://soghoian.net/blog/internet-needs-new-locks/",
-      "is_new": false
-    },
-    {
-      "title": "Vevo Is Ending Operations, but the Music Videos Will Remain",
-      "link": "https://www.rollingstone.com/music/music-news/vevo-ending-operations-music-videos-1235672327/",
-      "is_new": true
-    },
-    {
-      "title": "Why Postgres synchronous replication doesn't have to cost 3x",
-      "link": "https://clickhouse.com/blog/why-postgres-synchronous-replication-doesnt-have-to-cost-3x",
-      "is_new": true
-    },
-    {
-      "title": "Surviving the RAMpocalypse: swap, zram and zswap on Linux",
-      "link": "https://blog.bosscher.ch/posts/linux_memory_hierarchy/",
-      "is_new": true
-    },
-    {
-      "title": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
-      "link": "https://github.com/facebookresearch/universal-brain",
-      "is_new": true
-    },
-    {
-      "title": "Stolen ebike recovery, the FLIT way",
-      "link": "https://flit.bike/stolen-ebike-recovery-the-flit-way/",
-      "is_new": true
-    },
-    {
-      "title": "Unpatched Critical Vulnerabilities in Orjson",
-      "link": "https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/",
-      "is_new": true
-    },
-    {
-      "title": "Olo – A whole desktop for Linux, in the spirit of BeOS",
-      "link": "https://olo-desktop.com/",
-      "is_new": false
-    },
-    {
-      "title": "Fortinet confirms FortiManager auth bypass exploited in the wild (CVSS 9.6)",
-      "link": "https://www.fortiguard.com/psirt/FG-IR-26-290",
-      "is_new": true
-    },
-    {
-      "title": "How to Cite a Fried Egg",
-      "link": "https://joinreboot.org/p/how-to-cite-a-fried-egg",
-      "is_new": true
-    },
-    {
-      "title": "Toaster – Turns whatever’s playing into live Strudel code",
-      "link": "https://toaster.locust.lol",
-      "is_new": true
-    },
-    {
-      "title": "Learning differential equations from noisy time series on CPU in O(1) memory",
-      "link": "https://causisresearch.com/notes/odes-in-constant-memory/",
-      "is_new": true
-    },
-    {
-      "title": "Unbricking six Google WiFi pucks for $7, by rubberducking Claude past every wall",
-      "link": "https://ollyconn.com/2026/05/27/unbricking-six-google-wifi-pucks/",
-      "is_new": true
-    },
-    {
-      "title": ".NET Framework flaw lets unauthenticated attackers run code",
-      "link": "https://radar.cloudflare.com/zero-wire/dotnet-framework-aspnet-iis-rce",
-      "is_new": false
-    },
-    {
-      "title": "Theta – A foundation model trained on neural network weights directly",
-      "link": "https://weightspacelabs.ai/theta/",
-      "is_new": false
-    },
-    {
-      "title": "Simplefold2: Efficient Biomolecular Co-Folding with Transformers",
-      "link": "https://github.com/apple-aiml-research/ml-simplefold",
-      "is_new": true
-    },
-    {
-      "title": "Cisco Secure Email Gateway: unauthenticated root RCE under active exploitation",
-      "link": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW",
-      "is_new": false
-    },
-    {
-      "title": "A better description of LSM trees",
-      "link": "https://www.scattered-thoughts.net/writing/a-better-description-of-lsm-trees/",
-      "is_new": true
-    },
-    {
-      "title": "After Oakland installed classroom air purifiers, kids missed less school",
-      "link": "https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/",
-      "is_new": false
-    },
-    {
-      "title": "FBI hack hit more than 100k people, including judges, White House staff",
-      "link": "https://www.reuters.com/legal/government/shinyhunters-fbi-hack-hit-more-than-100000-people-including-judges-white-house-2026-12-10/",
-      "is_new": true
     }
   ]
 }
