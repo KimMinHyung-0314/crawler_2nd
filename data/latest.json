@@ -1,7 +1,159 @@
 {
-  "crawled_at": "2026-12-13 01:26",
-  "prev_crawled_at": "2026-12-12 10:06",
+  "crawled_at": "2026-12-13 15:43",
+  "prev_crawled_at": "2026-12-13 01:26",
   "items": [
+    {
+      "title": "I found re-used images in Alzheimer's papers",
+      "link": "https://science.caseyhandmer.com/alzheimers/",
+      "is_new": true
+    },
+    {
+      "title": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
+      "link": "https://math.mit.edu/~drew/erh/",
+      "is_new": true
+    },
+    {
+      "title": "Memory safe C and C++, checked at compile time",
+      "link": "https://safe-c-project.github.io/",
+      "is_new": true
+    },
+    {
+      "title": "The abc conjecture [pdf]",
+      "link": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
+      "is_new": true
+    },
+    {
+      "title": "Extracting Smart Home Device Firmware with Electromagnetic Fault Injection",
+      "link": "https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md",
+      "is_new": true
+    },
+    {
+      "title": "S-Transistors Reports 99.86% Pilot-Line Wafer Yield for Graphene Transistors",
+      "link": "https://quantumcomputingreport.com/s-transistors-reports-99-86-pilot-line-wafer-yield-for-graphene-based-superconducting-transistors/",
+      "is_new": true
+    },
+    {
+      "title": "Installing PWA just became way easier",
+      "link": "https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/",
+      "is_new": true
+    },
+    {
+      "title": "Where does P-256 live in a passport?",
+      "link": "https://unmitigatedrisk.com/2026/12/where-does-p-256-live-in-a-passport/",
+      "is_new": true
+    },
+    {
+      "title": "Cat Petting Simulator",
+      "link": "https://pet-the-cat.pages.dev/",
+      "is_new": true
+    },
+    {
+      "title": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
+      "link": "https://github.com/McFredward/TableTop-Beamer",
+      "is_new": true
+    },
+    {
+      "title": "SSH-only operating system for the Macintosh SE",
+      "link": "https://tinkerdifferent.com/threads/i-wrote-an-ssh-only-operating-system-for-the-macintosh-se-no-mac-os-underneath.5766/",
+      "is_new": true
+    },
+    {
+      "title": "Unblockable Communication with Gravity [pdf]",
+      "link": "https://arxiv.org/abs/2511.16710",
+      "is_new": true
+    },
+    {
+      "title": "Zinc: An OCaml Bytecode CPU on FPGA",
+      "link": "https://www.tunbury.org/2026/12/02/zinc-fpga/",
+      "is_new": true
+    },
+    {
+      "title": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
+      "link": "https://www.openwall.com/lists/oss-security/2026/12/12/5",
+      "is_new": true
+    },
+    {
+      "title": "Play accordion on your laptop keyboard",
+      "link": "https://tylerwhughes.com/accordion/",
+      "is_new": true
+    },
+    {
+      "title": "Ask HN: What are your favorite niche books?",
+      "link": "https://news.ycombinator.com/item?id=50865757",
+      "is_new": false
+    },
+    {
+      "title": "Critical security update in Home Assistant 2026.12.2",
+      "link": "https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/",
+      "is_new": true
+    },
+    {
+      "title": "Acorn Computers co-founder Chris Curry dies aged 80",
+      "link": "https://www.bbc.co.uk/news/articles/cw62p1pevy79o",
+      "is_new": true
+    },
+    {
+      "title": "Teaching distributed SQLite to agree on what time it is",
+      "link": "https://philipotoole.com/teaching-distributed-sqlite-to-agree-on-what-time-it-is/",
+      "is_new": true
+    },
+    {
+      "title": "Building a 3″ 1S Toothpick FPV Drone",
+      "link": "https://www.jakobmaier.at/posts/3-inch-toothpick-drone/",
+      "is_new": true
+    },
+    {
+      "title": "BMDS – Bare Metal Do Stuff",
+      "link": "https://github.com/jthwho/bmds",
+      "is_new": true
+    },
+    {
+      "title": "How Diplomats See the World",
+      "link": "https://asteriskmag.com/issues/15/how-diplomats-see-the-world",
+      "is_new": false
+    },
+    {
+      "title": "An Agreement with André, and What's Next",
+      "link": "https://rubycentral.org/news/an-agreement-and-whats-next/",
+      "is_new": true
+    },
+    {
+      "title": "The Squishy Physics Behind Sticky Notes",
+      "link": "https://now.tufts.edu/2026/11/30/squishy-physics-behind-sticky-notes",
+      "is_new": true
+    },
+    {
+      "title": "Seagate has sold out all of next years HDD supply, raising prices to test demand",
+      "link": "https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage",
+      "is_new": true
+    },
+    {
+      "title": "Algebraic Independence of Odd Zeta Values [pdf]",
+      "link": "https://github.com/openai/math/blob/main/preprints/Algebraic-independence-of-odd-zeta-values-December-11-2026/paper.pdf",
+      "is_new": true
+    },
+    {
+      "title": "SciFi Book Awards Browser",
+      "link": "https://claude.ai/artifact/LFheRdvYsk5K48BocLPCSb#grid",
+      "is_new": true
+    },
+    {
+      "title": "Stop the STOP CSAM Act",
+      "link": "https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/",
+      "is_new": true
+    },
+    {
+      "title": "A Brain Tumor Patient's Journey",
+      "link": "https://www.denizcemonduygu.com/2026/12/a-brain-tumor-patients-journey/",
+      "is_new": true
+    },
+    {
+      "title": "Debian Linux on 2020 iPad Pro with A12Z SoC",
+      "link": "https://github.com/Pauli1Go/a12z-linux",
+      "is_new": true
+    }
+  ],
+  "removed": [
     {
       "title": "Apple Store Employees Sign Customers Up for Auto-Renewing Trial Without Consent",
       "link": "https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups",
@@ -40,11 +192,6 @@
     {
       "title": "Where We Live, and Where We Don't",
       "link": "https://wherewelive.bogachev.fr/",
-      "is_new": true
-    },
-    {
-      "title": "How Diplomats See the World",
-      "link": "https://asteriskmag.com/issues/15/how-diplomats-see-the-world",
       "is_new": true
     },
     {
@@ -113,11 +260,6 @@
       "is_new": true
     },
     {
-      "title": "What are your favorite niche books?",
-      "link": "https://news.ycombinator.com/item?id=50865757",
-      "is_new": true
-    },
-    {
       "title": "Majority of proposed data centres in Texas do not have customers",
       "link": "https://www.ft.com/content/e6e26762-735b-4501-adae-aa2a164eb914",
       "is_new": true
@@ -150,113 +292,6 @@
     {
       "title": "Off-CPU latency profiling on Linux is an unsolved problem (by choice)",
       "link": "https://nyanpasu64.gitlab.io/blog/perf-off-cpu-profiling/",
-      "is_new": true
-    }
-  ],
-  "removed": [
-    {
-      "title": "OpenFace – A permanent archive for open-source AI models",
-      "link": "https://openface.co/",
-      "is_new": true
-    },
-    {
-      "title": "PostHog got attacked and what we're doing about it",
-      "link": "https://posthog.com/blog/posthog-attack-dec-2026",
-      "is_new": true
-    },
-    {
-      "title": "A kind thing more people should do",
-      "link": "https://unturnedhovel.bearblog.dev/a-really-kind-thing-more-people-should-do/",
-      "is_new": true
-    },
-    {
-      "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
-      "link": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
-      "is_new": true
-    },
-    {
-      "title": "MSNightmare, researcher who disclosed 14 Windows zero days, reportedly dead",
-      "link": "https://blog.projectnightcrawler.dev/posts/2026-12-10-yes-he-is-indeed-gone-and-it-is-difficult-to-process/",
-      "is_new": true
-    },
-    {
-      "title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
-      "link": "https://arxiv.org/abs/2509.24372",
-      "is_new": true
-    },
-    {
-      "title": "Lean is cool, but have you heard of Dafny?",
-      "link": "https://gavinray97.github.io/blog/lean-is-cool-but-have-you-heard-of-dafny",
-      "is_new": true
-    },
-    {
-      "title": "Crush v1.0",
-      "link": "https://github.com/charmbracelet/crush/releases/tag/v1.0.0",
-      "is_new": true
-    },
-    {
-      "title": "Radius",
-      "link": "https://earendil.com/posts/radius/",
-      "is_new": true
-    },
-    {
-      "title": "France's first electronic instrument library to open in Saint-Denis",
-      "link": "https://djmag.com/news/frances-first-electronic-instrument-library-open-saint-denis",
-      "is_new": true
-    },
-    {
-      "title": "IBM banning communications about HashiCorp incident",
-      "link": "https://twitter.com/GergelyOrosz/status/2131474363119800642",
-      "is_new": true
-    },
-    {
-      "title": "RISC-V ISA Manuals Ratified as ISO/IEC 26791 International Standards",
-      "link": "https://riscv.org/blog/riscv-isa-iso-iec-26791-international-standard/",
-      "is_new": true
-    },
-    {
-      "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
-      "link": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
-      "is_new": true
-    },
-    {
-      "title": "Compromising Global Passport, Visa and Immigration Systems",
-      "link": "https://eaton-works.com/2026/12/10/god-mode-at-the-border/",
-      "is_new": true
-    },
-    {
-      "title": "Claude suspected I was removing DRM from Kindle books I own and shut itself down",
-      "link": "https://twitter.com/jcenters/status/2131159012800626885",
-      "is_new": true
-    },
-    {
-      "title": "Drones that land on live power lines and recharge from the magnetic field",
-      "link": "https://blog.adafruit.com/2026/11/18/drones-that-land-on-live-power-lines-and-recharge-from-the-magnetic-field/",
-      "is_new": true
-    },
-    {
-      "title": "Secret Squares: Why Do Quadratic Forms Rule Physics?",
-      "link": "https://galileo-unbound.blog/2026/12/02/secret-squares-why-do-quadratic-forms-rule-physics/",
-      "is_new": true
-    },
-    {
-      "title": "Designing fault-tolerant industrial networks: Lessons learned the hard way",
-      "link": "https://iiotjob.com/blog/designing-fault-tolerant-industrial-networks-lessons-only-senior-engineers-learn",
-      "is_new": true
-    },
-    {
-      "title": "Earliest evidence of human ancestors butchering an elephant, 2.6M years ago",
-      "link": "https://www.smithsonianmag.com/smart-news/researchers-in-ethiopia-unearthed-the-earliest-evidence-of-human-ancestors-butchering-an-elephant-2-millions-years-ago-180990020/",
-      "is_new": true
-    },
-    {
-      "title": "Show HN: Danish public transport isochrones computed in the browser",
-      "link": "https://www.isochrone.dk/",
-      "is_new": true
-    },
-    {
-      "title": "The Oscillating Pendulum Is Bamboozling",
-      "link": "https://chillphysicsenjoyer.substack.com/p/the-oscillating-pendulum-is-bamboozling",
       "is_new": true
     }
   ]
