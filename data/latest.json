@@ -1,22 +1,159 @@
 {
-  "crawled_at": "2026-12-13 15:43",
-  "prev_crawled_at": "2026-12-13 01:26",
+  "crawled_at": "2026-12-14 07:33",
+  "prev_crawled_at": "2026-12-13 15:43",
   "items": [
     {
-      "title": "I found re-used images in Alzheimer's papers",
-      "link": "https://science.caseyhandmer.com/alzheimers/",
+      "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
+      "link": "https://gravitylinux.org/blog/m4-release/",
       "is_new": true
     },
     {
-      "title": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
-      "link": "https://math.mit.edu/~drew/erh/",
+      "title": "AI is writing the equivalent of the public internet every 15 days",
+      "link": "https://www.sid.ai/research/llm-output-vs-human-text",
+      "is_new": true
+    },
+    {
+      "title": "Ask HN: What are you working on? (December 2026)",
+      "link": "https://news.ycombinator.com/item?id=50880426",
+      "is_new": true
+    },
+    {
+      "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+      "link": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
+      "is_new": true
+    },
+    {
+      "title": "Native macOS on OnePlus Pad 2 Pro",
+      "link": "https://github.com/yzddmr6/onepluspad-2pro-macos/blob/main/README.en.md",
+      "is_new": true
+    },
+    {
+      "title": "The SØPHIA Android app can spot undercover cop cars using WiFi and Bluetooth",
+      "link": "https://www.thedrive.com/news/your-phone-can-spot-undercover-cop-cars-for-you-using-wifi-and-bluetooth",
+      "is_new": true
+    },
+    {
+      "title": "Google Fi adds Verizon as a second 5G network",
+      "link": "https://blog.google/products-and-platforms/products/google-fi-wireless/super-network/",
+      "is_new": true
+    },
+    {
+      "title": "Consider the Lobster (2004) [pdf]",
+      "link": "https://www.columbia.edu/~col8/lobsterarticle.pdf",
+      "is_new": true
+    },
+    {
+      "title": "Bild AI (YC W25) Is a Founding Product Engineer",
+      "link": "https://jobs.ashbyhq.com/bild-ai/f147abf8-7548-46e4-bf0f-5873fdf16036",
+      "is_new": true
+    },
+    {
+      "title": "First steps on a new server",
+      "link": "https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/",
+      "is_new": true
+    },
+    {
+      "title": "I turned my hometown into a 144 km² open world by talking to an old Echo Dot",
+      "link": "https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/",
+      "is_new": true
+    },
+    {
+      "title": "A guide through civil court for people who show up alone",
+      "link": "https://free.law/justice-initiatives/litigant-portal/",
+      "is_new": true
+    },
+    {
+      "title": "Rust Needs to Decentralize",
+      "link": "https://jyn.dev/rust-needs-to-decentralize/",
+      "is_new": true
+    },
+    {
+      "title": "Deterministic BitTorrent Infohashes for Open-Weight Models",
+      "link": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
+      "is_new": true
+    },
+    {
+      "title": "Ancient DNA shows no sign of modern dog breeds until the Middle Ages",
+      "link": "https://arstechnica.com/science/2026/12/europes-dog-breeds-can-be-traced-back-to-the-middle-ages/",
+      "is_new": true
+    },
+    {
+      "title": "Checksums Won: Btrfs, Bcachefs, OpenZFS, XFS, NTFS and ReFS in Late 2026",
+      "link": "https://www.padoka.org/2026/09/25/checksums-won-btrfs-bcachefs-openzfs-xfs-ntfs-and-refs-in-late-2026/",
+      "is_new": true
+    },
+    {
+      "title": "Ask HN: Best Podcasts of 2026?",
+      "link": "https://news.ycombinator.com/item?id=50876124",
+      "is_new": true
+    },
+    {
+      "title": "Ask HN: What are you optimistic about?",
+      "link": "https://news.ycombinator.com/item?id=50872798",
+      "is_new": true
+    },
+    {
+      "title": "Disappearing White Christmas",
+      "link": "https://www.adriankrebs.ch/blog/white-christmas/",
+      "is_new": true
+    },
+    {
+      "title": "Engineered fabric cools skin by up to 12°C in extreme heat",
+      "link": "https://www.kaust.edu.sa/en/news/engineered-fabric-cools-skin-by-up-to-12-degrees-celsius-in-extreme-heat",
+      "is_new": true
+    },
+    {
+      "title": "Global Azure Outage",
+      "link": "https://azure.status.microsoft/en-us/status",
+      "is_new": true
+    },
+    {
+      "title": "An FSK radio on a tiny open-source chip",
+      "link": "https://zerotoasiccourse.com/fsk-radio/",
+      "is_new": true
+    },
+    {
+      "title": "A Language for Nobody",
+      "link": "https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/",
+      "is_new": true
+    },
+    {
+      "title": "TldrTLS: TLS in Plain English",
+      "link": "https://tldrtls.com/",
+      "is_new": true
+    },
+    {
+      "title": "Lap: A Lisp Assembly Program for x86-64",
+      "link": "http://funcall.blogspot.com/2026/12/lap-lisp-assembly-program.html",
+      "is_new": true
+    },
+    {
+      "title": "I found re-used images in Alzheimer's papers",
+      "link": "https://science.caseyhandmer.com/alzheimers/",
+      "is_new": false
+    },
+    {
+      "title": "3D Printed Octocontrabass Clarinet [video]",
+      "link": "https://www.youtube.com/watch?v=-MZY_Eo-awA",
       "is_new": true
     },
     {
       "title": "Memory safe C and C++, checked at compile time",
       "link": "https://safe-c-project.github.io/",
+      "is_new": false
+    },
+    {
+      "title": "Apple's password reset was offline with error 503",
+      "link": "https://iforgot.apple.com/",
       "is_new": true
     },
+    {
+      "title": "The extended Riemann hypothesis",
+      "link": "https://math.mit.edu/~drew/erh/",
+      "is_new": false
+    }
+  ],
+  "removed": [
     {
       "title": "The abc conjecture [pdf]",
       "link": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
@@ -150,148 +287,6 @@
     {
       "title": "Debian Linux on 2020 iPad Pro with A12Z SoC",
       "link": "https://github.com/Pauli1Go/a12z-linux",
-      "is_new": true
-    }
-  ],
-  "removed": [
-    {
-      "title": "Apple Store Employees Sign Customers Up for Auto-Renewing Trial Without Consent",
-      "link": "https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups",
-      "is_new": true
-    },
-    {
-      "title": "Search smuggling: AI rigs its research to prove its point",
-      "link": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
-      "is_new": true
-    },
-    {
-      "title": "GPT-6.3 Astra",
-      "link": "https://openai.com/index/introducing-gpt-6-3-astra/",
-      "is_new": false
-    },
-    {
-      "title": "Show HN: Building a Peer to Peer \"Internet\"",
-      "link": "https://github.com/plainprince/pwb",
-      "is_new": true
-    },
-    {
-      "title": "Phosphor3D (rendering 3D in HTML5 like it's 1996)",
-      "link": "https://engineersneedart.com/blog/phosphor/phosphor.html",
-      "is_new": true
-    },
-    {
-      "title": "Ptolemy – A 3D-accelerated Mac OS 9 and X emulator for Apple Silicon",
-      "link": "https://github.com/dadanobel/ptolemy",
-      "is_new": true
-    },
-    {
-      "title": "Notes on the TRACE Act",
-      "link": "https://neilmacintyre.com/posts/trace-act/",
-      "is_new": true
-    },
-    {
-      "title": "Where We Live, and Where We Don't",
-      "link": "https://wherewelive.bogachev.fr/",
-      "is_new": true
-    },
-    {
-      "title": "Show HN: I built a retro game console for my kids",
-      "link": "https://simedw.com/2026/12/10/skiva-retro-console/",
-      "is_new": false
-    },
-    {
-      "title": "Cosmopolitan v5.0",
-      "link": "https://github.com/jart/cosmopolitan/releases/tag/5.0.0",
-      "is_new": false
-    },
-    {
-      "title": "Theorems That Scale",
-      "link": "https://theorem.dev/blog/theorems-that-scale/",
-      "is_new": true
-    },
-    {
-      "title": "Portable Markdown – A PDF Alternative",
-      "link": "https://portablemarkdown.com",
-      "is_new": false
-    },
-    {
-      "title": "Detecting unreported random number generation in scientific papers",
-      "link": "https://moreisdifferent.blog/p/detecting-random-number-generator",
-      "is_new": false
-    },
-    {
-      "title": "Show HN: Egron, an open-source macOS firewall in the spirit of Little Snitch",
-      "link": "https://github.com/Azzurriii/egron",
-      "is_new": true
-    },
-    {
-      "title": "The Swamp of Brilliant Ideas",
-      "link": "https://ssg.dev/the-swamp-of-brilliant-ideas/",
-      "is_new": true
-    },
-    {
-      "title": "A brief story about file formats and shipping containers",
-      "link": "https://www.amplifypartners.com/blog-posts/a-brief-story-about-file-formats-and-shipping-containers",
-      "is_new": true
-    },
-    {
-      "title": "Topology and Homotopy Groups of Spheres",
-      "link": "https://tobilehman.com/math/homotopy/",
-      "is_new": true
-    },
-    {
-      "title": "I Upgraded My Home Network to 10 Gb/s for 8 Gb/s Internet",
-      "link": "https://louwrentius.com/i-upgraded-my-home-network-to-10-gbs-for-8-gbs-internet.html",
-      "is_new": true
-    },
-    {
-      "title": "Which UK city leaves you with the most money after rent?",
-      "link": "https://priceplanet.org/blog/uk-take-home-pay-after-rent-2026",
-      "is_new": true
-    },
-    {
-      "title": "Jank is being renamed to ClojureNative",
-      "link": "https://jank-lang.org/blog/2026-12-11-clojurenative/",
-      "is_new": false
-    },
-    {
-      "title": "LakeFS Outperformed Mountpoint for Amazon S3 on MLPerf Storage",
-      "link": "https://lakefs.io/blog/s3-fuse-mount-performance-lakefs-mount/",
-      "is_new": true
-    },
-    {
-      "title": "Majority of proposed data centres in Texas do not have customers",
-      "link": "https://www.ft.com/content/e6e26762-735b-4501-adae-aa2a164eb914",
-      "is_new": true
-    },
-    {
-      "title": "What's new in TensorFlow 2.22",
-      "link": "https://developers.googleblog.com/whats-new-in-tensorflow-222/",
-      "is_new": true
-    },
-    {
-      "title": "My bike was stolen. I tracked it down and got it back",
-      "link": "https://duggan.ie/posts/my-bike-was-stolen-i-tracked-it-down-and-got-it-back",
-      "is_new": false
-    },
-    {
-      "title": "A Statement from Cryptography Researchers",
-      "link": "https://cryptography-letter.ai",
-      "is_new": false
-    },
-    {
-      "title": "Ask HN: Technical books for learning AI?",
-      "link": "https://news.ycombinator.com/item?id=50854831",
-      "is_new": false
-    },
-    {
-      "title": "What the Old Internet Was and Why It Was Better",
-      "link": "https://www.plainmeaning.com/Articles/Money/14_what-the-old-internet-was-and-why-it-was-better.html",
-      "is_new": true
-    },
-    {
-      "title": "Off-CPU latency profiling on Linux is an unsolved problem (by choice)",
-      "link": "https://nyanpasu64.gitlab.io/blog/perf-off-cpu-profiling/",
       "is_new": true
     }
   ]
