@@ -1,90 +1,162 @@
 {
-  "crawled_at": "2026-12-14 07:33",
-  "prev_crawled_at": "2026-12-13 15:43",
+  "crawled_at": "2026-12-14 19:26",
+  "prev_crawled_at": "2026-12-14 07:33",
   "items": [
     {
-      "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
-      "link": "https://gravitylinux.org/blog/m4-release/",
+      "title": "I’m leaving Canonical and planning to support open source software in Namibia",
+      "link": "https://vurt.org/articles/leaving-canonical/",
       "is_new": true
     },
     {
-      "title": "AI is writing the equivalent of the public internet every 15 days",
-      "link": "https://www.sid.ai/research/llm-output-vs-human-text",
+      "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
+      "link": "https://gravitylinux.org/blog/m4-release/",
+      "is_new": false
+    },
+    {
+      "title": "Cryptography for normies – A brief primer on keys, tactics, and threats",
+      "link": "https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai",
+      "is_new": true
+    },
+    {
+      "title": "An Update from Woolworths Group",
+      "link": "https://www.woolworthsgroup.com.au/au/en/our-newsroom/media-releases/latest-news/2026/woolworths-group-cyber-incident-update.html",
+      "is_new": true
+    },
+    {
+      "title": "Loading the Dice in SQLite",
+      "link": "https://philipotoole.com/loading-the-dice-in-sqlite/",
       "is_new": true
     },
     {
       "title": "Ask HN: What are you working on? (December 2026)",
       "link": "https://news.ycombinator.com/item?id=50880426",
-      "is_new": true
+      "is_new": false
     },
     {
-      "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
-      "link": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
-      "is_new": true
-    },
-    {
-      "title": "Native macOS on OnePlus Pad 2 Pro",
-      "link": "https://github.com/yzddmr6/onepluspad-2pro-macos/blob/main/README.en.md",
+      "title": "Show HN: A logic puzzle game where you guide lasers with mirrors and portals",
+      "link": "https://lasergrid.app/?from=rd-hn2",
       "is_new": true
     },
     {
       "title": "The SØPHIA Android app can spot undercover cop cars using WiFi and Bluetooth",
       "link": "https://www.thedrive.com/news/your-phone-can-spot-undercover-cop-cars-for-you-using-wifi-and-bluetooth",
-      "is_new": true
+      "is_new": false
     },
     {
-      "title": "Google Fi adds Verizon as a second 5G network",
-      "link": "https://blog.google/products-and-platforms/products/google-fi-wireless/super-network/",
-      "is_new": true
-    },
-    {
-      "title": "Consider the Lobster (2004) [pdf]",
-      "link": "https://www.columbia.edu/~col8/lobsterarticle.pdf",
-      "is_new": true
-    },
-    {
-      "title": "Bild AI (YC W25) Is a Founding Product Engineer",
-      "link": "https://jobs.ashbyhq.com/bild-ai/f147abf8-7548-46e4-bf0f-5873fdf16036",
-      "is_new": true
-    },
-    {
-      "title": "First steps on a new server",
-      "link": "https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/",
-      "is_new": true
-    },
-    {
-      "title": "I turned my hometown into a 144 km² open world by talking to an old Echo Dot",
-      "link": "https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/",
-      "is_new": true
-    },
-    {
-      "title": "A guide through civil court for people who show up alone",
-      "link": "https://free.law/justice-initiatives/litigant-portal/",
-      "is_new": true
-    },
-    {
-      "title": "Rust Needs to Decentralize",
-      "link": "https://jyn.dev/rust-needs-to-decentralize/",
-      "is_new": true
-    },
-    {
-      "title": "Deterministic BitTorrent Infohashes for Open-Weight Models",
-      "link": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
+      "title": "Slatedb, Etcd in Rust",
+      "link": "https://github.com/slatedb/slatedb",
       "is_new": true
     },
     {
       "title": "Ancient DNA shows no sign of modern dog breeds until the Middle Ages",
       "link": "https://arstechnica.com/science/2026/12/europes-dog-breeds-can-be-traced-back-to-the-middle-ages/",
+      "is_new": false
+    },
+    {
+      "title": "First steps on a new server",
+      "link": "https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/",
+      "is_new": false
+    },
+    {
+      "title": "Ask HN: Best podcasts of 2026?",
+      "link": "https://news.ycombinator.com/item?id=50876124",
+      "is_new": false
+    },
+    {
+      "title": "Photographic VR at 30 FPS on a 90 MHz Pentium in 1994",
+      "link": "https://colo.to/vtv.html",
+      "is_new": true
+    },
+    {
+      "title": "Google Fi adds Verizon as a second 5G network",
+      "link": "https://blog.google/products-and-platforms/products/google-fi-wireless/super-network/",
+      "is_new": false
+    },
+    {
+      "title": "A guide through civil court for people who show up alone",
+      "link": "https://free.law/justice-initiatives/litigant-portal/",
+      "is_new": false
+    },
+    {
+      "title": "Native macOS on OnePlus Pad 2 Pro",
+      "link": "https://github.com/yzddmr6/onepluspad-2pro-macos/blob/main/README.en.md",
+      "is_new": false
+    },
+    {
+      "title": "Be sure to clean up your SPF records when moving hosts",
+      "link": "https://darrelherbst.com/post/be-sure-to-clean-up-your-spf-records-when-moving-hosts/",
+      "is_new": true
+    },
+    {
+      "title": "I turned my hometown into a 144 km² open world by talking to an old Echo Dot",
+      "link": "https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/",
+      "is_new": false
+    },
+    {
+      "title": "Opus and Sonnet keep breaking written rules in skills",
+      "link": "https://ajaychavda.com/blog/turn-off-superpowers-frontier-models",
+      "is_new": true
+    },
+    {
+      "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+      "link": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
+      "is_new": false
+    },
+    {
+      "title": "Rust Needs to Decentralize",
+      "link": "https://jyn.dev/rust-needs-to-decentralize/",
+      "is_new": false
+    },
+    {
+      "title": "Serial Diners Official Rules",
+      "link": "https://probability.ca/diners/rules.html",
+      "is_new": true
+    },
+    {
+      "title": "Soddy's Hexlet",
+      "link": "https://www.futilitycloset.com/2026/11/23/soddys-hexlet/",
+      "is_new": true
+    },
+    {
+      "title": "Deterministic BitTorrent Infohashes for Open-Weight Models",
+      "link": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
+      "is_new": false
+    },
+    {
+      "title": "The Tiny Chip That Powers Montreal Subway Tickets (2024)",
+      "link": "https://www.righto.com/2024/06/montreal-mifare-ultralight-nfc.html",
       "is_new": true
     },
     {
       "title": "Checksums Won: Btrfs, Bcachefs, OpenZFS, XFS, NTFS and ReFS in Late 2026",
       "link": "https://www.padoka.org/2026/09/25/checksums-won-btrfs-bcachefs-openzfs-xfs-ntfs-and-refs-in-late-2026/",
+      "is_new": false
+    },
+    {
+      "title": "Show HN: Just Dashboard – a self-hosted control panel for a single Linux server",
+      "link": "https://github.com/JustDashboard/Just-Dashboard",
       "is_new": true
     },
     {
-      "title": "Ask HN: Best Podcasts of 2026?",
-      "link": "https://news.ycombinator.com/item?id=50876124",
+      "title": "Consider the Lobster (2004) [pdf]",
+      "link": "https://www.columbia.edu/~col8/lobsterarticle.pdf",
+      "is_new": false
+    },
+    {
+      "title": "Bild AI (YC W25) Is a Founding Product Engineer",
+      "link": "https://jobs.ashbyhq.com/bild-ai/f147abf8-7548-46e4-bf0f-5873fdf16036",
+      "is_new": false
+    },
+    {
+      "title": "CVE-2026-146431: Dropbear SSH Timing Leak Allows Extraction of Ecdsa Private Key",
+      "link": "https://nvd.nist.gov/vuln/detail/cve-2026-146431",
+      "is_new": true
+    }
+  ],
+  "removed": [
+    {
+      "title": "AI is writing the equivalent of the public internet every 15 days",
+      "link": "https://www.sid.ai/research/llm-output-vs-human-text",
       "is_new": true
     },
     {
@@ -151,143 +223,6 @@
       "title": "The extended Riemann hypothesis",
       "link": "https://math.mit.edu/~drew/erh/",
       "is_new": false
-    }
-  ],
-  "removed": [
-    {
-      "title": "The abc conjecture [pdf]",
-      "link": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
-      "is_new": true
-    },
-    {
-      "title": "Extracting Smart Home Device Firmware with Electromagnetic Fault Injection",
-      "link": "https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md",
-      "is_new": true
-    },
-    {
-      "title": "S-Transistors Reports 99.86% Pilot-Line Wafer Yield for Graphene Transistors",
-      "link": "https://quantumcomputingreport.com/s-transistors-reports-99-86-pilot-line-wafer-yield-for-graphene-based-superconducting-transistors/",
-      "is_new": true
-    },
-    {
-      "title": "Installing PWA just became way easier",
-      "link": "https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/",
-      "is_new": true
-    },
-    {
-      "title": "Where does P-256 live in a passport?",
-      "link": "https://unmitigatedrisk.com/2026/12/where-does-p-256-live-in-a-passport/",
-      "is_new": true
-    },
-    {
-      "title": "Cat Petting Simulator",
-      "link": "https://pet-the-cat.pages.dev/",
-      "is_new": true
-    },
-    {
-      "title": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
-      "link": "https://github.com/McFredward/TableTop-Beamer",
-      "is_new": true
-    },
-    {
-      "title": "SSH-only operating system for the Macintosh SE",
-      "link": "https://tinkerdifferent.com/threads/i-wrote-an-ssh-only-operating-system-for-the-macintosh-se-no-mac-os-underneath.5766/",
-      "is_new": true
-    },
-    {
-      "title": "Unblockable Communication with Gravity [pdf]",
-      "link": "https://arxiv.org/abs/2511.16710",
-      "is_new": true
-    },
-    {
-      "title": "Zinc: An OCaml Bytecode CPU on FPGA",
-      "link": "https://www.tunbury.org/2026/12/02/zinc-fpga/",
-      "is_new": true
-    },
-    {
-      "title": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
-      "link": "https://www.openwall.com/lists/oss-security/2026/12/12/5",
-      "is_new": true
-    },
-    {
-      "title": "Play accordion on your laptop keyboard",
-      "link": "https://tylerwhughes.com/accordion/",
-      "is_new": true
-    },
-    {
-      "title": "Ask HN: What are your favorite niche books?",
-      "link": "https://news.ycombinator.com/item?id=50865757",
-      "is_new": false
-    },
-    {
-      "title": "Critical security update in Home Assistant 2026.12.2",
-      "link": "https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/",
-      "is_new": true
-    },
-    {
-      "title": "Acorn Computers co-founder Chris Curry dies aged 80",
-      "link": "https://www.bbc.co.uk/news/articles/cw62p1pevy79o",
-      "is_new": true
-    },
-    {
-      "title": "Teaching distributed SQLite to agree on what time it is",
-      "link": "https://philipotoole.com/teaching-distributed-sqlite-to-agree-on-what-time-it-is/",
-      "is_new": true
-    },
-    {
-      "title": "Building a 3″ 1S Toothpick FPV Drone",
-      "link": "https://www.jakobmaier.at/posts/3-inch-toothpick-drone/",
-      "is_new": true
-    },
-    {
-      "title": "BMDS – Bare Metal Do Stuff",
-      "link": "https://github.com/jthwho/bmds",
-      "is_new": true
-    },
-    {
-      "title": "How Diplomats See the World",
-      "link": "https://asteriskmag.com/issues/15/how-diplomats-see-the-world",
-      "is_new": false
-    },
-    {
-      "title": "An Agreement with André, and What's Next",
-      "link": "https://rubycentral.org/news/an-agreement-and-whats-next/",
-      "is_new": true
-    },
-    {
-      "title": "The Squishy Physics Behind Sticky Notes",
-      "link": "https://now.tufts.edu/2026/11/30/squishy-physics-behind-sticky-notes",
-      "is_new": true
-    },
-    {
-      "title": "Seagate has sold out all of next years HDD supply, raising prices to test demand",
-      "link": "https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage",
-      "is_new": true
-    },
-    {
-      "title": "Algebraic Independence of Odd Zeta Values [pdf]",
-      "link": "https://github.com/openai/math/blob/main/preprints/Algebraic-independence-of-odd-zeta-values-December-11-2026/paper.pdf",
-      "is_new": true
-    },
-    {
-      "title": "SciFi Book Awards Browser",
-      "link": "https://claude.ai/artifact/LFheRdvYsk5K48BocLPCSb#grid",
-      "is_new": true
-    },
-    {
-      "title": "Stop the STOP CSAM Act",
-      "link": "https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/",
-      "is_new": true
-    },
-    {
-      "title": "A Brain Tumor Patient's Journey",
-      "link": "https://www.denizcemonduygu.com/2026/12/a-brain-tumor-patients-journey/",
-      "is_new": true
-    },
-    {
-      "title": "Debian Linux on 2020 iPad Pro with A12Z SoC",
-      "link": "https://github.com/Pauli1Go/a12z-linux",
-      "is_new": true
     }
   ]
 }
