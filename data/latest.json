@@ -1,7 +1,159 @@
 {
-  "crawled_at": "2026-12-14 19:26",
-  "prev_crawled_at": "2026-12-14 07:33",
+  "crawled_at": "2026-12-15 17:15",
+  "prev_crawled_at": "2026-12-14 19:26",
   "items": [
+    {
+      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+      "link": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+      "is_new": true
+    },
+    {
+      "title": "Open 486",
+      "link": "https://open486.com/",
+      "is_new": true
+    },
+    {
+      "title": "Skydive",
+      "link": "https://openai.com/index/meet-skydive/",
+      "is_new": true
+    },
+    {
+      "title": "DeepSeek-v4.1-Flash-1214",
+      "link": "https://api-docs.deepseek.com/zh-cn/updates/",
+      "is_new": true
+    },
+    {
+      "title": "Qualcomm builds its next flagship phone chip like a laptop processor",
+      "link": "https://www.notebookcheck.net/Exclusive-Qualcomm-builds-its-next-flagship-phone-chip-like-a-laptop-processor-and-that-is-concerning.1475714.0.html",
+      "is_new": true
+    },
+    {
+      "title": "How to get P-384 certificates from Let's Encrypt",
+      "link": "https://sslboard.com/blog/p384-certificates-lets-encrypt.md/",
+      "is_new": true
+    },
+    {
+      "title": "Technical Review at Oxide",
+      "link": "https://rfd.shared.oxide.computer/rfd/0801",
+      "is_new": true
+    },
+    {
+      "title": "Mecari – Japanese pronunciation and pitch accent predictor",
+      "link": "https://google.github.io/mecari/",
+      "is_new": true
+    },
+    {
+      "title": "MacBooks can feel what you type: read keystrokes from the built-in motion sensor",
+      "link": "https://github.com/ds-kimi/keytremor",
+      "is_new": true
+    },
+    {
+      "title": "Kill Your Darlings: Your Network Edge Needs to Go",
+      "link": "https://taggart-tech.com/edge/",
+      "is_new": true
+    },
+    {
+      "title": "Unauthorized access to the information system of France's Ministry of Finance",
+      "link": "https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/",
+      "is_new": true
+    },
+    {
+      "title": "Gemini Agent",
+      "link": "https://gemini.google/overview/agent/",
+      "is_new": true
+    },
+    {
+      "title": "No home",
+      "link": "https://ethanmarcotte.com/wrote/no-home/",
+      "is_new": true
+    },
+    {
+      "title": "I got hacked and now treat local security with more care",
+      "link": "https://mrlokans.work/posts/towards-a-more-secure-local-environment/",
+      "is_new": true
+    },
+    {
+      "title": "HashiCorp HCP Terraform is still down after the weekend",
+      "link": "https://status.hashicorp.com",
+      "is_new": true
+    },
+    {
+      "title": "Haiku Activity and Contract Report, November 2026",
+      "link": "https://www.haiku-os.org/blog/waddlesplash/2026-12-14-haiku_activity_contract_report_november_2026",
+      "is_new": true
+    },
+    {
+      "title": "Verification of the Alpöge–Anonymous–Claude Lean Proofs",
+      "link": "https://math.mit.edu/~drew/alpoge-anon-claude/index.html",
+      "is_new": true
+    },
+    {
+      "title": "I cut GTA Online loading times by 70% (2021)",
+      "link": "https://nee.lv/2021/02/28/How-I-cut-GTA-Online-loading-times-by-70/",
+      "is_new": true
+    },
+    {
+      "title": "Programmable Flow Protection: Filtering custom UDP traffic with verified C",
+      "link": "https://blog.cloudflare.com/programmable-flow-protection-ga/",
+      "is_new": true
+    },
+    {
+      "title": "Go talks catalog: Explore Go conference talks",
+      "link": "https://talks.antonz.org/",
+      "is_new": true
+    },
+    {
+      "title": "Wait till AI turns its attention to papers in the humanities and social sciences",
+      "link": "https://twitter.com/paulg/status/2132515722815316160",
+      "is_new": true
+    },
+    {
+      "title": "US cybersecurity firm Kryptos Logic provided code which powered Predator spyware",
+      "link": "https://www.lighthousereports.com/investigation/hidden-exploits/",
+      "is_new": true
+    },
+    {
+      "title": "LLM Memory Calculator",
+      "link": "https://sebastianraschka.com/llm-architecture-gallery/memory-calculator/",
+      "is_new": true
+    },
+    {
+      "title": "Service Degradation on Microsoft 365",
+      "link": "https://status.cloud.microsoft/#2026-12-14",
+      "is_new": true
+    },
+    {
+      "title": "Brazil's Nubank will provide an MCP server for AI agents",
+      "link": "https://nu-mcp.nubank.com.br/?lang=en",
+      "is_new": true
+    },
+    {
+      "title": "Permission received from Arm to keep running this site",
+      "link": "https://arm.jonpalmisc.com/?date=20261214",
+      "is_new": true
+    },
+    {
+      "title": "Simulating iOS and Android",
+      "link": "https://peachsim.com/why",
+      "is_new": true
+    },
+    {
+      "title": "NIH director says \"Havana syndrome\" research was manipulated, unethical",
+      "link": "https://arstechnica.com/health/2026/12/nih-director-says-havana-syndrome-research-was-manipulated-unethical/",
+      "is_new": true
+    },
+    {
+      "title": "Why Scientists Can't Recreate the Sound of Stradivarius Violins",
+      "link": "https://www.openculture.com/2026/12/why-scientists-cant-recreate-the-sound-of-stradivarius-violins-the-mystery-of-their-inimitable-sound.html",
+      "is_new": true
+    },
+    {
+      "title": "Higher-order truths about chmess (2006)",
+      "link": "https://www.researchgate.net/publication/225950069_Higher-Order_Truths_About_Chmess",
+      "is_new": true
+    }
+  ],
+  "removed": [
     {
       "title": "I’m leaving Canonical and planning to support open source software in Namibia",
       "link": "https://vurt.org/articles/leaving-canonical/",
@@ -151,78 +303,6 @@
       "title": "CVE-2026-146431: Dropbear SSH Timing Leak Allows Extraction of Ecdsa Private Key",
       "link": "https://nvd.nist.gov/vuln/detail/cve-2026-146431",
       "is_new": true
-    }
-  ],
-  "removed": [
-    {
-      "title": "AI is writing the equivalent of the public internet every 15 days",
-      "link": "https://www.sid.ai/research/llm-output-vs-human-text",
-      "is_new": true
-    },
-    {
-      "title": "Ask HN: What are you optimistic about?",
-      "link": "https://news.ycombinator.com/item?id=50872798",
-      "is_new": true
-    },
-    {
-      "title": "Disappearing White Christmas",
-      "link": "https://www.adriankrebs.ch/blog/white-christmas/",
-      "is_new": true
-    },
-    {
-      "title": "Engineered fabric cools skin by up to 12°C in extreme heat",
-      "link": "https://www.kaust.edu.sa/en/news/engineered-fabric-cools-skin-by-up-to-12-degrees-celsius-in-extreme-heat",
-      "is_new": true
-    },
-    {
-      "title": "Global Azure Outage",
-      "link": "https://azure.status.microsoft/en-us/status",
-      "is_new": true
-    },
-    {
-      "title": "An FSK radio on a tiny open-source chip",
-      "link": "https://zerotoasiccourse.com/fsk-radio/",
-      "is_new": true
-    },
-    {
-      "title": "A Language for Nobody",
-      "link": "https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/",
-      "is_new": true
-    },
-    {
-      "title": "TldrTLS: TLS in Plain English",
-      "link": "https://tldrtls.com/",
-      "is_new": true
-    },
-    {
-      "title": "Lap: A Lisp Assembly Program for x86-64",
-      "link": "http://funcall.blogspot.com/2026/12/lap-lisp-assembly-program.html",
-      "is_new": true
-    },
-    {
-      "title": "I found re-used images in Alzheimer's papers",
-      "link": "https://science.caseyhandmer.com/alzheimers/",
-      "is_new": false
-    },
-    {
-      "title": "3D Printed Octocontrabass Clarinet [video]",
-      "link": "https://www.youtube.com/watch?v=-MZY_Eo-awA",
-      "is_new": true
-    },
-    {
-      "title": "Memory safe C and C++, checked at compile time",
-      "link": "https://safe-c-project.github.io/",
-      "is_new": false
-    },
-    {
-      "title": "Apple's password reset was offline with error 503",
-      "link": "https://iforgot.apple.com/",
-      "is_new": true
-    },
-    {
-      "title": "The extended Riemann hypothesis",
-      "link": "https://math.mit.edu/~drew/erh/",
-      "is_new": false
     }
   ]
 }
