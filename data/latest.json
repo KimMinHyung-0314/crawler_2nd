@@ -1,7 +1,159 @@
 {
-  "crawled_at": "2026-12-15 17:15",
-  "prev_crawled_at": "2026-12-14 19:26",
+  "crawled_at": "2026-12-16 13:04",
+  "prev_crawled_at": "2026-12-15 17:15",
   "items": [
+    {
+      "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
+      "link": "https://www.youtube.com/watch?v=1Lka-hNXP74",
+      "is_new": true
+    },
+    {
+      "title": "Researcher releases iOS zero-day after no response from Apple",
+      "link": "https://github.com/lostfnm/hotd0g",
+      "is_new": true
+    },
+    {
+      "title": "AI attack tools are making margin calls on tech debt",
+      "link": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+      "is_new": true
+    },
+    {
+      "title": "OpenPilot 1.0",
+      "link": "https://blog.comma.ai/openpilot1.0/",
+      "is_new": true
+    },
+    {
+      "title": "Privacy and Security Notice: Health100 Personal Health Records Privacy Policy",
+      "link": "https://www.health100.com/phr_privacy_policy",
+      "is_new": true
+    },
+    {
+      "title": "Gemini Decision 2",
+      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+      "is_new": true
+    },
+    {
+      "title": "We call upon Congress to protect open source and open-weight A.I.",
+      "link": "https://openintelligence.foundation/protect-open-models/",
+      "is_new": true
+    },
+    {
+      "title": "Way faster lossless compression with LLMs",
+      "link": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
+      "is_new": true
+    },
+    {
+      "title": "Hospital closures cut patient mortality by shifting patients to better hospitals",
+      "link": "https://www.aeaweb.org/articles?id=10.1257/aer.20231366",
+      "is_new": true
+    },
+    {
+      "title": "Go Contributions in the LLM Era",
+      "link": "https://go.dev/blog/llm-era",
+      "is_new": true
+    },
+    {
+      "title": "AI was cheap until we couldn't work without it",
+      "link": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
+      "is_new": true
+    },
+    {
+      "title": "Show HN: Dedalus Machines – Putting the E back in EC2",
+      "link": "https://news.ycombinator.com/item?id=50905886",
+      "is_new": true
+    },
+    {
+      "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
+      "link": "https://jo3-l.dev/posts/chonky-sdk/",
+      "is_new": true
+    },
+    {
+      "title": "ZRuby: A Ruby Implementation in Zig",
+      "link": "https://github.com/tenderlove/zruby",
+      "is_new": true
+    },
+    {
+      "title": "Reverse Engineering an USB mouse (2024)",
+      "link": "https://blog.lx862.com/blog/2024-05-13-reverse-engineering-a-mouse/",
+      "is_new": true
+    },
+    {
+      "title": "Fibmalloc, the new fastest general-purpose memory allocator",
+      "link": "https://github.com/rfgplk/fibmalloc",
+      "is_new": true
+    },
+    {
+      "title": "Ask HN: Are you using your co-workers vibecoded tools?",
+      "link": "https://news.ycombinator.com/item?id=50908326",
+      "is_new": true
+    },
+    {
+      "title": "Statement on Blacklight Findings",
+      "link": "https://www.ipd.uw.edu/2026/12/statement-on-this-weeks-blacklight-findings/",
+      "is_new": true
+    },
+    {
+      "title": "Lyria 4: Evolving music generation into co-production",
+      "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+      "is_new": true
+    },
+    {
+      "title": "Why scientists can't recreate the sound of Stradivarius violins",
+      "link": "https://www.openculture.com/2026/12/why-scientists-cant-recreate-the-sound-of-stradivarius-violins-the-mystery-of-their-inimitable-sound.html",
+      "is_new": false
+    },
+    {
+      "title": "I found a bird in Gaussian primes",
+      "link": "https://garyrobinson.net/2026/12/09/gaussian-primes-and-the-moat-problem/",
+      "is_new": true
+    },
+    {
+      "title": "Ask HN: Is Hacker News getting slower?",
+      "link": "https://news.ycombinator.com/item?id=50910683",
+      "is_new": true
+    },
+    {
+      "title": "Show HN: AMDA – Run CUDA Binaries on AMD GPUs Without ROCm (10 MB, Pure Rust)",
+      "link": "https://github.com/cleett/amda",
+      "is_new": true
+    },
+    {
+      "title": "Sprites 2",
+      "link": "https://docs.fly.io/sprites/sprites-2/overview",
+      "is_new": true
+    },
+    {
+      "title": "Owl attacks persist outside Boston, despite capture of top suspect",
+      "link": "https://www.nytimes.com/2026/12/10/us/owl-attacks-brookline-massachusetts.html",
+      "is_new": true
+    },
+    {
+      "title": "Understanding the limits of Python function inspection",
+      "link": "https://dhruvahuja.me/posts/python-function-inspection/",
+      "is_new": true
+    },
+    {
+      "title": "Why devs shouldn't concatenate translated strings",
+      "link": "https://ivylocalization.com/articles/why-devs-shouldnt-concatenate-translated-strings",
+      "is_new": true
+    },
+    {
+      "title": "This weight does not spark joy",
+      "link": "https://ianbarber.blog/2026/11/18/this-weight-does-not-spark-joy/",
+      "is_new": true
+    },
+    {
+      "title": "Cornell-born detector that sees atoms now on the market",
+      "link": "https://news.cornell.edu/stories/2026/11/cornell-born-detector-sees-atoms-now-market",
+      "is_new": true
+    },
+    {
+      "title": "Wisdom, believed to be the oldest wild bird, spotted on Hawaiian island",
+      "link": "https://apnews.com/article/albatross-oldest-bird-hawaiian-islands-646731ead82f0d3abb03ade0481284b4",
+      "is_new": true
+    }
+  ],
+  "removed": [
     {
       "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
       "link": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
@@ -143,165 +295,8 @@
       "is_new": true
     },
     {
-      "title": "Why Scientists Can't Recreate the Sound of Stradivarius Violins",
-      "link": "https://www.openculture.com/2026/12/why-scientists-cant-recreate-the-sound-of-stradivarius-violins-the-mystery-of-their-inimitable-sound.html",
-      "is_new": true
-    },
-    {
       "title": "Higher-order truths about chmess (2006)",
       "link": "https://www.researchgate.net/publication/225950069_Higher-Order_Truths_About_Chmess",
-      "is_new": true
-    }
-  ],
-  "removed": [
-    {
-      "title": "I’m leaving Canonical and planning to support open source software in Namibia",
-      "link": "https://vurt.org/articles/leaving-canonical/",
-      "is_new": true
-    },
-    {
-      "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
-      "link": "https://gravitylinux.org/blog/m4-release/",
-      "is_new": false
-    },
-    {
-      "title": "Cryptography for normies – A brief primer on keys, tactics, and threats",
-      "link": "https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai",
-      "is_new": true
-    },
-    {
-      "title": "An Update from Woolworths Group",
-      "link": "https://www.woolworthsgroup.com.au/au/en/our-newsroom/media-releases/latest-news/2026/woolworths-group-cyber-incident-update.html",
-      "is_new": true
-    },
-    {
-      "title": "Loading the Dice in SQLite",
-      "link": "https://philipotoole.com/loading-the-dice-in-sqlite/",
-      "is_new": true
-    },
-    {
-      "title": "Ask HN: What are you working on? (December 2026)",
-      "link": "https://news.ycombinator.com/item?id=50880426",
-      "is_new": false
-    },
-    {
-      "title": "Show HN: A logic puzzle game where you guide lasers with mirrors and portals",
-      "link": "https://lasergrid.app/?from=rd-hn2",
-      "is_new": true
-    },
-    {
-      "title": "The SØPHIA Android app can spot undercover cop cars using WiFi and Bluetooth",
-      "link": "https://www.thedrive.com/news/your-phone-can-spot-undercover-cop-cars-for-you-using-wifi-and-bluetooth",
-      "is_new": false
-    },
-    {
-      "title": "Slatedb, Etcd in Rust",
-      "link": "https://github.com/slatedb/slatedb",
-      "is_new": true
-    },
-    {
-      "title": "Ancient DNA shows no sign of modern dog breeds until the Middle Ages",
-      "link": "https://arstechnica.com/science/2026/12/europes-dog-breeds-can-be-traced-back-to-the-middle-ages/",
-      "is_new": false
-    },
-    {
-      "title": "First steps on a new server",
-      "link": "https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/",
-      "is_new": false
-    },
-    {
-      "title": "Ask HN: Best podcasts of 2026?",
-      "link": "https://news.ycombinator.com/item?id=50876124",
-      "is_new": false
-    },
-    {
-      "title": "Photographic VR at 30 FPS on a 90 MHz Pentium in 1994",
-      "link": "https://colo.to/vtv.html",
-      "is_new": true
-    },
-    {
-      "title": "Google Fi adds Verizon as a second 5G network",
-      "link": "https://blog.google/products-and-platforms/products/google-fi-wireless/super-network/",
-      "is_new": false
-    },
-    {
-      "title": "A guide through civil court for people who show up alone",
-      "link": "https://free.law/justice-initiatives/litigant-portal/",
-      "is_new": false
-    },
-    {
-      "title": "Native macOS on OnePlus Pad 2 Pro",
-      "link": "https://github.com/yzddmr6/onepluspad-2pro-macos/blob/main/README.en.md",
-      "is_new": false
-    },
-    {
-      "title": "Be sure to clean up your SPF records when moving hosts",
-      "link": "https://darrelherbst.com/post/be-sure-to-clean-up-your-spf-records-when-moving-hosts/",
-      "is_new": true
-    },
-    {
-      "title": "I turned my hometown into a 144 km² open world by talking to an old Echo Dot",
-      "link": "https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/",
-      "is_new": false
-    },
-    {
-      "title": "Opus and Sonnet keep breaking written rules in skills",
-      "link": "https://ajaychavda.com/blog/turn-off-superpowers-frontier-models",
-      "is_new": true
-    },
-    {
-      "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
-      "link": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
-      "is_new": false
-    },
-    {
-      "title": "Rust Needs to Decentralize",
-      "link": "https://jyn.dev/rust-needs-to-decentralize/",
-      "is_new": false
-    },
-    {
-      "title": "Serial Diners Official Rules",
-      "link": "https://probability.ca/diners/rules.html",
-      "is_new": true
-    },
-    {
-      "title": "Soddy's Hexlet",
-      "link": "https://www.futilitycloset.com/2026/11/23/soddys-hexlet/",
-      "is_new": true
-    },
-    {
-      "title": "Deterministic BitTorrent Infohashes for Open-Weight Models",
-      "link": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
-      "is_new": false
-    },
-    {
-      "title": "The Tiny Chip That Powers Montreal Subway Tickets (2024)",
-      "link": "https://www.righto.com/2024/06/montreal-mifare-ultralight-nfc.html",
-      "is_new": true
-    },
-    {
-      "title": "Checksums Won: Btrfs, Bcachefs, OpenZFS, XFS, NTFS and ReFS in Late 2026",
-      "link": "https://www.padoka.org/2026/09/25/checksums-won-btrfs-bcachefs-openzfs-xfs-ntfs-and-refs-in-late-2026/",
-      "is_new": false
-    },
-    {
-      "title": "Show HN: Just Dashboard – a self-hosted control panel for a single Linux server",
-      "link": "https://github.com/JustDashboard/Just-Dashboard",
-      "is_new": true
-    },
-    {
-      "title": "Consider the Lobster (2004) [pdf]",
-      "link": "https://www.columbia.edu/~col8/lobsterarticle.pdf",
-      "is_new": false
-    },
-    {
-      "title": "Bild AI (YC W25) Is a Founding Product Engineer",
-      "link": "https://jobs.ashbyhq.com/bild-ai/f147abf8-7548-46e4-bf0f-5873fdf16036",
-      "is_new": false
-    },
-    {
-      "title": "CVE-2026-146431: Dropbear SSH Timing Leak Allows Extraction of Ecdsa Private Key",
-      "link": "https://nvd.nist.gov/vuln/detail/cve-2026-146431",
       "is_new": true
     }
   ]
