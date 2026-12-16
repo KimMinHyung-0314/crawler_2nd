@@ -1,57 +1,159 @@
 {
-  "crawled_at": "2026-12-16 13:04",
-  "prev_crawled_at": "2026-12-15 17:15",
+  "crawled_at": "2026-12-17 00:46",
+  "prev_crawled_at": "2026-12-16 13:04",
   "items": [
+    {
+      "title": "Micron and Apple expand partnership with American-made memory",
+      "link": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
+      "is_new": true
+    },
+    {
+      "title": "Decoupling the Unix Dynamic Linker from the C Library",
+      "link": "https://arxiv.org/abs/2612.23815",
+      "is_new": true
+    },
+    {
+      "title": "Ubiquiti Introduces UniFi Remote and Hardware KVM",
+      "link": "https://blog.ui.com/article/introducing-unifi-remote",
+      "is_new": true
+    },
+    {
+      "title": "Volumetric clouds in WebGL 2, rendered in real time in the browser",
+      "link": "https://cloud-lab-lovis.vercel.app",
+      "is_new": true
+    },
+    {
+      "title": "Opensky – The best open-source alternative to OpenAI Skydive",
+      "link": "https://github.com/saadkamal/opensky",
+      "is_new": true
+    },
     {
       "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
       "link": "https://www.youtube.com/watch?v=1Lka-hNXP74",
-      "is_new": true
+      "is_new": false
     },
     {
       "title": "Researcher releases iOS zero-day after no response from Apple",
       "link": "https://github.com/lostfnm/hotd0g",
-      "is_new": true
+      "is_new": false
     },
     {
       "title": "AI attack tools are making margin calls on tech debt",
       "link": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+      "is_new": false
+    },
+    {
+      "title": "WD TrackFlex switches between conventional and shingled capacity levels",
+      "link": "https://www.blocksandfiles.com/disk/2026/12/08/wd-trackflex-switches-between-conventional-and-shingled-capacity-levels/5315256",
       "is_new": true
     },
     {
       "title": "OpenPilot 1.0",
       "link": "https://blog.comma.ai/openpilot1.0/",
+      "is_new": false
+    },
+    {
+      "title": "Myths of Maths: The Golden Ratio",
+      "link": "https://plus.maths.org/myths-maths-golden-ratio",
       "is_new": true
     },
     {
-      "title": "Privacy and Security Notice: Health100 Personal Health Records Privacy Policy",
-      "link": "https://www.health100.com/phr_privacy_policy",
+      "title": "Pwned Rewind: Your Data Breach History in Review",
+      "link": "https://www.troyhunt.com/introducing-pwned-rewind-your-data-breach-history-in-review/",
+      "is_new": true
+    },
+    {
+      "title": "TrueVault (YC W14) Is Hiring an AE and a Customer Success Engineer",
+      "link": "https://www.ycombinator.com/companies/truevault",
+      "is_new": true
+    },
+    {
+      "title": "Path to Flying FPV Quads",
+      "link": "https://spaq.in/blog/pov-fpv-path",
+      "is_new": true
+    },
+    {
+      "title": "Why Do Animals Keep Evolving into Crabs? (2023)",
+      "link": "https://www.scientificamerican.com/article/why-do-animals-keep-evolving-into-crabs/",
       "is_new": true
     },
     {
       "title": "Gemini Decision 2",
       "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+      "is_new": false
+    },
+    {
+      "title": "Elliptic Curve Discrete Logarithms in L[1/2] Time",
+      "link": "https://github.com/kzoacn/math/tree/main/preprints/Elliptic-Curve-Discrete-Logarithms-in-L-half-Time-December-16-2026",
       "is_new": true
     },
     {
-      "title": "We call upon Congress to protect open source and open-weight A.I.",
-      "link": "https://openintelligence.foundation/protect-open-models/",
+      "title": "Privacy and Security Notice: Health100 Personal Health Records Privacy Policy",
+      "link": "https://www.health100.com/phr_privacy_policy",
+      "is_new": false
+    },
+    {
+      "title": "North Korea behind 83% of global crypto theft in 2026, report says",
+      "link": "https://www.upi.com/Top_News/World-News/2026/12/16/North-Korea-crypto-theft-2026-83-percent-hacking-Binance/8841797409775/",
       "is_new": true
     },
     {
-      "title": "Way faster lossless compression with LLMs",
-      "link": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
+      "title": "Computing an inverse modulo a power of two",
+      "link": "https://www.jeremykun.com/2026/12/15/computing-an-inverse-modulo-a-power-of-two/",
+      "is_new": true
+    },
+    {
+      "title": "New Number Theory Results",
+      "link": "https://johncarlosbaez.wordpress.com/2026/12/13/new-number-theory-results/",
+      "is_new": true
+    },
+    {
+      "title": "Mapping my living room with a toy drone",
+      "link": "https://marlinski.org/2026/12/13/bumblebee-toy-drones-3d-mapping.html",
+      "is_new": true
+    },
+    {
+      "title": "OpenAI: Dynamic Weird Machine Programming",
+      "link": "https://openai.com/index/dynamic-weird-machine-programming/",
       "is_new": true
     },
     {
       "title": "Hospital closures cut patient mortality by shifting patients to better hospitals",
       "link": "https://www.aeaweb.org/articles?id=10.1257/aer.20231366",
+      "is_new": false
+    },
+    {
+      "title": "I figured out how to handle cell phones in my classroom",
+      "link": "https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved",
       "is_new": true
+    },
+    {
+      "title": "Al Leong, 'Most Killed Man in Hollywood,' Dies at 74",
+      "link": "https://www.usatoday.com/story/entertainment/movies/2026/12/12/al-leong-lethal-weapon-death/93209494007/",
+      "is_new": true
+    },
+    {
+      "title": "We call upon Congress to protect open source and open-weight A.I.",
+      "link": "https://openintelligence.foundation/protect-open-models/",
+      "is_new": false
+    },
+    {
+      "title": "Lutnick Demanded a 15% Stake in Samsung Before Last Year's U.S.-S.Korea Summit",
+      "link": "https://www.ft.com/content/7113f4f7-7e41-493f-be6a-20a53878bc6b",
+      "is_new": true
+    },
+    {
+      "title": "Way faster lossless compression with LLMs",
+      "link": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
+      "is_new": false
     },
     {
       "title": "Go Contributions in the LLM Era",
       "link": "https://go.dev/blog/llm-era",
-      "is_new": true
-    },
+      "is_new": false
+    }
+  ],
+  "removed": [
     {
       "title": "AI was cheap until we couldn't work without it",
       "link": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
@@ -150,153 +252,6 @@
     {
       "title": "Wisdom, believed to be the oldest wild bird, spotted on Hawaiian island",
       "link": "https://apnews.com/article/albatross-oldest-bird-hawaiian-islands-646731ead82f0d3abb03ade0481284b4",
-      "is_new": true
-    }
-  ],
-  "removed": [
-    {
-      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
-      "link": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
-      "is_new": true
-    },
-    {
-      "title": "Open 486",
-      "link": "https://open486.com/",
-      "is_new": true
-    },
-    {
-      "title": "Skydive",
-      "link": "https://openai.com/index/meet-skydive/",
-      "is_new": true
-    },
-    {
-      "title": "DeepSeek-v4.1-Flash-1214",
-      "link": "https://api-docs.deepseek.com/zh-cn/updates/",
-      "is_new": true
-    },
-    {
-      "title": "Qualcomm builds its next flagship phone chip like a laptop processor",
-      "link": "https://www.notebookcheck.net/Exclusive-Qualcomm-builds-its-next-flagship-phone-chip-like-a-laptop-processor-and-that-is-concerning.1475714.0.html",
-      "is_new": true
-    },
-    {
-      "title": "How to get P-384 certificates from Let's Encrypt",
-      "link": "https://sslboard.com/blog/p384-certificates-lets-encrypt.md/",
-      "is_new": true
-    },
-    {
-      "title": "Technical Review at Oxide",
-      "link": "https://rfd.shared.oxide.computer/rfd/0801",
-      "is_new": true
-    },
-    {
-      "title": "Mecari – Japanese pronunciation and pitch accent predictor",
-      "link": "https://google.github.io/mecari/",
-      "is_new": true
-    },
-    {
-      "title": "MacBooks can feel what you type: read keystrokes from the built-in motion sensor",
-      "link": "https://github.com/ds-kimi/keytremor",
-      "is_new": true
-    },
-    {
-      "title": "Kill Your Darlings: Your Network Edge Needs to Go",
-      "link": "https://taggart-tech.com/edge/",
-      "is_new": true
-    },
-    {
-      "title": "Unauthorized access to the information system of France's Ministry of Finance",
-      "link": "https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/",
-      "is_new": true
-    },
-    {
-      "title": "Gemini Agent",
-      "link": "https://gemini.google/overview/agent/",
-      "is_new": true
-    },
-    {
-      "title": "No home",
-      "link": "https://ethanmarcotte.com/wrote/no-home/",
-      "is_new": true
-    },
-    {
-      "title": "I got hacked and now treat local security with more care",
-      "link": "https://mrlokans.work/posts/towards-a-more-secure-local-environment/",
-      "is_new": true
-    },
-    {
-      "title": "HashiCorp HCP Terraform is still down after the weekend",
-      "link": "https://status.hashicorp.com",
-      "is_new": true
-    },
-    {
-      "title": "Haiku Activity and Contract Report, November 2026",
-      "link": "https://www.haiku-os.org/blog/waddlesplash/2026-12-14-haiku_activity_contract_report_november_2026",
-      "is_new": true
-    },
-    {
-      "title": "Verification of the Alpöge–Anonymous–Claude Lean Proofs",
-      "link": "https://math.mit.edu/~drew/alpoge-anon-claude/index.html",
-      "is_new": true
-    },
-    {
-      "title": "I cut GTA Online loading times by 70% (2021)",
-      "link": "https://nee.lv/2021/02/28/How-I-cut-GTA-Online-loading-times-by-70/",
-      "is_new": true
-    },
-    {
-      "title": "Programmable Flow Protection: Filtering custom UDP traffic with verified C",
-      "link": "https://blog.cloudflare.com/programmable-flow-protection-ga/",
-      "is_new": true
-    },
-    {
-      "title": "Go talks catalog: Explore Go conference talks",
-      "link": "https://talks.antonz.org/",
-      "is_new": true
-    },
-    {
-      "title": "Wait till AI turns its attention to papers in the humanities and social sciences",
-      "link": "https://twitter.com/paulg/status/2132515722815316160",
-      "is_new": true
-    },
-    {
-      "title": "US cybersecurity firm Kryptos Logic provided code which powered Predator spyware",
-      "link": "https://www.lighthousereports.com/investigation/hidden-exploits/",
-      "is_new": true
-    },
-    {
-      "title": "LLM Memory Calculator",
-      "link": "https://sebastianraschka.com/llm-architecture-gallery/memory-calculator/",
-      "is_new": true
-    },
-    {
-      "title": "Service Degradation on Microsoft 365",
-      "link": "https://status.cloud.microsoft/#2026-12-14",
-      "is_new": true
-    },
-    {
-      "title": "Brazil's Nubank will provide an MCP server for AI agents",
-      "link": "https://nu-mcp.nubank.com.br/?lang=en",
-      "is_new": true
-    },
-    {
-      "title": "Permission received from Arm to keep running this site",
-      "link": "https://arm.jonpalmisc.com/?date=20261214",
-      "is_new": true
-    },
-    {
-      "title": "Simulating iOS and Android",
-      "link": "https://peachsim.com/why",
-      "is_new": true
-    },
-    {
-      "title": "NIH director says \"Havana syndrome\" research was manipulated, unethical",
-      "link": "https://arstechnica.com/health/2026/12/nih-director-says-havana-syndrome-research-was-manipulated-unethical/",
-      "is_new": true
-    },
-    {
-      "title": "Higher-order truths about chmess (2006)",
-      "link": "https://www.researchgate.net/publication/225950069_Higher-Order_Truths_About_Chmess",
       "is_new": true
     }
   ]
