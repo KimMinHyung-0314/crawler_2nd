@@ -1,46 +1,61 @@
 {
-  "crawled_at": "2026-12-17 07:52",
-  "prev_crawled_at": "2026-12-17 00:46",
+  "crawled_at": "2026-12-17 11:58",
+  "prev_crawled_at": "2026-12-17 07:52",
   "items": [
+    {
+      "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
+      "link": "https://news.ycombinator.com/item?id=50927980",
+      "is_new": true
+    },
     {
       "title": "The end of Anna's Archive",
       "link": "https://annas-archive.gl/",
-      "is_new": true
+      "is_new": false
     },
     {
-      "title": "Own Your Phone Initiative",
+      "title": "Own Your Phone",
       "link": "https://www.ownyourphone.org/",
-      "is_new": true
+      "is_new": false
     },
     {
-      "title": "Gemini Live 1 and Gemini Live Duplex 1",
-      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+      "title": "Linux privilege escalation on every kernel from v4.20",
+      "link": "https://seclists.org/oss-sec/2026/q4/1214",
       "is_new": true
     },
     {
       "title": "Tapping Don't Allow did not stop an app from accessing camera in iOS",
       "link": "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/",
+      "is_new": false
+    },
+    {
+      "title": "Upcoming Critical PHP Security Release",
+      "link": "https://www.php.net/archive/2026.php",
+      "is_new": true
+    },
+    {
+      "title": "Gemini Live 1 and Gemini Live Duplex 1",
+      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+      "is_new": false
+    },
+    {
+      "title": "PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'",
+      "link": "https://www.pgbouncer.org/changelog.html#pgbouncer-126x",
+      "is_new": true
+    },
+    {
+      "title": "Show HN: I'm 80 and built a wisdom playground with AI",
+      "link": "https://wisdomtable.ai/",
       "is_new": true
     },
     {
       "title": "Redis confirms breach: 8.4 MB of backups from 26 customer databases taken",
       "link": "https://redis.io/blog/security-incident-redis-development-systems-122026/",
-      "is_new": true
-    },
-    {
-      "title": "Xorg-Server 26.1.0",
-      "link": "https://lists.x.org/archives/xorg-announce/2026-December/003775.html",
-      "is_new": true
+      "is_new": false
     },
     {
       "title": "AI undermines decades of research on effective problem solving",
       "link": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
-      "is_new": true
-    },
-    {
-      "title": "Further theorems beyond the 41 dropped by Alpöge–Anon–Claude",
-      "link": "https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html",
-      "is_new": true
+      "is_new": false
     },
     {
       "title": "Micron and Apple expand partnership with American-made memory",
@@ -48,8 +63,8 @@
       "is_new": false
     },
     {
-      "title": "Muse Ember 1.1",
-      "link": "https://dev.meta.ai/models/muse-ember",
+      "title": "CU scientists discover first new land mammal from the US in 8 decades",
+      "link": "https://www.colorado.edu/today/2026/12/15/cu-scientists-discover-first-new-land-mammal-us-8-decades",
       "is_new": true
     },
     {
@@ -58,43 +73,95 @@
       "is_new": false
     },
     {
-      "title": "Finding Shakespeare in a Haystack",
-      "link": "https://resobscura.substack.com/p/finding-shakespeare-in-a-haystack",
+      "title": "Xorg-Server 26.1.0",
+      "link": "https://lists.x.org/archives/xorg-announce/2026-December/003775.html",
+      "is_new": false
+    },
+    {
+      "title": "One of the Largest Crab Aggregations Ever Recorded [video]",
+      "link": "https://www.youtube.com/watch?v=LrsSWNXLFyc",
       "is_new": true
     },
     {
-      "title": "Gemini Titanium",
-      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "title": "Muse Ember 1.1",
+      "link": "https://dev.meta.ai/models/muse-ember",
+      "is_new": false
+    },
+    {
+      "title": "Further theorems beyond the 41 dropped by Alpöge–Anon–Claude",
+      "link": "https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html",
+      "is_new": false
+    },
+    {
+      "title": "Windscribe Is Leaving Canada",
+      "link": "https://windscribe.com/blog/windscribe-is-leaving-canada/",
       "is_new": true
     },
     {
-      "title": "Allstate has been attacked almost continuously by AI tools",
-      "link": "https://www.allstate.com/serviceupdate",
+      "title": "Rilke in Spain and the Spirit World",
+      "link": "https://publicdomainreview.org/essay/rilke-in-spain-and-the-spirit-world/",
       "is_new": true
     },
     {
-      "title": "ClickHouse: Add the `KDB` table engine and the `kdb` table function",
-      "link": "https://github.com/ClickHouse/ClickHouse/pull/140426",
-      "is_new": true
-    },
-    {
-      "title": "SDR32 – A Modern RTL-SDR Alternative",
-      "link": "https://hackaday.io/project/207324-sdr32-a-modern-rtl-sdr-alternative",
+      "title": "I don't want your goddamn Claude output",
+      "link": "https://news.ycombinator.com/item?id=50927814",
       "is_new": true
     },
     {
       "title": "What's using all my System Data on iOS?",
       "link": "https://sebastian.io/blog/tracking-ios-storage-system-data",
+      "is_new": false
+    },
+    {
+      "title": "Gemini Titanium",
+      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "is_new": false
+    },
+    {
+      "title": "Allstate has been attacked almost continuously by AI tools",
+      "link": "https://www.allstate.com/serviceupdate",
+      "is_new": false
+    },
+    {
+      "title": "What Is Entropy? A Measure of Just How Little We Know",
+      "link": "https://www.quantamagazine.org/what-is-entropy-a-measure-of-just-how-little-we-really-know-20241213/",
       "is_new": true
     },
     {
       "title": "Statular (YC S23) Is Hiring a Founding Engineer",
       "link": "https://www.workatastartup.com/jobs/130698",
+      "is_new": false
+    },
+    {
+      "title": "SDR32 – A Modern RTL-SDR Alternative",
+      "link": "https://hackaday.io/project/207324-sdr32-a-modern-rtl-sdr-alternative",
+      "is_new": false
+    },
+    {
+      "title": "A quant with their own book: a story of a trading team",
+      "link": "https://bhft.com/blog/quant-with-their-own-book",
       "is_new": true
     },
     {
       "title": "Neither snow nor rain nor heat nor gloom of night: becoming a mail carrier",
       "link": "https://a.wholelottanothing.org/neither-snow-nor-rain-nor-heat-nor-gloom-of-night-becoming-a-mail-carrier/",
+      "is_new": false
+    },
+    {
+      "title": "Ubiquiti Introduces UniFi Remote and Hardware KVM",
+      "link": "https://blog.ui.com/article/introducing-unifi-remote",
+      "is_new": false
+    }
+  ],
+  "removed": [
+    {
+      "title": "Finding Shakespeare in a Haystack",
+      "link": "https://resobscura.substack.com/p/finding-shakespeare-in-a-haystack",
+      "is_new": true
+    },
+    {
+      "title": "ClickHouse: Add the `KDB` table engine and the `kdb` table function",
+      "link": "https://github.com/ClickHouse/ClickHouse/pull/140426",
       "is_new": true
     },
     {
@@ -111,11 +178,6 @@
       "title": "OpenCode – Degraded Performance",
       "link": "https://opencode.ai/status/",
       "is_new": true
-    },
-    {
-      "title": "Ubiquiti Introduces UniFi Remote and Hardware KVM",
-      "link": "https://blog.ui.com/article/introducing-unifi-remote",
-      "is_new": false
     },
     {
       "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
@@ -151,133 +213,6 @@
       "title": "Zap Maintaining stable context size through forgetting",
       "link": "https://timkellogg.me/blog/2026/12/10/zap",
       "is_new": true
-    }
-  ],
-  "removed": [
-    {
-      "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
-      "link": "https://www.youtube.com/watch?v=1Lka-hNXP74",
-      "is_new": false
-    },
-    {
-      "title": "Researcher releases iOS zero-day after no response from Apple",
-      "link": "https://github.com/lostfnm/hotd0g",
-      "is_new": false
-    },
-    {
-      "title": "AI attack tools are making margin calls on tech debt",
-      "link": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
-      "is_new": false
-    },
-    {
-      "title": "WD TrackFlex switches between conventional and shingled capacity levels",
-      "link": "https://www.blocksandfiles.com/disk/2026/12/08/wd-trackflex-switches-between-conventional-and-shingled-capacity-levels/5315256",
-      "is_new": true
-    },
-    {
-      "title": "OpenPilot 1.0",
-      "link": "https://blog.comma.ai/openpilot1.0/",
-      "is_new": false
-    },
-    {
-      "title": "Myths of Maths: The Golden Ratio",
-      "link": "https://plus.maths.org/myths-maths-golden-ratio",
-      "is_new": true
-    },
-    {
-      "title": "Pwned Rewind: Your Data Breach History in Review",
-      "link": "https://www.troyhunt.com/introducing-pwned-rewind-your-data-breach-history-in-review/",
-      "is_new": true
-    },
-    {
-      "title": "TrueVault (YC W14) Is Hiring an AE and a Customer Success Engineer",
-      "link": "https://www.ycombinator.com/companies/truevault",
-      "is_new": true
-    },
-    {
-      "title": "Path to Flying FPV Quads",
-      "link": "https://spaq.in/blog/pov-fpv-path",
-      "is_new": true
-    },
-    {
-      "title": "Why Do Animals Keep Evolving into Crabs? (2023)",
-      "link": "https://www.scientificamerican.com/article/why-do-animals-keep-evolving-into-crabs/",
-      "is_new": true
-    },
-    {
-      "title": "Gemini Decision 2",
-      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
-      "is_new": false
-    },
-    {
-      "title": "Elliptic Curve Discrete Logarithms in L[1/2] Time",
-      "link": "https://github.com/kzoacn/math/tree/main/preprints/Elliptic-Curve-Discrete-Logarithms-in-L-half-Time-December-16-2026",
-      "is_new": true
-    },
-    {
-      "title": "Privacy and Security Notice: Health100 Personal Health Records Privacy Policy",
-      "link": "https://www.health100.com/phr_privacy_policy",
-      "is_new": false
-    },
-    {
-      "title": "North Korea behind 83% of global crypto theft in 2026, report says",
-      "link": "https://www.upi.com/Top_News/World-News/2026/12/16/North-Korea-crypto-theft-2026-83-percent-hacking-Binance/8841797409775/",
-      "is_new": true
-    },
-    {
-      "title": "Computing an inverse modulo a power of two",
-      "link": "https://www.jeremykun.com/2026/12/15/computing-an-inverse-modulo-a-power-of-two/",
-      "is_new": true
-    },
-    {
-      "title": "New Number Theory Results",
-      "link": "https://johncarlosbaez.wordpress.com/2026/12/13/new-number-theory-results/",
-      "is_new": true
-    },
-    {
-      "title": "Mapping my living room with a toy drone",
-      "link": "https://marlinski.org/2026/12/13/bumblebee-toy-drones-3d-mapping.html",
-      "is_new": true
-    },
-    {
-      "title": "OpenAI: Dynamic Weird Machine Programming",
-      "link": "https://openai.com/index/dynamic-weird-machine-programming/",
-      "is_new": true
-    },
-    {
-      "title": "Hospital closures cut patient mortality by shifting patients to better hospitals",
-      "link": "https://www.aeaweb.org/articles?id=10.1257/aer.20231366",
-      "is_new": false
-    },
-    {
-      "title": "I figured out how to handle cell phones in my classroom",
-      "link": "https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved",
-      "is_new": true
-    },
-    {
-      "title": "Al Leong, 'Most Killed Man in Hollywood,' Dies at 74",
-      "link": "https://www.usatoday.com/story/entertainment/movies/2026/12/12/al-leong-lethal-weapon-death/93209494007/",
-      "is_new": true
-    },
-    {
-      "title": "We call upon Congress to protect open source and open-weight A.I.",
-      "link": "https://openintelligence.foundation/protect-open-models/",
-      "is_new": false
-    },
-    {
-      "title": "Lutnick Demanded a 15% Stake in Samsung Before Last Year's U.S.-S.Korea Summit",
-      "link": "https://www.ft.com/content/7113f4f7-7e41-493f-be6a-20a53878bc6b",
-      "is_new": true
-    },
-    {
-      "title": "Way faster lossless compression with LLMs",
-      "link": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
-      "is_new": false
-    },
-    {
-      "title": "Go Contributions in the LLM Era",
-      "link": "https://go.dev/blog/llm-era",
-      "is_new": false
     }
   ]
 }
