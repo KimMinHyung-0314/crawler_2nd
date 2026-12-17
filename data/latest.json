@@ -1,7 +1,27 @@
 {
-  "crawled_at": "2026-12-17 18:30",
-  "prev_crawled_at": "2026-12-17 11:58",
+  "crawled_at": "2026-12-18 01:14",
+  "prev_crawled_at": "2026-12-17 18:30",
   "items": [
+    {
+      "title": "Bill C-22's passage is a generational mistake",
+      "link": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
+      "is_new": true
+    },
+    {
+      "title": "OpenCode ditches Electron for native Rust: up to 100x faster, 40 MB RAM",
+      "link": "https://opencode.ai/changelog/v2.6.0",
+      "is_new": true
+    },
+    {
+      "title": "CVE-2026-128988: PHP shell escaping bypass legacy charsets – command injection",
+      "link": "https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp",
+      "is_new": true
+    },
+    {
+      "title": "Ask HN: Google disabled my company's billing mail out of the blue",
+      "link": "https://news.ycombinator.com/item?id=50936177",
+      "is_new": true
+    },
     {
       "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
       "link": "https://news.ycombinator.com/item?id=50927980",
@@ -13,8 +33,18 @@
       "is_new": false
     },
     {
-      "title": "Our buildings have grown uglier",
-      "link": "https://www.worksinprogress.news/p/will-we-ever-love-modern-architecture",
+      "title": "Opus5.5 safeguards trigger when asking about Huawei GPU and local models",
+      "link": "https://news.ycombinator.com/item?id=50933107",
+      "is_new": true
+    },
+    {
+      "title": "Bill C-22 Creates the Data Target Ottawa's Own Threat Assessment Warns About",
+      "link": "https://www.michaelgeist.ca/2026/12/lawful-access-vs-cyber-security-how-bill-c-22-creates-the-data-target-the-governments-own-threat-assessment-warns-about/",
+      "is_new": true
+    },
+    {
+      "title": "Mistral 5 Flash and Nano",
+      "link": "https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7",
       "is_new": true
     },
     {
@@ -23,8 +53,28 @@
       "is_new": false
     },
     {
+      "title": "Evolving a Coding Font for Astigmatism",
+      "link": "https://healeycodes.com/evolving-a-coding-font-for-astigmatism",
+      "is_new": true
+    },
+    {
+      "title": "PHP 8.6.1, 8.5.14, 8.4.29, 8.3.38, 8.2.37 (Release notes and GitHub Issues)",
+      "link": "https://news.ycombinator.com/item?id=50936068",
+      "is_new": true
+    },
+    {
       "title": "2027 is prime year",
       "link": "https://community.wolfram.com/t/2027-is-prime-year/28811",
+      "is_new": false
+    },
+    {
+      "title": "Windscribe Is Leaving Canada",
+      "link": "https://windscribe.com/blog/windscribe-is-leaving-canada/",
+      "is_new": false
+    },
+    {
+      "title": "USB Lidar",
+      "link": "https://github.com/RemiFM/USB-LiDAR-VL53L9",
       "is_new": true
     },
     {
@@ -33,24 +83,19 @@
       "is_new": false
     },
     {
+      "title": "The campaign to push Northstar web browser into Linux distributions",
+      "link": "https://lwn.net/Articles/1102738/",
+      "is_new": true
+    },
+    {
       "title": "Typography of Neon Genesis Evangelion (2019)",
       "link": "https://fontsinuse.com/uses/28760/neon-genesis-evangelion",
-      "is_new": true
-    },
-    {
-      "title": "Windscribe Is Leaving Canada",
-      "link": "https://windscribe.com/blog/windscribe-is-leaving-canada/",
       "is_new": false
     },
     {
-      "title": "FreeBSD 15.2",
-      "link": "https://www.freebsd.org/releases/15.2R/relnotes/",
+      "title": "JavaScript: Designing a Language in 10 Days",
+      "link": "https://www.computer.org/csdl/magazine/co/2012/02/mco2012020007/13rRUy08MzA",
       "is_new": true
-    },
-    {
-      "title": "PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'",
-      "link": "https://www.pgbouncer.org/changelog.html#pgbouncer-126x",
-      "is_new": false
     },
     {
       "title": "Tapping Don't Allow did not stop an app from accessing camera in iOS",
@@ -58,13 +103,13 @@
       "is_new": false
     },
     {
-      "title": "Upcoming Critical PHP Security Release",
-      "link": "https://www.php.net/archive/2026.php",
+      "title": "FreeBSD 15.2",
+      "link": "https://www.freebsd.org/releases/15.2R/relnotes/",
       "is_new": false
     },
     {
-      "title": "Bach and the Musical Möbius Strip",
-      "link": "https://plus.maths.org/topology-music-m-bius-strip",
+      "title": "New Mistral Model",
+      "link": "https://twitter.com/MistralAI/status/2133584867233268201",
       "is_new": true
     },
     {
@@ -73,13 +118,23 @@
       "is_new": false
     },
     {
-      "title": "Redis confirms breach: 8.4 MB of backups from 26 customer databases taken",
-      "link": "https://redis.io/blog/security-incident-redis-development-systems-122026/",
+      "title": "PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'",
+      "link": "https://www.pgbouncer.org/changelog.html#pgbouncer-126x",
       "is_new": false
     },
     {
-      "title": "Gemini Live 1 and Gemini Live Duplex 1",
-      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+      "title": "Bach and the Musical Möbius Strip",
+      "link": "https://plus.maths.org/topology-music-m-bius-strip",
+      "is_new": false
+    },
+    {
+      "title": "The case of the bug that caused network cards to catch fire",
+      "link": "https://devblogs.microsoft.com/oldnewthing/20261215-00/?p=112952/",
+      "is_new": true
+    },
+    {
+      "title": "Redis confirms breach: 8.4 MB of backups from 26 customer databases taken",
+      "link": "https://redis.io/blog/security-incident-redis-development-systems-122026/",
       "is_new": false
     },
     {
@@ -88,8 +143,25 @@
       "is_new": false
     },
     {
+      "title": "Upcoming Critical PHP Security Release",
+      "link": "https://www.php.net/archive/2026.php",
+      "is_new": false
+    },
+    {
       "title": "Micron and Apple expand partnership with American-made memory",
       "link": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
+      "is_new": false
+    }
+  ],
+  "removed": [
+    {
+      "title": "Our buildings have grown uglier",
+      "link": "https://www.worksinprogress.news/p/will-we-ever-love-modern-architecture",
+      "is_new": true
+    },
+    {
+      "title": "Gemini Live 1 and Gemini Live Duplex 1",
+      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
       "is_new": false
     },
     {
@@ -150,53 +222,6 @@
     {
       "title": "What Is Entropy? A Measure of Just How Little We Know",
       "link": "https://www.quantamagazine.org/what-is-entropy-a-measure-of-just-how-little-we-really-know-20241213/",
-      "is_new": false
-    }
-  ],
-  "removed": [
-    {
-      "title": "CU scientists discover first new land mammal from the US in 8 decades",
-      "link": "https://www.colorado.edu/today/2026/12/15/cu-scientists-discover-first-new-land-mammal-us-8-decades",
-      "is_new": true
-    },
-    {
-      "title": "Further theorems beyond the 41 dropped by Alpöge–Anon–Claude",
-      "link": "https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html",
-      "is_new": false
-    },
-    {
-      "title": "Rilke in Spain and the Spirit World",
-      "link": "https://publicdomainreview.org/essay/rilke-in-spain-and-the-spirit-world/",
-      "is_new": true
-    },
-    {
-      "title": "I don't want your goddamn Claude output",
-      "link": "https://news.ycombinator.com/item?id=50927814",
-      "is_new": true
-    },
-    {
-      "title": "Statular (YC S23) Is Hiring a Founding Engineer",
-      "link": "https://www.workatastartup.com/jobs/130698",
-      "is_new": false
-    },
-    {
-      "title": "SDR32 – A Modern RTL-SDR Alternative",
-      "link": "https://hackaday.io/project/207324-sdr32-a-modern-rtl-sdr-alternative",
-      "is_new": false
-    },
-    {
-      "title": "A quant with their own book: a story of a trading team",
-      "link": "https://bhft.com/blog/quant-with-their-own-book",
-      "is_new": true
-    },
-    {
-      "title": "Neither snow nor rain nor heat nor gloom of night: becoming a mail carrier",
-      "link": "https://a.wholelottanothing.org/neither-snow-nor-rain-nor-heat-nor-gloom-of-night-becoming-a-mail-carrier/",
-      "is_new": false
-    },
-    {
-      "title": "Ubiquiti Introduces UniFi Remote and Hardware KVM",
-      "link": "https://blog.ui.com/article/introducing-unifi-remote",
       "is_new": false
     }
   ]
