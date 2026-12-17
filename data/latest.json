@@ -1,27 +1,159 @@
 {
-  "crawled_at": "2026-12-18 01:14",
-  "prev_crawled_at": "2026-12-17 18:30",
+  "crawled_at": "2026-12-18 05:55",
+  "prev_crawled_at": "2026-12-18 01:14",
   "items": [
+    {
+      "title": "Mistral 5 Nano and Flash",
+      "link": "https://mistral.ai/news/mistral-5/",
+      "is_new": true
+    },
     {
       "title": "Bill C-22's passage is a generational mistake",
       "link": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
-      "is_new": true
+      "is_new": false
     },
     {
-      "title": "OpenCode ditches Electron for native Rust: up to 100x faster, 40 MB RAM",
+      "title": "Goodbye Electron: Native desktop and web on Rune",
       "link": "https://opencode.ai/changelog/v2.6.0",
+      "is_new": false
+    },
+    {
+      "title": "Claude Conjectures",
+      "link": "https://www.anthropic.com/conjectures",
       "is_new": true
     },
     {
-      "title": "CVE-2026-128988: PHP shell escaping bypass legacy charsets – command injection",
-      "link": "https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp",
+      "title": "Google Search now forcing login after 30 results",
+      "link": "https://www.seroundtable.com/google-search-login-30-results-42783.html",
+      "is_new": true
+    },
+    {
+      "title": "1Password autofill leaked name, email and partial card numbers",
+      "link": "https://www.terra.security/blog/1leak-1password-autofill-leak",
+      "is_new": true
+    },
+    {
+      "title": "Unshredding the Epstein Files",
+      "link": "https://thijs.net/posts/epstein-files-unshredded",
+      "is_new": true
+    },
+    {
+      "title": "Superconductivity in high-pressure hydrides confirmed near the ice point",
+      "link": "https://www.mpic.de/6132695/superconductivity-in-high-pressure-hydrides",
+      "is_new": true
+    },
+    {
+      "title": "Mojo v1.3.0",
+      "link": "https://mojolang.org/releases/v1.3.0/",
       "is_new": true
     },
     {
       "title": "Ask HN: Google disabled my company's billing mail out of the blue",
       "link": "https://news.ycombinator.com/item?id=50936177",
+      "is_new": false
+    },
+    {
+      "title": "Go 1.28 Release Candidate is released",
+      "link": "https://go.dev/doc/go1.28",
       "is_new": true
     },
+    {
+      "title": "Internet Friends",
+      "link": "https://xkcd.com/3338/",
+      "is_new": true
+    },
+    {
+      "title": "Evolving a Coding Font for Astigmatism",
+      "link": "https://healeycodes.com/evolving-a-coding-font-for-astigmatism",
+      "is_new": false
+    },
+    {
+      "title": "Tasklet (YC P26) Is Hiring for Customer Success in SF",
+      "link": "https://tasklet.ai/careers/customer-success-engineer",
+      "is_new": true
+    },
+    {
+      "title": "Sergey Brin's remaking of Google",
+      "link": "https://www.ft.com/content/7ec715e0-e1f3-42d4-89d1-d5ee9f63baa0",
+      "is_new": true
+    },
+    {
+      "title": "CVE-2026-128988: PHP shell escaping bypass legacy charsets – command injection",
+      "link": "https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp",
+      "is_new": false
+    },
+    {
+      "title": "BX3D Engine for NES",
+      "link": "https://www.bxfoundry.com/bx3d/",
+      "is_new": true
+    },
+    {
+      "title": "Bumbition – An alternative route to success in life",
+      "link": "https://www.noahpinion.blog/p/bumbition",
+      "is_new": true
+    },
+    {
+      "title": "UK House of Lords to be replaced with elected Senate",
+      "link": "https://www.bbc.co.uk/news/live/c6n4e8gd77yrt",
+      "is_new": true
+    },
+    {
+      "title": "USB Lidar",
+      "link": "https://github.com/RemiFM/USB-LiDAR-VL53L9",
+      "is_new": false
+    },
+    {
+      "title": "Elliptic Curve Discrete Logs in L[1/2, 3.4=>2]",
+      "link": "https://hexagonmath.org/2612.03048v1",
+      "is_new": true
+    },
+    {
+      "title": "WebKit Features for Safari 27.3",
+      "link": "https://webkit.org/blog/18661/webkit-features-for-safari-27-3/",
+      "is_new": true
+    },
+    {
+      "title": "Tell HN: Opus5.5 safeguards trigger when asking about Huawei GPU, local models",
+      "link": "https://news.ycombinator.com/item?id=50933107",
+      "is_new": false
+    },
+    {
+      "title": "Pixel art for an incompetent artist",
+      "link": "https://www.jonashietala.se/blog/2026/12/14/pixel_art_for_an_incompetent_artist/",
+      "is_new": true
+    },
+    {
+      "title": "Crickets: Messages over Sound",
+      "link": "https://crickets.256.fi/",
+      "is_new": true
+    },
+    {
+      "title": "Show HN: 99% compatible MIT-licensed cleanroom implementation of Apple IIe ROM",
+      "link": "https://openii.gs/",
+      "is_new": true
+    },
+    {
+      "title": "Show HN: We built an ML engineer agent that topped OpenAI's MLE-bench",
+      "link": "https://www.impulselabs.ai/",
+      "is_new": true
+    },
+    {
+      "title": "Reflections on xkcd's “Internet Friends”",
+      "link": "https://www.standingpad.org/posts/2026/12/reflections-on-xkcd-s-internet-friends/",
+      "is_new": true
+    },
+    {
+      "title": "Ask HN: How should I securely shred documents now?",
+      "link": "https://news.ycombinator.com/item?id=50939678",
+      "is_new": true
+    },
+    {
+      "title": "Own Your Phone",
+      "link": "https://www.ownyourphone.org/",
+      "is_new": false
+    }
+  ],
+  "removed": [
     {
       "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
       "link": "https://news.ycombinator.com/item?id=50927980",
@@ -33,11 +165,6 @@
       "is_new": false
     },
     {
-      "title": "Opus5.5 safeguards trigger when asking about Huawei GPU and local models",
-      "link": "https://news.ycombinator.com/item?id=50933107",
-      "is_new": true
-    },
-    {
       "title": "Bill C-22 Creates the Data Target Ottawa's Own Threat Assessment Warns About",
       "link": "https://www.michaelgeist.ca/2026/12/lawful-access-vs-cyber-security-how-bill-c-22-creates-the-data-target-the-governments-own-threat-assessment-warns-about/",
       "is_new": true
@@ -45,16 +172,6 @@
     {
       "title": "Mistral 5 Flash and Nano",
       "link": "https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7",
-      "is_new": true
-    },
-    {
-      "title": "Own Your Phone",
-      "link": "https://www.ownyourphone.org/",
-      "is_new": false
-    },
-    {
-      "title": "Evolving a Coding Font for Astigmatism",
-      "link": "https://healeycodes.com/evolving-a-coding-font-for-astigmatism",
       "is_new": true
     },
     {
@@ -71,11 +188,6 @@
       "title": "Windscribe Is Leaving Canada",
       "link": "https://windscribe.com/blog/windscribe-is-leaving-canada/",
       "is_new": false
-    },
-    {
-      "title": "USB Lidar",
-      "link": "https://github.com/RemiFM/USB-LiDAR-VL53L9",
-      "is_new": true
     },
     {
       "title": "Linux privilege escalation on every kernel from v4.20",
@@ -150,78 +262,6 @@
     {
       "title": "Micron and Apple expand partnership with American-made memory",
       "link": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
-      "is_new": false
-    }
-  ],
-  "removed": [
-    {
-      "title": "Our buildings have grown uglier",
-      "link": "https://www.worksinprogress.news/p/will-we-ever-love-modern-architecture",
-      "is_new": true
-    },
-    {
-      "title": "Gemini Live 1 and Gemini Live Duplex 1",
-      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
-      "is_new": false
-    },
-    {
-      "title": "A woman buried in France 23k years ago carried Siberian DNA",
-      "link": "https://theconversation.com/a-woman-buried-in-france-23-000-years-ago-carried-siberian-dna-revealing-long-distance-contacts-during-the-ice-age-298635",
-      "is_new": true
-    },
-    {
-      "title": "Opensky – Open-source alternative to OpenAI Skydive",
-      "link": "https://github.com/saadkamal/opensky",
-      "is_new": false
-    },
-    {
-      "title": "Reflections on xkcd's “Internet Friends”",
-      "link": "https://www.standingpad.org/posts/2026/12/reflections-on-xkcd-s-internet-friends/",
-      "is_new": true
-    },
-    {
-      "title": "Allstate has been attacked almost continuously by AI tools",
-      "link": "https://www.allstate.com/serviceupdate",
-      "is_new": false
-    },
-    {
-      "title": "Muse Ember 1.1",
-      "link": "https://dev.meta.ai/models/muse-ember",
-      "is_new": false
-    },
-    {
-      "title": "Xorg-Server 26.1.0",
-      "link": "https://lists.x.org/archives/xorg-announce/2026-December/003775.html",
-      "is_new": false
-    },
-    {
-      "title": "What's using all my System Data on iOS?",
-      "link": "https://sebastian.io/blog/tracking-ios-storage-system-data",
-      "is_new": false
-    },
-    {
-      "title": "One of the largest crab aggregations ever recorded [video]",
-      "link": "https://www.youtube.com/watch?v=LrsSWNXLFyc",
-      "is_new": false
-    },
-    {
-      "title": "Gemini Titanium",
-      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
-      "is_new": false
-    },
-    {
-      "title": "Show HN: Math 3.0 – Math textbooks with Lean",
-      "link": "https://math3.tamnd.com/",
-      "is_new": true
-    },
-    {
-      "title": "Pixel art for an incompetent artist",
-      "link": "https://www.jonashietala.se/blog/2026/12/14/pixel_art_for_an_incompetent_artist/",
-      "is_new": true
-    },
-    {
-      "title": "What Is Entropy? A Measure of Just How Little We Know",
-      "link": "https://www.quantamagazine.org/what-is-entropy-a-measure-of-just-how-little-we-really-know-20241213/",
       "is_new": false
     }
   ]
