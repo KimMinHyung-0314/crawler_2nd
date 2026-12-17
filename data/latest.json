@@ -1,11 +1,11 @@
 {
-  "crawled_at": "2026-12-17 11:58",
-  "prev_crawled_at": "2026-12-17 07:52",
+  "crawled_at": "2026-12-17 18:30",
+  "prev_crawled_at": "2026-12-17 11:58",
   "items": [
     {
       "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
       "link": "https://news.ycombinator.com/item?id=50927980",
-      "is_new": true
+      "is_new": false
     },
     {
       "title": "The end of Anna's Archive",
@@ -13,14 +13,44 @@
       "is_new": false
     },
     {
+      "title": "Our buildings have grown uglier",
+      "link": "https://www.worksinprogress.news/p/will-we-ever-love-modern-architecture",
+      "is_new": true
+    },
+    {
       "title": "Own Your Phone",
       "link": "https://www.ownyourphone.org/",
       "is_new": false
     },
     {
+      "title": "2027 is prime year",
+      "link": "https://community.wolfram.com/t/2027-is-prime-year/28811",
+      "is_new": true
+    },
+    {
       "title": "Linux privilege escalation on every kernel from v4.20",
       "link": "https://seclists.org/oss-sec/2026/q4/1214",
+      "is_new": false
+    },
+    {
+      "title": "Typography of Neon Genesis Evangelion (2019)",
+      "link": "https://fontsinuse.com/uses/28760/neon-genesis-evangelion",
       "is_new": true
+    },
+    {
+      "title": "Windscribe Is Leaving Canada",
+      "link": "https://windscribe.com/blog/windscribe-is-leaving-canada/",
+      "is_new": false
+    },
+    {
+      "title": "FreeBSD 15.2",
+      "link": "https://www.freebsd.org/releases/15.2R/relnotes/",
+      "is_new": true
+    },
+    {
+      "title": "PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'",
+      "link": "https://www.pgbouncer.org/changelog.html#pgbouncer-126x",
+      "is_new": false
     },
     {
       "title": "Tapping Don't Allow did not stop an app from accessing camera in iOS",
@@ -30,26 +60,26 @@
     {
       "title": "Upcoming Critical PHP Security Release",
       "link": "https://www.php.net/archive/2026.php",
-      "is_new": true
-    },
-    {
-      "title": "Gemini Live 1 and Gemini Live Duplex 1",
-      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
       "is_new": false
     },
     {
-      "title": "PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'",
-      "link": "https://www.pgbouncer.org/changelog.html#pgbouncer-126x",
+      "title": "Bach and the Musical Möbius Strip",
+      "link": "https://plus.maths.org/topology-music-m-bius-strip",
       "is_new": true
     },
     {
       "title": "Show HN: I'm 80 and built a wisdom playground with AI",
       "link": "https://wisdomtable.ai/",
-      "is_new": true
+      "is_new": false
     },
     {
       "title": "Redis confirms breach: 8.4 MB of backups from 26 customer databases taken",
       "link": "https://redis.io/blog/security-incident-redis-development-systems-122026/",
+      "is_new": false
+    },
+    {
+      "title": "Gemini Live 1 and Gemini Live Duplex 1",
+      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
       "is_new": false
     },
     {
@@ -63,8 +93,8 @@
       "is_new": false
     },
     {
-      "title": "CU scientists discover first new land mammal from the US in 8 decades",
-      "link": "https://www.colorado.edu/today/2026/12/15/cu-scientists-discover-first-new-land-mammal-us-8-decades",
+      "title": "A woman buried in France 23k years ago carried Siberian DNA",
+      "link": "https://theconversation.com/a-woman-buried-in-france-23-000-years-ago-carried-siberian-dna-revealing-long-distance-contacts-during-the-ice-age-298635",
       "is_new": true
     },
     {
@@ -73,14 +103,14 @@
       "is_new": false
     },
     {
-      "title": "Xorg-Server 26.1.0",
-      "link": "https://lists.x.org/archives/xorg-announce/2026-December/003775.html",
-      "is_new": false
+      "title": "Reflections on xkcd's “Internet Friends”",
+      "link": "https://www.standingpad.org/posts/2026/12/reflections-on-xkcd-s-internet-friends/",
+      "is_new": true
     },
     {
-      "title": "One of the Largest Crab Aggregations Ever Recorded [video]",
-      "link": "https://www.youtube.com/watch?v=LrsSWNXLFyc",
-      "is_new": true
+      "title": "Allstate has been attacked almost continuously by AI tools",
+      "link": "https://www.allstate.com/serviceupdate",
+      "is_new": false
     },
     {
       "title": "Muse Ember 1.1",
@@ -88,14 +118,51 @@
       "is_new": false
     },
     {
-      "title": "Further theorems beyond the 41 dropped by Alpöge–Anon–Claude",
-      "link": "https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html",
+      "title": "Xorg-Server 26.1.0",
+      "link": "https://lists.x.org/archives/xorg-announce/2026-December/003775.html",
       "is_new": false
     },
     {
-      "title": "Windscribe Is Leaving Canada",
-      "link": "https://windscribe.com/blog/windscribe-is-leaving-canada/",
+      "title": "What's using all my System Data on iOS?",
+      "link": "https://sebastian.io/blog/tracking-ios-storage-system-data",
+      "is_new": false
+    },
+    {
+      "title": "One of the largest crab aggregations ever recorded [video]",
+      "link": "https://www.youtube.com/watch?v=LrsSWNXLFyc",
+      "is_new": false
+    },
+    {
+      "title": "Gemini Titanium",
+      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "is_new": false
+    },
+    {
+      "title": "Show HN: Math 3.0 – Math textbooks with Lean",
+      "link": "https://math3.tamnd.com/",
       "is_new": true
+    },
+    {
+      "title": "Pixel art for an incompetent artist",
+      "link": "https://www.jonashietala.se/blog/2026/12/14/pixel_art_for_an_incompetent_artist/",
+      "is_new": true
+    },
+    {
+      "title": "What Is Entropy? A Measure of Just How Little We Know",
+      "link": "https://www.quantamagazine.org/what-is-entropy-a-measure-of-just-how-little-we-really-know-20241213/",
+      "is_new": false
+    }
+  ],
+  "removed": [
+    {
+      "title": "CU scientists discover first new land mammal from the US in 8 decades",
+      "link": "https://www.colorado.edu/today/2026/12/15/cu-scientists-discover-first-new-land-mammal-us-8-decades",
+      "is_new": true
+    },
+    {
+      "title": "Further theorems beyond the 41 dropped by Alpöge–Anon–Claude",
+      "link": "https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html",
+      "is_new": false
     },
     {
       "title": "Rilke in Spain and the Spirit World",
@@ -105,26 +172,6 @@
     {
       "title": "I don't want your goddamn Claude output",
       "link": "https://news.ycombinator.com/item?id=50927814",
-      "is_new": true
-    },
-    {
-      "title": "What's using all my System Data on iOS?",
-      "link": "https://sebastian.io/blog/tracking-ios-storage-system-data",
-      "is_new": false
-    },
-    {
-      "title": "Gemini Titanium",
-      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
-      "is_new": false
-    },
-    {
-      "title": "Allstate has been attacked almost continuously by AI tools",
-      "link": "https://www.allstate.com/serviceupdate",
-      "is_new": false
-    },
-    {
-      "title": "What Is Entropy? A Measure of Just How Little We Know",
-      "link": "https://www.quantamagazine.org/what-is-entropy-a-measure-of-just-how-little-we-really-know-20241213/",
       "is_new": true
     },
     {
@@ -151,68 +198,6 @@
       "title": "Ubiquiti Introduces UniFi Remote and Hardware KVM",
       "link": "https://blog.ui.com/article/introducing-unifi-remote",
       "is_new": false
-    }
-  ],
-  "removed": [
-    {
-      "title": "Finding Shakespeare in a Haystack",
-      "link": "https://resobscura.substack.com/p/finding-shakespeare-in-a-haystack",
-      "is_new": true
-    },
-    {
-      "title": "ClickHouse: Add the `KDB` table engine and the `kdb` table function",
-      "link": "https://github.com/ClickHouse/ClickHouse/pull/140426",
-      "is_new": true
-    },
-    {
-      "title": "PGPony: Real PGP encryption, in your pocket",
-      "link": "https://pgpony.app/",
-      "is_new": true
-    },
-    {
-      "title": "Decoupling the Unix Dynamic Linker from the C Library",
-      "link": "https://arxiv.org/abs/2612.23815",
-      "is_new": false
-    },
-    {
-      "title": "OpenCode – Degraded Performance",
-      "link": "https://opencode.ai/status/",
-      "is_new": true
-    },
-    {
-      "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
-      "link": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
-      "is_new": true
-    },
-    {
-      "title": "LoomNano: Three tiny transformers you can train from scratch",
-      "link": "https://github.com/kaicianflone/LoomNano",
-      "is_new": true
-    },
-    {
-      "title": "Volumetric clouds in WebGL 2, rendered in real time in the browser",
-      "link": "https://cloud-lab-lovis.vercel.app",
-      "is_new": false
-    },
-    {
-      "title": "How Redis Stays Fast with a Single-Threaded Event Loop",
-      "link": "https://sushantdhiman.dev/blog/redis-decode-2/",
-      "is_new": true
-    },
-    {
-      "title": "Show HN: A relief map you can pour water on",
-      "link": "https://tactile.earth/cloudburst/",
-      "is_new": true
-    },
-    {
-      "title": "Some final thoughts for the students in my grad programming languages class",
-      "link": "https://decomposition.al/blog/2026/12/15/some-final-thoughts-for-the-students-in-my-grad-pl-class/",
-      "is_new": true
-    },
-    {
-      "title": "Zap Maintaining stable context size through forgetting",
-      "link": "https://timkellogg.me/blog/2026/12/10/zap",
-      "is_new": true
     }
   ]
 }
