@@ -1,16 +1,16 @@
 {
-  "crawled_at": "2026-12-18 09:10",
-  "prev_crawled_at": "2026-12-18 05:55",
+  "crawled_at": "2026-12-18 15:10",
+  "prev_crawled_at": "2026-12-18 09:10",
   "items": [
+    {
+      "title": "The Hacker News community in your city",
+      "link": "https://meet.hn",
+      "is_new": true
+    },
     {
       "title": "Mistral 5 Nano and Flash",
       "link": "https://mistral.ai/news/mistral-5/",
       "is_new": false
-    },
-    {
-      "title": "Keycloak authentication bypass/account takeover vulnerability",
-      "link": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
-      "is_new": true
     },
     {
       "title": "Bill C-22's passage is a generational mistake",
@@ -18,28 +18,28 @@
       "is_new": false
     },
     {
+      "title": "Gmail \"Send as\" for third-party accounts is staying",
+      "link": "https://support.google.com/mail/answer/17101213?hl=en",
+      "is_new": true
+    },
+    {
+      "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
+      "link": "https://github.com/web-casa/divemakeup",
+      "is_new": true
+    },
+    {
       "title": "Goodbye Electron: Native desktop and web on Rune",
       "link": "https://opencode.ai/changelog/v2.6.0",
       "is_new": false
     },
     {
-      "title": "1Password autofill leaked name, email and partial card numbers",
-      "link": "https://www.terra.security/blog/1leak-1password-autofill-leak",
+      "title": "Keycloak authentication bypass/account takeover vulnerability",
+      "link": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
       "is_new": false
     },
     {
-      "title": "Claude Conjectures",
-      "link": "https://www.anthropic.com/conjectures",
-      "is_new": false
-    },
-    {
-      "title": "Pangram Bounty Claimed",
-      "link": "https://www.pangram.com/blog/false-positive-bounty-update-2026",
-      "is_new": true
-    },
-    {
-      "title": "Magnolia, a free post-quantum CA operated in Europe",
-      "link": "https://blog.magnolia-ca.eu/hello/",
+      "title": "Mathocalypse Tracker",
+      "link": "https://defensesindepth.bio/mathocalypse-tracker/",
       "is_new": true
     },
     {
@@ -48,19 +48,24 @@
       "is_new": false
     },
     {
-      "title": "Google Search now forcing login after 30 results",
-      "link": "https://www.seroundtable.com/google-search-login-30-results-42783.html",
+      "title": "Formally Verifying Signal's Security at the Machine-Code Level",
+      "link": "https://arxiv.org/abs/2612.26424",
+      "is_new": true
+    },
+    {
+      "title": "1Password autofill leaked name, email and partial card numbers",
+      "link": "https://www.terra.security/blog/1leak-1password-autofill-leak",
       "is_new": false
     },
     {
-      "title": "Show HN: Kitten Red – compression ratios close to zlib -9, LZ4-like decode speed",
-      "link": "https://github.com/FedNazar/KittenRed",
-      "is_new": true
+      "title": "Magnolia, a free post-quantum CA operated in Europe",
+      "link": "https://blog.magnolia-ca.eu/hello/",
+      "is_new": false
     },
     {
-      "title": "Sprites (YC W22) is hiring an AI harness engineer in San Francisco",
-      "link": "https://www.workatastartup.com/jobs/131519",
-      "is_new": true
+      "title": "Claude Conjectures",
+      "link": "https://www.anthropic.com/conjectures",
+      "is_new": false
     },
     {
       "title": "Unshredding the Epstein Files",
@@ -68,14 +73,24 @@
       "is_new": false
     },
     {
-      "title": "Show HN: My DeepSeek Harness Plugins: Kanban, Handoff, Sidecar, YAML Workflows",
-      "link": "https://lukstei.com/dsh-plugins/",
+      "title": "Π1: Expanding the Horizon of Physical Autonomy",
+      "link": "https://www.pi.website/blog/pi1",
       "is_new": true
     },
     {
-      "title": "UK House of Lords to be replaced with elected Senate",
+      "title": "UK House of Lords to be scrapped in Burnham's 10-year plan",
       "link": "https://www.bbc.co.uk/news/live/c6n4e8gd77yrt",
       "is_new": false
+    },
+    {
+      "title": "Relic-Y2K is a new model trained with a knowledge cutoff of 31st December 1999",
+      "link": "https://www.gr.inc/releases/relic",
+      "is_new": true
+    },
+    {
+      "title": "GCC, Clang and Rust string sorting is quadratically slow",
+      "link": "https://github.com/tczajka/slow-sort",
+      "is_new": true
     },
     {
       "title": "BX3D Engine for NES",
@@ -83,13 +98,8 @@
       "is_new": false
     },
     {
-      "title": "Superconductivity in high-pressure hydrides confirmed near the ice point",
-      "link": "https://www.mpic.de/6132695/superconductivity-in-high-pressure-hydrides",
-      "is_new": false
-    },
-    {
-      "title": "Mojo v1.3.0",
-      "link": "https://mojolang.org/releases/v1.3.0/",
+      "title": "Google Search now forcing login after 30 results",
+      "link": "https://www.seroundtable.com/google-search-login-30-results-42783.html",
       "is_new": false
     },
     {
@@ -98,8 +108,18 @@
       "is_new": false
     },
     {
-      "title": "Go 1.28 Release Candidate is released",
-      "link": "https://go.dev/doc/go1.28",
+      "title": "Own Your Phone",
+      "link": "https://www.ownyourphone.org/",
+      "is_new": false
+    },
+    {
+      "title": "Reflections on xkcd's “Internet Friends”",
+      "link": "https://www.standingpad.org/posts/2026/12/reflections-on-xkcd-s-internet-friends/",
+      "is_new": false
+    },
+    {
+      "title": "Sprites (YC W22) is hiring an AI harness engineer in San Francisco",
+      "link": "https://www.workatastartup.com/jobs/131519",
       "is_new": false
     },
     {
@@ -108,18 +128,50 @@
       "is_new": false
     },
     {
-      "title": "Elliptic Curve Discrete Logs in L[1/2, 3.4=>2]",
-      "link": "https://hexagonmath.org/2612.03048v1",
+      "title": "Show HN: Kitten Red – compression ratios close to zlib -9, LZ4-like decode speed",
+      "link": "https://github.com/FedNazar/KittenRed",
       "is_new": false
+    },
+    {
+      "title": "Mojo v1.3.0",
+      "link": "https://mojolang.org/releases/v1.3.0/",
+      "is_new": false
+    },
+    {
+      "title": "Superconductivity in high-pressure hydrides confirmed near the ice point",
+      "link": "https://www.mpic.de/6132695/superconductivity-in-high-pressure-hydrides",
+      "is_new": false
+    },
+    {
+      "title": "Show HN: Whiteboard (YC W26) – code review for the 10k-line PR",
+      "link": "https://whiteboard.build/",
+      "is_new": true
     },
     {
       "title": "CVE-2026-128988: PHP shell escaping bypass legacy charsets – command injection",
       "link": "https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp",
       "is_new": false
+    }
+  ],
+  "removed": [
+    {
+      "title": "Pangram Bounty Claimed",
+      "link": "https://www.pangram.com/blog/false-positive-bounty-update-2026",
+      "is_new": true
     },
     {
-      "title": "Reflections on xkcd's “Internet Friends”",
-      "link": "https://www.standingpad.org/posts/2026/12/reflections-on-xkcd-s-internet-friends/",
+      "title": "Show HN: My DeepSeek Harness Plugins: Kanban, Handoff, Sidecar, YAML Workflows",
+      "link": "https://lukstei.com/dsh-plugins/",
+      "is_new": true
+    },
+    {
+      "title": "Go 1.28 Release Candidate is released",
+      "link": "https://go.dev/doc/go1.28",
+      "is_new": false
+    },
+    {
+      "title": "Elliptic Curve Discrete Logs in L[1/2, 3.4=>2]",
+      "link": "https://hexagonmath.org/2612.03048v1",
       "is_new": false
     },
     {
@@ -130,11 +182,6 @@
     {
       "title": "Tell HN: Opus5.5 safeguards trigger when asking about Huawei GPU, local models",
       "link": "https://news.ycombinator.com/item?id=50933107",
-      "is_new": false
-    },
-    {
-      "title": "Own Your Phone",
-      "link": "https://www.ownyourphone.org/",
       "is_new": false
     },
     {
@@ -150,43 +197,6 @@
     {
       "title": "Running Out of Inmates? Cohort Nonreplacement and the End of Mass Incarceration",
       "link": "https://www.annualreviews.org/content/journals/10.1146/annurev-criminol-022222-034050",
-      "is_new": true
-    }
-  ],
-  "removed": [
-    {
-      "title": "Tasklet (YC P26) Is Hiring for Customer Success in SF",
-      "link": "https://tasklet.ai/careers/customer-success-engineer",
-      "is_new": true
-    },
-    {
-      "title": "Sergey Brin's remaking of Google",
-      "link": "https://www.ft.com/content/7ec715e0-e1f3-42d4-89d1-d5ee9f63baa0",
-      "is_new": true
-    },
-    {
-      "title": "Bumbition – An alternative route to success in life",
-      "link": "https://www.noahpinion.blog/p/bumbition",
-      "is_new": true
-    },
-    {
-      "title": "WebKit Features for Safari 27.3",
-      "link": "https://webkit.org/blog/18661/webkit-features-for-safari-27-3/",
-      "is_new": true
-    },
-    {
-      "title": "Crickets: Messages over Sound",
-      "link": "https://crickets.256.fi/",
-      "is_new": true
-    },
-    {
-      "title": "Show HN: We built an ML engineer agent that topped OpenAI's MLE-bench",
-      "link": "https://www.impulselabs.ai/",
-      "is_new": true
-    },
-    {
-      "title": "Ask HN: How should I securely shred documents now?",
-      "link": "https://news.ycombinator.com/item?id=50939678",
       "is_new": true
     }
   ]
