@@ -1,10 +1,30 @@
 {
-  "crawled_at": "2026-12-18 15:10",
-  "prev_crawled_at": "2026-12-18 09:10",
+  "crawled_at": "2026-12-18 22:36",
+  "prev_crawled_at": "2026-12-18 15:10",
   "items": [
+    {
+      "title": "Show HN: Everything Is Shit Now",
+      "link": "https://enshittification.peng.ly/",
+      "is_new": true
+    },
+    {
+      "title": "IP address retention by ISPs approved in Germany",
+      "link": "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328",
+      "is_new": true
+    },
+    {
+      "title": "Lies, Damned Lies, and AI Benchmarks",
+      "link": "https://hamel.dev/blog/posts/benchmarks/",
+      "is_new": true
+    },
     {
       "title": "The Hacker News community in your city",
       "link": "https://meet.hn",
+      "is_new": false
+    },
+    {
+      "title": "NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card",
+      "link": "https://github.com/jonathanmuller/NoModem",
       "is_new": true
     },
     {
@@ -18,13 +38,28 @@
       "is_new": false
     },
     {
-      "title": "Gmail \"Send as\" for third-party accounts is staying",
-      "link": "https://support.google.com/mail/answer/17101213?hl=en",
+      "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
+      "link": "https://github.com/web-casa/divemakeup",
+      "is_new": false
+    },
+    {
+      "title": "Glasskube (YC S24) Is Hiring a Founding GTM in Chicago",
+      "link": "https://www.ycombinator.com/companies/glasskube/jobs/RUjNOvW-founding-gtm",
       "is_new": true
     },
     {
-      "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
-      "link": "https://github.com/web-casa/divemakeup",
+      "title": "Ask HN: Should HN have its own /meet page?",
+      "link": "https://news.ycombinator.com/item?id=50950472",
+      "is_new": true
+    },
+    {
+      "title": "Gmail \"Send as\" for third-party accounts is staying",
+      "link": "https://support.google.com/mail/answer/17101213?hl=en",
+      "is_new": false
+    },
+    {
+      "title": "Show HN: I built a calendar where to-do list is part of the event",
+      "link": "https://apps.apple.com/ph/app/daily-planner-zesfy/id6479947874",
       "is_new": true
     },
     {
@@ -38,33 +73,13 @@
       "is_new": false
     },
     {
-      "title": "Mathocalypse Tracker",
-      "link": "https://defensesindepth.bio/mathocalypse-tracker/",
+      "title": "My first hardware project in Shenzhen",
+      "link": "https://livingmechanisms.com/blog/piaf-in-shenzhen/",
       "is_new": true
-    },
-    {
-      "title": "Internet Friends",
-      "link": "https://xkcd.com/3338/",
-      "is_new": false
     },
     {
       "title": "Formally Verifying Signal's Security at the Machine-Code Level",
       "link": "https://arxiv.org/abs/2612.26424",
-      "is_new": true
-    },
-    {
-      "title": "1Password autofill leaked name, email and partial card numbers",
-      "link": "https://www.terra.security/blog/1leak-1password-autofill-leak",
-      "is_new": false
-    },
-    {
-      "title": "Magnolia, a free post-quantum CA operated in Europe",
-      "link": "https://blog.magnolia-ca.eu/hello/",
-      "is_new": false
-    },
-    {
-      "title": "Claude Conjectures",
-      "link": "https://www.anthropic.com/conjectures",
       "is_new": false
     },
     {
@@ -73,9 +88,39 @@
       "is_new": false
     },
     {
-      "title": "Π1: Expanding the Horizon of Physical Autonomy",
-      "link": "https://www.pi.website/blog/pi1",
+      "title": "Magnolia, a free post-quantum CA operated in Europe",
+      "link": "https://blog.magnolia-ca.eu/hello/",
+      "is_new": false
+    },
+    {
+      "title": "1Password autofill leaked name, email and partial card numbers",
+      "link": "https://www.terra.security/blog/1leak-1password-autofill-leak",
+      "is_new": false
+    },
+    {
+      "title": "Relic-Y2K is a new model trained with a knowledge cutoff of 31st December 1999",
+      "link": "https://www.gr.inc/releases/relic",
+      "is_new": false
+    },
+    {
+      "title": "Pangram Bounty Claimed",
+      "link": "https://www.pangram.com/blog/false-positive-bounty-update-2026",
       "is_new": true
+    },
+    {
+      "title": "Show HN: Fredrin.com – The Multiplayer Software Factory",
+      "link": "https://www.fredrin.com",
+      "is_new": true
+    },
+    {
+      "title": "Claude Conjectures",
+      "link": "https://www.anthropic.com/conjectures",
+      "is_new": false
+    },
+    {
+      "title": "Own Your Phone",
+      "link": "https://www.ownyourphone.org/",
+      "is_new": false
     },
     {
       "title": "UK House of Lords to be scrapped in Burnham's 10-year plan",
@@ -83,23 +128,18 @@
       "is_new": false
     },
     {
-      "title": "Relic-Y2K is a new model trained with a knowledge cutoff of 31st December 1999",
-      "link": "https://www.gr.inc/releases/relic",
-      "is_new": true
-    },
-    {
-      "title": "GCC, Clang and Rust string sorting is quadratically slow",
-      "link": "https://github.com/tczajka/slow-sort",
-      "is_new": true
-    },
-    {
-      "title": "BX3D Engine for NES",
-      "link": "https://www.bxfoundry.com/bx3d/",
+      "title": "Internet Friends",
+      "link": "https://xkcd.com/3338/",
       "is_new": false
     },
     {
-      "title": "Google Search now forcing login after 30 results",
-      "link": "https://www.seroundtable.com/google-search-login-30-results-42783.html",
+      "title": "Mathocalypse Tracker",
+      "link": "https://defensesindepth.bio/mathocalypse-tracker/",
+      "is_new": false
+    },
+    {
+      "title": "Π1: Expanding the Horizon of Physical Autonomy",
+      "link": "https://www.pi.website/blog/pi1",
       "is_new": false
     },
     {
@@ -108,8 +148,20 @@
       "is_new": false
     },
     {
-      "title": "Own Your Phone",
-      "link": "https://www.ownyourphone.org/",
+      "title": "GCC, Clang and Rust string sorting is quadratically slow",
+      "link": "https://github.com/tczajka/slow-sort",
+      "is_new": false
+    }
+  ],
+  "removed": [
+    {
+      "title": "BX3D Engine for NES",
+      "link": "https://www.bxfoundry.com/bx3d/",
+      "is_new": false
+    },
+    {
+      "title": "Google Search now forcing login after 30 results",
+      "link": "https://www.seroundtable.com/google-search-login-30-results-42783.html",
       "is_new": false
     },
     {
@@ -151,53 +203,6 @@
       "title": "CVE-2026-128988: PHP shell escaping bypass legacy charsets – command injection",
       "link": "https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp",
       "is_new": false
-    }
-  ],
-  "removed": [
-    {
-      "title": "Pangram Bounty Claimed",
-      "link": "https://www.pangram.com/blog/false-positive-bounty-update-2026",
-      "is_new": true
-    },
-    {
-      "title": "Show HN: My DeepSeek Harness Plugins: Kanban, Handoff, Sidecar, YAML Workflows",
-      "link": "https://lukstei.com/dsh-plugins/",
-      "is_new": true
-    },
-    {
-      "title": "Go 1.28 Release Candidate is released",
-      "link": "https://go.dev/doc/go1.28",
-      "is_new": false
-    },
-    {
-      "title": "Elliptic Curve Discrete Logs in L[1/2, 3.4=>2]",
-      "link": "https://hexagonmath.org/2612.03048v1",
-      "is_new": false
-    },
-    {
-      "title": "USB Lidar",
-      "link": "https://github.com/RemiFM/USB-LiDAR-VL53L9",
-      "is_new": false
-    },
-    {
-      "title": "Tell HN: Opus5.5 safeguards trigger when asking about Huawei GPU, local models",
-      "link": "https://news.ycombinator.com/item?id=50933107",
-      "is_new": false
-    },
-    {
-      "title": "Pixel art for an incompetent artist",
-      "link": "https://www.jonashietala.se/blog/2026/12/14/pixel_art_for_an_incompetent_artist/",
-      "is_new": false
-    },
-    {
-      "title": "Show HN: 99% compatible MIT-licensed cleanroom implementation of Apple IIe ROM",
-      "link": "https://openii.gs/",
-      "is_new": false
-    },
-    {
-      "title": "Running Out of Inmates? Cohort Nonreplacement and the End of Mass Incarceration",
-      "link": "https://www.annualreviews.org/content/journals/10.1146/annurev-criminol-022222-034050",
-      "is_new": true
     }
   ]
 }
