@@ -1,25 +1,162 @@
 {
-  "crawled_at": "2026-12-20 03:03",
-  "prev_crawled_at": "2026-12-19 22:48",
+  "crawled_at": "2026-12-20 06:51",
+  "prev_crawled_at": "2026-12-20 03:03",
   "items": [
     {
-      "title": "Mitnc – MIT for everyone except Anthropic license",
-      "link": "https://github.com/the-shop/mitnc",
+      "title": "Tell HN: Opus 5.5 refuses to work on any \"biology-adjacent\" code",
+      "link": "https://news.ycombinator.com/item?id=50968353",
       "is_new": true
     },
     {
-      "title": "UWS Woman Still Lives with 2 Turtles She Saved from Soup in 1975",
-      "link": "https://www.westsiderag.com/2026/12/07/uws-woman-saved-2-turtles-from-becoming-soup-at-citarella-in-1975-51-years-later-they-still-live-with-her",
+      "title": "What code looks like when you're blind",
+      "link": "https://quin.fyi/posts/what-code-looks-like.html",
       "is_new": true
+    },
+    {
+      "title": "Brilliant computer chip Diné weaving",
+      "link": "http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html",
+      "is_new": true
+    },
+    {
+      "title": "Woman experienced 'hibernation-like' state in winter for more than 30 years",
+      "link": "https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter",
+      "is_new": true
+    },
+    {
+      "title": "City Wikis could make the internet kinda fun again",
+      "link": "https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again",
+      "is_new": true
+    },
+    {
+      "title": "FLAME: Modified LAME MP3 encoder",
+      "link": "https://github.com/marcoarment/flame",
+      "is_new": true
+    },
+    {
+      "title": "MIT + NO CLAUDE License (MITNC-1.0)",
+      "link": "https://github.com/the-shop/mitnc",
+      "is_new": false
     },
     {
       "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
       "link": "https://twitter.com/mark_k/status/2134189805395120497",
+      "is_new": false
+    },
+    {
+      "title": "1Password to stop using Linux devices after fake job interview led to breach",
+      "link": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
+      "is_new": true
+    },
+    {
+      "title": "You can't stop us all",
+      "link": "https://dumpclaude.com/",
+      "is_new": true
+    },
+    {
+      "title": "The law of leaky abstractions (2002)",
+      "link": "https://www.joelonsoftware.com/2002/11/11/the-law-of-leaky-abstractions/",
+      "is_new": true
+    },
+    {
+      "title": "Notes from atop the A.I. summit",
+      "link": "https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm",
+      "is_new": true
+    },
+    {
+      "title": "Tell HN: LinkedIn is resorting to fraud to sell premium",
+      "link": "https://news.ycombinator.com/item?id=50968901",
+      "is_new": true
+    },
+    {
+      "title": "Mateo Flórez, 90-year-old inventor creating paintings with X-ray and a scalpel",
+      "link": "https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html",
+      "is_new": true
+    },
+    {
+      "title": "Wix refunded my com domain transfer, locked my account, and now claims ownership",
+      "link": "https://news.ycombinator.com/item?id=50962809",
+      "is_new": false
+    },
+    {
+      "title": "Digital Watercolors Postcards",
+      "link": "https://postcards.olup.me/windward-point",
+      "is_new": true
+    },
+    {
+      "title": "The Resurrection of StaLIn",
+      "link": "http://www.call-with-current-continuation.org/articles/resurrection-of-stalin.txt",
       "is_new": true
     },
     {
       "title": "Low Tech Webring Directory",
       "link": "https://emreed.net/LowTech_Directory",
+      "is_new": false
+    },
+    {
+      "title": "Show HN: Assert – A new way to review software",
+      "link": "https://news.ycombinator.com/item?id=50957838",
+      "is_new": true
+    },
+    {
+      "title": "Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
+      "link": "https://www.manifold.security/blog/chicane-open-source-web-decoy",
+      "is_new": true
+    },
+    {
+      "title": "License plate cameras appear to violate Pennsylvania law against surveillance",
+      "link": "https://www.mcall.com/2026/12/17/get-the-flock-out-license-plate-cameras-appear-to-violate-pa-law-against-surveillance/",
+      "is_new": true
+    },
+    {
+      "title": "Pwning the Wii: Contentbomb",
+      "link": "https://layle.me/posts/contentbomb/",
+      "is_new": true
+    },
+    {
+      "title": "Lisperati 1000 DIY handheld computer (2021)",
+      "link": "https://github.com/drcode/lisperati-1000-diy",
+      "is_new": false
+    },
+    {
+      "title": "Precision Clock XL",
+      "link": "https://mitxela.com/projects/precision_clock_xl",
+      "is_new": true
+    },
+    {
+      "title": "HTC, the Haskell Typechecker",
+      "link": "https://artingh.com/posts/introducing-htc/index.html",
+      "is_new": true
+    },
+    {
+      "title": "Expanding our safeguards on AI research",
+      "link": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "is_new": true
+    },
+    {
+      "title": "Self-hosting your own media considered harmful according to YouTube (2025)",
+      "link": "https://www.jeffgeerling.com/blog/2025/self-hosting-your-own-media-considered-harmful-updated/",
+      "is_new": false
+    },
+    {
+      "title": "SoCal cop tracked wife with Flock cameras for 2 years, prosecutors say",
+      "link": "https://www.latimes.com/california/story/2026-12-18/newport-beach-police-officer-tracked-ex-wife-daughter-flock-cameras-prosecutors-allege",
+      "is_new": true
+    },
+    {
+      "title": "Linear scan register allocation in Datalog",
+      "link": "https://bernsteinbear.com/blog/lsra-datalog/",
+      "is_new": false
+    },
+    {
+      "title": "Linux in the Land of LLMs [video]",
+      "link": "https://www.youtube.com/watch?v=YGoV73qx12c",
+      "is_new": true
+    }
+  ],
+  "removed": [
+    {
+      "title": "UWS Woman Still Lives with 2 Turtles She Saved from Soup in 1975",
+      "link": "https://www.westsiderag.com/2026/12/07/uws-woman-saved-2-turtles-from-becoming-soup-at-citarella-in-1975-51-years-later-they-still-live-with-her",
       "is_new": true
     },
     {
@@ -28,23 +165,8 @@
       "is_new": false
     },
     {
-      "title": "Wix refunded my com domain transfer, locked my account, and now claims ownership",
-      "link": "https://news.ycombinator.com/item?id=50962809",
-      "is_new": false
-    },
-    {
-      "title": "Self-hosting your own media considered harmful according to YouTube (2025)",
-      "link": "https://www.jeffgeerling.com/blog/2025/self-hosting-your-own-media-considered-harmful-updated/",
-      "is_new": true
-    },
-    {
       "title": "Disassembling a ThinkPad 220 from Japan",
       "link": "https://justanotherelectronicsblog.com/?p=1331",
-      "is_new": true
-    },
-    {
-      "title": "Lisperati 1000 DIY handheld computer",
-      "link": "https://github.com/drcode/lisperati-1000-diy",
       "is_new": true
     },
     {
@@ -80,11 +202,6 @@
     {
       "title": "Encrypted WebRTC calls can still reveal when you are speaking (RFC 6464)",
       "link": "https://github.com/UmberaAPP/UMBERA/tree/main/research/call-pause-leak",
-      "is_new": true
-    },
-    {
-      "title": "Linear scan register allocation in Datalog",
-      "link": "https://bernsteinbear.com/blog/lsra-datalog/",
       "is_new": true
     },
     {
@@ -150,68 +267,6 @@
     {
       "title": "Ask HN: How can one help improve open models?",
       "link": "https://news.ycombinator.com/item?id=50960937",
-      "is_new": false
-    }
-  ],
-  "removed": [
-    {
-      "title": "Pwning the Wii: Contentbomb",
-      "link": "https://layle.me/posts/contentbomb/",
-      "is_new": true
-    },
-    {
-      "title": "Bongo Cat",
-      "link": "https://bongo.cat/",
-      "is_new": false
-    },
-    {
-      "title": "The Interactive Guide to Unicycling",
-      "link": "https://vale.rocks/posts/unicycle-guide",
-      "is_new": true
-    },
-    {
-      "title": "Swarmholler: Search Anna's Archive and other book and paper catalogs offline",
-      "link": "https://github.com/emberian/swarmholler",
-      "is_new": false
-    },
-    {
-      "title": "Expanding our safeguards on AI research",
-      "link": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-      "is_new": false
-    },
-    {
-      "title": "1970s Houseplants",
-      "link": "https://www.goretro.com/2015/09/its-jungle-in-there-invasion-of-1970s.html",
-      "is_new": false
-    },
-    {
-      "title": "Three bugs in Anthropic's verified Rattle parser",
-      "link": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
-      "is_new": false
-    },
-    {
-      "title": "“Reject all” didn’t stop tracking on popular websites where the click worked",
-      "link": "https://opendingo.com/research/2026-11-popular-websites",
-      "is_new": false
-    },
-    {
-      "title": "Making Firecracker Deterministic",
-      "link": "https://trigger.dev/blog/deterministic-firecracker-vms",
-      "is_new": true
-    },
-    {
-      "title": "GPT‑Live‑1.2 with full-duplex video",
-      "link": "https://openai.com/index/introducing-gpt-live-1-2/",
-      "is_new": false
-    },
-    {
-      "title": "Show HN: ML News – Hacker News for machine learning related content",
-      "link": "https://mlnews.fyi/",
-      "is_new": true
-    },
-    {
-      "title": "Run Gemma 4 faster on desktop with new LiteRT accelerators",
-      "link": "https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/",
       "is_new": false
     }
   ]
