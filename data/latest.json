@@ -1,10 +1,15 @@
 {
-  "crawled_at": "2026-12-19 10:51",
-  "prev_crawled_at": "2026-12-19 07:36",
+  "crawled_at": "2026-12-19 16:24",
+  "prev_crawled_at": "2026-12-19 10:51",
   "items": [
     {
-      "title": "Three bugs in Anthropic's verified Rattle parser",
-      "link": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+      "title": "Expanding our safeguards on AI research",
+      "link": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "is_new": true
+    },
+    {
+      "title": "42% of websites that accepted \"Reject all\" still loaded trackers",
+      "link": "https://opendingo.com/research/2026-11-popular-websites",
       "is_new": true
     },
     {
@@ -13,9 +18,19 @@
       "is_new": false
     },
     {
+      "title": "Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook",
+      "link": "https://weirdware.io/aurora/cyberpunk-performance.html",
+      "is_new": false
+    },
+    {
       "title": "Muse Glimmer 1.5",
       "link": "https://dev.meta.ai/models/muse-glimmer",
       "is_new": false
+    },
+    {
+      "title": "Ask HN: How can one help improve open models?",
+      "link": "https://news.ycombinator.com/item?id=50960937",
+      "is_new": true
     },
     {
       "title": "Redis confirms GitHub breach: Hijacked accounts hit signing key",
@@ -28,23 +43,23 @@
       "is_new": false
     },
     {
+      "title": "1970s Houseplants",
+      "link": "https://www.goretro.com/2015/09/its-jungle-in-there-invasion-of-1970s.html",
+      "is_new": true
+    },
+    {
       "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
       "link": "https://github.com/V3sr/chonk.cpp",
       "is_new": false
     },
     {
-      "title": "Muse Video 2",
-      "link": "https://dev.meta.ai/models/muse-video",
-      "is_new": true
-    },
-    {
-      "title": "Swarmholler: Search Anna's Archive and other book and paper catalogs offline",
-      "link": "https://github.com/emberian/swarmholler",
+      "title": "Three bugs in Anthropic's verified Rattle parser",
+      "link": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
       "is_new": false
     },
     {
-      "title": "Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook",
-      "link": "https://weirdware.io/aurora/cyberpunk-performance.html",
+      "title": "Gitlab.com now supports post-quantum SSH keys",
+      "link": "https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/",
       "is_new": true
     },
     {
@@ -53,13 +68,53 @@
       "is_new": false
     },
     {
-      "title": "GTA VI Now Playable at 30 FPS on Linux",
-      "link": "https://portwatch-vi.xyz/",
+      "title": "Swarmholler: Search Anna's Archive and other book and paper catalogs offline",
+      "link": "https://github.com/emberian/swarmholler",
       "is_new": false
+    },
+    {
+      "title": "Ultrasonic Investigations in Shopping Centres (2024)",
+      "link": "https://www.windytan.com/2024/06/ultrasonic-investigations-in-shopping.html",
+      "is_new": false
+    },
+    {
+      "title": "Paper Simulation for Robotics",
+      "link": "https://github.com/leanmcp/papersolver",
+      "is_new": true
+    },
+    {
+      "title": "The Microverdi Is Europe's Tiny (and Cheap) Answer to the Slate Truck",
+      "link": "https://insideevs.com/news/818868/microverdi-microlino-suv-official-specs-price/",
+      "is_new": true
+    },
+    {
+      "title": "Make More Grayspaces",
+      "link": "https://www.lesswrong.com/posts/kJCZFvn5gY5C8nEwJ/make-more-grayspaces",
+      "is_new": true
     },
     {
       "title": "GPT‑Live‑1.2 with full-duplex video",
       "link": "https://openai.com/index/introducing-gpt-live-1-2/",
+      "is_new": false
+    },
+    {
+      "title": "Anthropic's Rattle Language",
+      "link": "https://github.com/anthropics/rattle",
+      "is_new": false
+    },
+    {
+      "title": "Next-token prediction in 0.76 milliseconds on a single CPU core",
+      "link": "https://arxiv.org/abs/2612.28930",
+      "is_new": false
+    },
+    {
+      "title": "Pomona College, once a great academic institution, is now run by zombies",
+      "link": "https://statmodeling.stat.columbia.edu/2026/12/18/pomona-college-a-once-great-academic-institution-has-been-taken-over-by-zombies-no-im-not-kidding/",
+      "is_new": true
+    },
+    {
+      "title": "Run Gemma 4 faster on desktop with new LiteRT accelerators",
+      "link": "https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/",
       "is_new": false
     },
     {
@@ -68,24 +123,41 @@
       "is_new": false
     },
     {
-      "title": "Next-token prediction in 0.76 milliseconds on a single CPU core",
-      "link": "https://arxiv.org/abs/2612.28930",
+      "title": "The internet didn't get worse, you just got old",
+      "link": "https://www.seangoedecke.com/the-internet-didnt-get-worse-you-just-got-old/",
       "is_new": true
     },
     {
-      "title": "Anthropic's Rattle Language",
-      "link": "https://github.com/anthropics/rattle",
+      "title": "The Future of Libjpeg-Turbo",
+      "link": "https://github.com/libjpeg-turbo/libjpeg-turbo/discussions/959",
       "is_new": false
     },
+    {
+      "title": "Computing an inverse modulo a power of two",
+      "link": "https://www.jeremykun.com/2026/12/15/computing-an-inverse-modulo-a-power-of-two/",
+      "is_new": true
+    },
+    {
+      "title": "DAWG – Generating transformer layers from scratch (interactive paper)",
+      "link": "https://galatheus-labs.github.io/dawg/paper/tutorial.html",
+      "is_new": false
+    },
+    {
+      "title": "Muse Video 2",
+      "link": "https://dev.meta.ai/models/muse-video",
+      "is_new": false
+    },
+    {
+      "title": "GTA VI Now Playable at 30 FPS on Linux",
+      "link": "https://portwatch-vi.xyz/",
+      "is_new": false
+    }
+  ],
+  "removed": [
     {
       "title": "LePallas: Lean-Assisted Formal Verification of TPU Pallas Kernels",
       "link": "https://arxiv.org/abs/2612.14168",
       "is_new": true
-    },
-    {
-      "title": "Run Gemma 4 faster on desktop with new LiteRT accelerators",
-      "link": "https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/",
-      "is_new": false
     },
     {
       "title": "Immich v4.0",
@@ -98,11 +170,6 @@
       "is_new": true
     },
     {
-      "title": "The Future of Libjpeg-Turbo",
-      "link": "https://github.com/libjpeg-turbo/libjpeg-turbo/discussions/959",
-      "is_new": false
-    },
-    {
       "title": "Lies, Damned Lies, and AI Benchmarks",
       "link": "https://hamel.dev/blog/posts/benchmarks/",
       "is_new": false
@@ -113,19 +180,9 @@
       "is_new": false
     },
     {
-      "title": "Ultrasonic Investigations in Shopping Centres (2024)",
-      "link": "https://www.windytan.com/2024/06/ultrasonic-investigations-in-shopping.html",
-      "is_new": true
-    },
-    {
       "title": "British tax agency was hacked and never told 8.5M people their data was stolen",
       "link": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
       "is_new": false
-    },
-    {
-      "title": "DAWG – Generating transformer layers from scratch (interactive paper)",
-      "link": "https://galatheus-labs.github.io/dawg/paper/tutorial.html",
-      "is_new": true
     },
     {
       "title": "PiSKuit: WPA2/WPA3 Bypasses (and More) on GL.iNet's Fixed Mediatek Driver",
@@ -151,53 +208,6 @@
       "title": "Ask HN: Intentional Typos on HN?",
       "link": "https://news.ycombinator.com/item?id=50953555",
       "is_new": false
-    }
-  ],
-  "removed": [
-    {
-      "title": "The Issue with Nvidia No One Is Talking About",
-      "link": "https://www.meidasplus.com/p/the-issue-with-nvidia-no-one-is-talking",
-      "is_new": true
-    },
-    {
-      "title": "M 7.1 – East of Hokkaido, Japan",
-      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727/executive",
-      "is_new": true
-    },
-    {
-      "title": "Ask HN: What is the point of LICENCE in the AI age?",
-      "link": "https://news.ycombinator.com/item?id=50954030",
-      "is_new": false
-    },
-    {
-      "title": "Muse Glimmer 1.5",
-      "link": "https://research.meta.ai/blog/muse-glimmer-1-5",
-      "is_new": true
-    },
-    {
-      "title": "Ask HN: Should HN have its own /meet page?",
-      "link": "https://news.ycombinator.com/item?id=50950472",
-      "is_new": false
-    },
-    {
-      "title": "Contabo got pwned. How bad is it? They'd like to know too",
-      "link": "https://chalmovsky.com/posts/contabo",
-      "is_new": false
-    },
-    {
-      "title": "Glasskube (YC S24) Is Hiring a Founding GTM in Chicago",
-      "link": "https://www.ycombinator.com/companies/glasskube/jobs/RUjNOvW-founding-gtm",
-      "is_new": false
-    },
-    {
-      "title": "Trees Before Trees: A Natural History of Billions of Years of Plant Evolution",
-      "link": "https://lithub.com/trees-before-trees-a-natural-history-of-billions-of-years-of-plant-evolution/",
-      "is_new": false
-    },
-    {
-      "title": "Faster Monte Carlo with Rust's Algebraic Floats",
-      "link": "https://manualmeida.dev/articles/faster-monte-carlo-rust-algebraic/",
-      "is_new": true
     }
   ]
 }
