@@ -1,10 +1,30 @@
 {
-  "crawled_at": "2026-12-20 14:52",
-  "prev_crawled_at": "2026-12-20 09:25",
+  "crawled_at": "2026-12-20 20:34",
+  "prev_crawled_at": "2026-12-20 14:52",
   "items": [
     {
-      "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
-      "link": "https://compute.cheap/models/deepseek-v4-1-flash",
+      "title": "Show HN: A web browser for going down rabbit holes",
+      "link": "https://news.ycombinator.com/item?id=50975131",
+      "is_new": true
+    },
+    {
+      "title": "TypeScript's new Content Mapper API is a big deal",
+      "link": "https://colinhacks.com/essays/typescript-content-mappers",
+      "is_new": true
+    },
+    {
+      "title": "We Still Need to Memorise",
+      "link": "https://www.dcaulfield.com/memorisation-chatgpt",
+      "is_new": true
+    },
+    {
+      "title": "The reconstructed Simula 1986 standard is now available",
+      "link": "https://news.ycombinator.com/item?id=50929628",
+      "is_new": true
+    },
+    {
+      "title": "Show HN: Supergif – Rethinking GIF compression 38 years later",
+      "link": "https://github.com/jordanful/supergif",
       "is_new": true
     },
     {
@@ -13,14 +33,14 @@
       "is_new": false
     },
     {
-      "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
-      "link": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
-      "is_new": true
+      "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
+      "link": "https://compute.cheap/models/deepseek-v4-1-flash",
+      "is_new": false
     },
     {
-      "title": "AMD's Venice SoC: Navigating the Data Canals",
-      "link": "https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data",
-      "is_new": true
+      "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
+      "link": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
+      "is_new": false
     },
     {
       "title": "Don't pay Claude API rates",
@@ -28,9 +48,9 @@
       "is_new": false
     },
     {
-      "title": "Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip",
-      "link": "https://github.com/gianklug/esp-dect",
-      "is_new": true
+      "title": "Woman experienced 'hibernation-like' state in winter for more than 30 years",
+      "link": "https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter",
+      "is_new": false
     },
     {
       "title": "What code looks like when you're blind",
@@ -43,28 +63,13 @@
       "is_new": false
     },
     {
-      "title": "Woman experienced 'hibernation-like' state in winter for more than 30 years",
-      "link": "https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter",
+      "title": "AMD's Venice SoC: Navigating the Data Canals",
+      "link": "https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data",
       "is_new": false
     },
     {
-      "title": "Notes from atop the A.I. summit",
-      "link": "https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm",
-      "is_new": false
-    },
-    {
-      "title": "5k chariots: the largest chariot battle ever fought",
-      "link": "https://en.wikipedia.org/wiki/Battle_of_Kadesh",
-      "is_new": true
-    },
-    {
-      "title": "Claudnt: A chatbot that refuses every request",
-      "link": "https://www.daniellitt.com/research-preview/",
-      "is_new": true
-    },
-    {
-      "title": "FLAME: Modified LAME MP3 encoder",
-      "link": "https://github.com/marcoarment/flame",
+      "title": "Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip",
+      "link": "https://github.com/gianklug/esp-dect",
       "is_new": false
     },
     {
@@ -78,13 +83,38 @@
       "is_new": false
     },
     {
-      "title": "Evan Czaplicki: Dragging SQL into the '90s [video]",
-      "link": "https://www.youtube.com/watch?v=O9XRIgwDbMw",
+      "title": "Show HN: Tiny Camera with Lidar and SLAM for drones and robots",
+      "link": "https://mightycamera.com/pro",
       "is_new": true
     },
     {
-      "title": "Mateo Flórez, 90-year-old inventor creating paintings with X-ray and a scalpel",
-      "link": "https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html",
+      "title": "FLAME: Modified LAME MP3 encoder",
+      "link": "https://github.com/marcoarment/flame",
+      "is_new": false
+    },
+    {
+      "title": "Notes from atop the A.I. summit",
+      "link": "https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm",
+      "is_new": false
+    },
+    {
+      "title": "Replicas halved p99 for my vector search; shards didn't",
+      "link": "https://philipychen.com/writing/replicate-vs-shard/",
+      "is_new": true
+    },
+    {
+      "title": "Evan Czaplicki: Dragging SQL into the '90s [video]",
+      "link": "https://www.youtube.com/watch?v=O9XRIgwDbMw",
+      "is_new": false
+    },
+    {
+      "title": "5k chariots: the largest chariot battle ever fought",
+      "link": "https://en.wikipedia.org/wiki/Battle_of_Kadesh",
+      "is_new": false
+    },
+    {
+      "title": "Claudnt: A chatbot that refuses every request",
+      "link": "https://www.daniellitt.com/research-preview/",
       "is_new": false
     },
     {
@@ -98,15 +128,32 @@
       "is_new": false
     },
     {
+      "title": "Mateo Flórez, 90-year-old inventor creating paintings with X-ray and a scalpel",
+      "link": "https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html",
+      "is_new": false
+    },
+    {
+      "title": "The Icing Problem",
+      "link": "https://icinganalysis.github.io/the-icing-problem.html",
+      "is_new": true
+    },
+    {
+      "title": "Google confirms sign-in requirement for extensive search results",
+      "link": "https://www.androidauthority.com/google-search-account-comment-3747661/",
+      "is_new": true
+    },
+    {
       "title": "Misspelling on 1k-Year-Old Sword Suggests Even Vikings Had Designer Knockoffs",
       "link": "https://www.discovermagazine.com/misspelling-on-a-1-000-year-old-sword-suggests-that-even-vikings-had-designer-knockoffs-50133",
-      "is_new": true
+      "is_new": false
     },
     {
       "title": "The idea was so cool I just had to try it",
       "link": "https://unsung.aresluna.org/the-idea-was-so-cool-i-just-had-to-try-it/",
-      "is_new": true
-    },
+      "is_new": false
+    }
+  ],
+  "removed": [
     {
       "title": "ADHD Simulator",
       "link": "https://www.straitstimes.com/multimedia/graphics/2026/12/how-adhd-feels/index.html",
@@ -150,63 +197,6 @@
     {
       "title": "Digital Watercolors Postcards",
       "link": "https://postcards.olup.me/windward-point",
-      "is_new": false
-    }
-  ],
-  "removed": [
-    {
-      "title": "Wix refunded my com domain transfer, locked my account, and now claims ownership",
-      "link": "https://news.ycombinator.com/item?id=50962809",
-      "is_new": false
-    },
-    {
-      "title": "The law of leaky abstractions (2002)",
-      "link": "https://www.joelonsoftware.com/2002/11/11/the-law-of-leaky-abstractions/",
-      "is_new": false
-    },
-    {
-      "title": "Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
-      "link": "https://www.manifold.security/blog/chicane-open-source-web-decoy",
-      "is_new": false
-    },
-    {
-      "title": "Finding a zero-day RCE in Zoom's custom video codec",
-      "link": "https://mrbruh.com/zoom/#exploitation",
-      "is_new": true
-    },
-    {
-      "title": "HTC, the Haskell Typechecker",
-      "link": "https://artingh.com/posts/introducing-htc/index.html",
-      "is_new": false
-    },
-    {
-      "title": "Tektronix TDS3000(B) Rotary Encoder Repair",
-      "link": "https://tomverbeure.github.io/2026/11/28/TDS3000-Rotary-Encoder-Repair.html",
-      "is_new": true
-    },
-    {
-      "title": "Low Tech Webring Directory (2025)",
-      "link": "https://emreed.net/LowTech_Directory",
-      "is_new": false
-    },
-    {
-      "title": "Lisperati 1000 DIY handheld computer (2021)",
-      "link": "https://github.com/drcode/lisperati-1000-diy",
-      "is_new": false
-    },
-    {
-      "title": "Linux in the Land of LLMs [video]",
-      "link": "https://www.youtube.com/watch?v=YGoV73qx12c",
-      "is_new": false
-    },
-    {
-      "title": "SoCal cop tracked wife with Flock cameras for 2 years, prosecutors say",
-      "link": "https://www.latimes.com/california/story/2026-12-18/newport-beach-police-officer-tracked-ex-wife-daughter-flock-cameras-prosecutors-allege",
-      "is_new": false
-    },
-    {
-      "title": "Self-hosting your own media considered harmful according to YouTube (2025)",
-      "link": "https://www.jeffgeerling.com/blog/2025/self-hosting-your-own-media-considered-harmful-updated/",
       "is_new": false
     }
   ]
