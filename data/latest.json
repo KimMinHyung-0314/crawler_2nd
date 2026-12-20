@@ -1,16 +1,36 @@
 {
-  "crawled_at": "2026-12-20 09:25",
-  "prev_crawled_at": "2026-12-20 06:51",
+  "crawled_at": "2026-12-20 14:52",
+  "prev_crawled_at": "2026-12-20 09:25",
   "items": [
     {
-      "title": "Don't Pay Claude API Rates",
-      "link": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+      "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
+      "link": "https://compute.cheap/models/deepseek-v4-1-flash",
       "is_new": true
     },
     {
       "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
       "link": "https://news.ycombinator.com/item?id=50968353",
       "is_new": false
+    },
+    {
+      "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
+      "link": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
+      "is_new": true
+    },
+    {
+      "title": "AMD's Venice SoC: Navigating the Data Canals",
+      "link": "https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data",
+      "is_new": true
+    },
+    {
+      "title": "Don't pay Claude API rates",
+      "link": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+      "is_new": false
+    },
+    {
+      "title": "Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip",
+      "link": "https://github.com/gianklug/esp-dect",
+      "is_new": true
     },
     {
       "title": "What code looks like when you're blind",
@@ -28,14 +48,19 @@
       "is_new": false
     },
     {
-      "title": "Mateo Flórez, 90-year-old inventor creating paintings with X-ray and a scalpel",
-      "link": "https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html",
-      "is_new": false
-    },
-    {
       "title": "Notes from atop the A.I. summit",
       "link": "https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm",
       "is_new": false
+    },
+    {
+      "title": "5k chariots: the largest chariot battle ever fought",
+      "link": "https://en.wikipedia.org/wiki/Battle_of_Kadesh",
+      "is_new": true
+    },
+    {
+      "title": "Claudnt: A chatbot that refuses every request",
+      "link": "https://www.daniellitt.com/research-preview/",
+      "is_new": true
     },
     {
       "title": "FLAME: Modified LAME MP3 encoder",
@@ -45,6 +70,21 @@
     {
       "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
       "link": "https://twitter.com/mark_k/status/2134189805395120497",
+      "is_new": false
+    },
+    {
+      "title": "1Password to stop using Linux devices after fake job interview led to breach",
+      "link": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
+      "is_new": false
+    },
+    {
+      "title": "Evan Czaplicki: Dragging SQL into the '90s [video]",
+      "link": "https://www.youtube.com/watch?v=O9XRIgwDbMw",
+      "is_new": true
+    },
+    {
+      "title": "Mateo Flórez, 90-year-old inventor creating paintings with X-ray and a scalpel",
+      "link": "https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html",
       "is_new": false
     },
     {
@@ -58,38 +98,43 @@
       "is_new": false
     },
     {
-      "title": "ADHD Simulator",
-      "link": "https://www.straitstimes.com/multimedia/graphics/2026/12/how-adhd-feels/index.html",
+      "title": "Misspelling on 1k-Year-Old Sword Suggests Even Vikings Had Designer Knockoffs",
+      "link": "https://www.discovermagazine.com/misspelling-on-a-1-000-year-old-sword-suggests-that-even-vikings-had-designer-knockoffs-50133",
       "is_new": true
     },
     {
-      "title": "1Password to stop using Linux devices after fake job interview led to breach",
-      "link": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
+      "title": "The idea was so cool I just had to try it",
+      "link": "https://unsung.aresluna.org/the-idea-was-so-cool-i-just-had-to-try-it/",
+      "is_new": true
+    },
+    {
+      "title": "ADHD Simulator",
+      "link": "https://www.straitstimes.com/multimedia/graphics/2026/12/how-adhd-feels/index.html",
       "is_new": false
     },
     {
       "title": "Signal Desktop Retains Contact Info After You Delete a Chat",
       "link": "https://resident.ngo/lab/writeups/signals-of-contact-what-signal-desktop-keeps-after-you-delete-a-chat/",
+      "is_new": false
+    },
+    {
+      "title": "What Were the Squinkies?",
+      "link": "https://bckomix.substack.com/p/what-were-the-squinkies",
       "is_new": true
     },
     {
-      "title": "Precision Clock XL",
-      "link": "https://mitxela.com/projects/precision_clock_xl",
+      "title": "I Reverse-Engineered My TV Remote Just to Change the Color of an RGB Lamp",
+      "link": "https://orazioscicolone.it/posts/2026-12-14-sony-remote-refit/",
+      "is_new": true
+    },
+    {
+      "title": "Fast Software Rendered 3D Graphics in an Interpreted Language",
+      "link": "https://pointersgonewild.com/2026-12-15-fast-software-rendered-3d-graphics-in-an-interpreted-language/",
       "is_new": false
     },
     {
       "title": "SSHush – a policy-aware SSH agent",
       "link": "https://sshu.sh/",
-      "is_new": true
-    },
-    {
-      "title": "Digital Watercolors Postcards",
-      "link": "https://postcards.olup.me/windward-point",
-      "is_new": false
-    },
-    {
-      "title": "Wix refunded my com domain transfer, locked my account, and now claims ownership",
-      "link": "https://news.ycombinator.com/item?id=50962809",
       "is_new": false
     },
     {
@@ -98,14 +143,26 @@
       "is_new": false
     },
     {
-      "title": "The law of leaky abstractions (2002)",
-      "link": "https://www.joelonsoftware.com/2002/11/11/the-law-of-leaky-abstractions/",
+      "title": "Precision Clock XL",
+      "link": "https://mitxela.com/projects/precision_clock_xl",
       "is_new": false
     },
     {
-      "title": "Fast Software Rendered 3D Graphics in an Interpreted Language",
-      "link": "https://pointersgonewild.com/2026-12-15-fast-software-rendered-3d-graphics-in-an-interpreted-language/",
-      "is_new": true
+      "title": "Digital Watercolors Postcards",
+      "link": "https://postcards.olup.me/windward-point",
+      "is_new": false
+    }
+  ],
+  "removed": [
+    {
+      "title": "Wix refunded my com domain transfer, locked my account, and now claims ownership",
+      "link": "https://news.ycombinator.com/item?id=50962809",
+      "is_new": false
+    },
+    {
+      "title": "The law of leaky abstractions (2002)",
+      "link": "https://www.joelonsoftware.com/2002/11/11/the-law-of-leaky-abstractions/",
+      "is_new": false
     },
     {
       "title": "Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
@@ -150,43 +207,6 @@
     {
       "title": "Self-hosting your own media considered harmful according to YouTube (2025)",
       "link": "https://www.jeffgeerling.com/blog/2025/self-hosting-your-own-media-considered-harmful-updated/",
-      "is_new": false
-    }
-  ],
-  "removed": [
-    {
-      "title": "You can't stop us all",
-      "link": "https://dumpclaude.com/",
-      "is_new": true
-    },
-    {
-      "title": "The Resurrection of StaLIn",
-      "link": "http://www.call-with-current-continuation.org/articles/resurrection-of-stalin.txt",
-      "is_new": true
-    },
-    {
-      "title": "Show HN: Assert – A new way to review software",
-      "link": "https://news.ycombinator.com/item?id=50957838",
-      "is_new": true
-    },
-    {
-      "title": "License plate cameras appear to violate Pennsylvania law against surveillance",
-      "link": "https://www.mcall.com/2026/12/17/get-the-flock-out-license-plate-cameras-appear-to-violate-pa-law-against-surveillance/",
-      "is_new": true
-    },
-    {
-      "title": "Pwning the Wii: Contentbomb",
-      "link": "https://layle.me/posts/contentbomb/",
-      "is_new": true
-    },
-    {
-      "title": "Expanding our safeguards on AI research",
-      "link": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-      "is_new": true
-    },
-    {
-      "title": "Linear scan register allocation in Datalog",
-      "link": "https://bernsteinbear.com/blog/lsra-datalog/",
       "is_new": false
     }
   ]
