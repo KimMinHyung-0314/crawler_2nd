@@ -1,11 +1,26 @@
 {
-  "crawled_at": "2026-12-21 01:45",
-  "prev_crawled_at": "2026-12-20 20:34",
+  "crawled_at": "2026-12-21 05:25",
+  "prev_crawled_at": "2026-12-21 01:45",
   "items": [
     {
-      "title": "Block Anthropic traffic from your websites",
-      "link": "https://github.com/LEXUGE/robotic",
+      "title": "3FS: High Performance Distributed Filesystem",
+      "link": "https://github.com/deepseek-ai/3fs",
       "is_new": true
+    },
+    {
+      "title": "Mistral 5 Architecture Notes",
+      "link": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
+      "is_new": true
+    },
+    {
+      "title": "A 17 year old macOS bug",
+      "link": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug",
+      "is_new": true
+    },
+    {
+      "title": "Ask HN: What are your predictions for 2027?",
+      "link": "https://news.ycombinator.com/item?id=50977627",
+      "is_new": false
     },
     {
       "title": "Show HN: A web browser for going down rabbit holes",
@@ -13,24 +28,59 @@
       "is_new": false
     },
     {
+      "title": "Luxir: Open-source, Full-text, vector and faceted search with analytics engine",
+      "link": "https://luxir.org/",
+      "is_new": true
+    },
+    {
       "title": "TypeScript's new Content Mapper API is a big deal",
       "link": "https://colinhacks.com/essays/typescript-content-mappers",
       "is_new": false
     },
     {
-      "title": "Rome: Rise and Fall – A new C64 strategy game",
-      "link": "https://windigoproductions.itch.io/rome-rise-and-fall",
+      "title": "Block Anthropic traffic from your websites",
+      "link": "https://github.com/LEXUGE/robotic",
+      "is_new": false
+    },
+    {
+      "title": "I Got a Live Feed of Everyone's Gemini Chat Titles",
+      "link": "https://paul.koeck.dev/writeups/gemini-chat-titles",
       "is_new": true
     },
     {
-      "title": "Flipping 450 pixels with 9 solenoids and precision timing [video]",
-      "link": "https://www.youtube.com/watch?v=t78lDbjub_c",
-      "is_new": true
+      "title": "Rome: Rise and Fall – A new C64 strategy game",
+      "link": "https://windigoproductions.itch.io/rome-rise-and-fall",
+      "is_new": false
+    },
+    {
+      "title": "The free-energy principle: a unified brain theory? (2010) [pdf]",
+      "link": "https://www.uab.edu/medicine/cinl/images/KFriston_FreeEnergy_BrainTheory.pdf",
+      "is_new": false
     },
     {
       "title": "We Still Need to Memorise",
       "link": "https://www.dcaulfield.com/memorisation-chatgpt",
       "is_new": false
+    },
+    {
+      "title": "The next version of Bluetooth will stream video",
+      "link": "https://www.makeuseof.com/the-next-version-of-bluetooth-will-stream-video/",
+      "is_new": true
+    },
+    {
+      "title": "Flipping 450 pixels with 9 solenoids and precision timing [video]",
+      "link": "https://www.youtube.com/watch?v=t78lDbjub_c",
+      "is_new": false
+    },
+    {
+      "title": "Lode Runner 2099 (now with online vs/coop play)",
+      "link": "https://loderunner2099.techpique.com",
+      "is_new": true
+    },
+    {
+      "title": "Valk Lang 0.11 Release",
+      "link": "https://valk-lang.dev/blog/valk-0-11",
+      "is_new": true
     },
     {
       "title": "Show HN: Tiny Camera with Lidar and SLAM for drones and robots",
@@ -40,32 +90,12 @@
     {
       "title": "40C3 – Schedule Calendar",
       "link": "https://fahrplan.events.ccc.de/congress/2026/fahrplan/",
-      "is_new": true
-    },
-    {
-      "title": "Was It Picasso's Work? Is It Yours?",
-      "link": "https://www.science.org/content/blog-post/was-it-picasso-s-work-it-yours",
-      "is_new": true
-    },
-    {
-      "title": "The free-energy principle: a unified brain theory? (2010) [pdf]",
-      "link": "https://www.uab.edu/medicine/cinl/images/KFriston_FreeEnergy_BrainTheory.pdf",
-      "is_new": true
-    },
-    {
-      "title": "Great Stalacpipe Organ",
-      "link": "https://en.wikipedia.org/wiki/Great_Stalacpipe_Organ",
-      "is_new": true
-    },
-    {
-      "title": "Cloudflare blocks users who try to avoid being fingerprinted",
-      "link": "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg",
-      "is_new": true
-    },
-    {
-      "title": "The reconstructed Simula 1986 standard is now available",
-      "link": "https://news.ycombinator.com/item?id=50929628",
       "is_new": false
+    },
+    {
+      "title": "Eating blueberries increases blood flow to brain regions linked to cognition",
+      "link": "https://www.kumc.edu/about/news/news-archive/blueberries-brain-health.html",
+      "is_new": true
     },
     {
       "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
@@ -73,18 +103,60 @@
       "is_new": false
     },
     {
-      "title": "Show HN: Open list of 51 direct cancellation links and refund dispute scripts",
-      "link": "https://github.com/hitxueliang/cancel-without-pain",
-      "is_new": true
+      "title": "Great Stalacpipe Organ",
+      "link": "https://en.wikipedia.org/wiki/Great_Stalacpipe_Organ",
+      "is_new": false
     },
     {
-      "title": "Co-Founder of Thomas Map Guides Vanished in 1928: Granddaughter Solved Mystery",
-      "link": "https://www.nytimes.com/2026/12/13/us/thomas-guides-mapmaker-dna.html",
-      "is_new": true
+      "title": "Was It Picasso's Work? Is It Yours?",
+      "link": "https://www.science.org/content/blog-post/was-it-picasso-s-work-it-yours",
+      "is_new": false
+    },
+    {
+      "title": "Cloudflare blocks users who try to avoid being fingerprinted",
+      "link": "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg",
+      "is_new": false
+    },
+    {
+      "title": "The reconstructed Simula 1986 standard is now available",
+      "link": "https://news.ycombinator.com/item?id=50929628",
+      "is_new": false
+    },
+    {
+      "title": "Show HN: Open list of 51 direct cancellation links and refund dispute scripts",
+      "link": "https://github.com/hitxueliang/cancel-without-pain",
+      "is_new": false
     },
     {
       "title": "What if the genie helped us experience beauty in code?",
       "link": "https://newsletter.kentbeck.com/p/human-need-beauty",
+      "is_new": false
+    },
+    {
+      "title": "Ask HN: Future of AI?",
+      "link": "https://news.ycombinator.com/item?id=50977135",
+      "is_new": true
+    },
+    {
+      "title": "It's already too late",
+      "link": "https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html",
+      "is_new": true
+    },
+    {
+      "title": "No Thanks",
+      "link": "https://github.com/anthropics/rattle/pull/27",
+      "is_new": true
+    },
+    {
+      "title": "Battle of Kadesh",
+      "link": "https://en.wikipedia.org/wiki/Battle_of_Kadesh",
+      "is_new": true
+    }
+  ],
+  "removed": [
+    {
+      "title": "Co-Founder of Thomas Map Guides Vanished in 1928: Granddaughter Solved Mystery",
+      "link": "https://www.nytimes.com/2026/12/13/us/thomas-guides-mapmaker-dna.html",
       "is_new": true
     },
     {
@@ -123,11 +195,6 @@
       "is_new": false
     },
     {
-      "title": "Ask HN: What are your predictions for 2027?",
-      "link": "https://news.ycombinator.com/item?id=50977627",
-      "is_new": true
-    },
-    {
       "title": "City Wikis could make the internet kinda fun again",
       "link": "https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again",
       "is_new": false
@@ -150,88 +217,6 @@
     {
       "title": "1Password to stop using Linux devices after fake job interview led to breach",
       "link": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
-      "is_new": false
-    }
-  ],
-  "removed": [
-    {
-      "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
-      "link": "https://compute.cheap/models/deepseek-v4-1-flash",
-      "is_new": false
-    },
-    {
-      "title": "AMD's Venice SoC: Navigating the Data Canals",
-      "link": "https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data",
-      "is_new": false
-    },
-    {
-      "title": "Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip",
-      "link": "https://github.com/gianklug/esp-dect",
-      "is_new": false
-    },
-    {
-      "title": "FLAME: Modified LAME MP3 encoder",
-      "link": "https://github.com/marcoarment/flame",
-      "is_new": false
-    },
-    {
-      "title": "Notes from atop the A.I. summit",
-      "link": "https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm",
-      "is_new": false
-    },
-    {
-      "title": "Replicas halved p99 for my vector search; shards didn't",
-      "link": "https://philipychen.com/writing/replicate-vs-shard/",
-      "is_new": true
-    },
-    {
-      "title": "Evan Czaplicki: Dragging SQL into the '90s [video]",
-      "link": "https://www.youtube.com/watch?v=O9XRIgwDbMw",
-      "is_new": false
-    },
-    {
-      "title": "5k chariots: the largest chariot battle ever fought",
-      "link": "https://en.wikipedia.org/wiki/Battle_of_Kadesh",
-      "is_new": false
-    },
-    {
-      "title": "Claudnt: A chatbot that refuses every request",
-      "link": "https://www.daniellitt.com/research-preview/",
-      "is_new": false
-    },
-    {
-      "title": "Brilliant computer chip Diné weaving",
-      "link": "http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html",
-      "is_new": false
-    },
-    {
-      "title": "MIT + NO CLAUDE License (MITNC-1.0)",
-      "link": "https://github.com/the-shop/mitnc",
-      "is_new": false
-    },
-    {
-      "title": "Mateo Flórez, 90-year-old inventor creating paintings with X-ray and a scalpel",
-      "link": "https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html",
-      "is_new": false
-    },
-    {
-      "title": "The Icing Problem",
-      "link": "https://icinganalysis.github.io/the-icing-problem.html",
-      "is_new": true
-    },
-    {
-      "title": "Google confirms sign-in requirement for extensive search results",
-      "link": "https://www.androidauthority.com/google-search-account-comment-3747661/",
-      "is_new": true
-    },
-    {
-      "title": "Misspelling on 1k-Year-Old Sword Suggests Even Vikings Had Designer Knockoffs",
-      "link": "https://www.discovermagazine.com/misspelling-on-a-1-000-year-old-sword-suggests-that-even-vikings-had-designer-knockoffs-50133",
-      "is_new": false
-    },
-    {
-      "title": "The idea was so cool I just had to try it",
-      "link": "https://unsung.aresluna.org/the-idea-was-so-cool-i-just-had-to-try-it/",
       "is_new": false
     }
   ]
