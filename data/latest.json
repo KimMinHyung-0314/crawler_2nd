@@ -1,31 +1,71 @@
 {
-  "crawled_at": "2026-12-20 20:34",
-  "prev_crawled_at": "2026-12-20 14:52",
+  "crawled_at": "2026-12-21 01:45",
+  "prev_crawled_at": "2026-12-20 20:34",
   "items": [
+    {
+      "title": "Block Anthropic traffic from your websites",
+      "link": "https://github.com/LEXUGE/robotic",
+      "is_new": true
+    },
     {
       "title": "Show HN: A web browser for going down rabbit holes",
       "link": "https://news.ycombinator.com/item?id=50975131",
-      "is_new": true
+      "is_new": false
     },
     {
       "title": "TypeScript's new Content Mapper API is a big deal",
       "link": "https://colinhacks.com/essays/typescript-content-mappers",
+      "is_new": false
+    },
+    {
+      "title": "Rome: Rise and Fall – A new C64 strategy game",
+      "link": "https://windigoproductions.itch.io/rome-rise-and-fall",
+      "is_new": true
+    },
+    {
+      "title": "Flipping 450 pixels with 9 solenoids and precision timing [video]",
+      "link": "https://www.youtube.com/watch?v=t78lDbjub_c",
       "is_new": true
     },
     {
       "title": "We Still Need to Memorise",
       "link": "https://www.dcaulfield.com/memorisation-chatgpt",
+      "is_new": false
+    },
+    {
+      "title": "Show HN: Tiny Camera with Lidar and SLAM for drones and robots",
+      "link": "https://mightycamera.com/pro",
+      "is_new": false
+    },
+    {
+      "title": "40C3 – Schedule Calendar",
+      "link": "https://fahrplan.events.ccc.de/congress/2026/fahrplan/",
+      "is_new": true
+    },
+    {
+      "title": "Was It Picasso's Work? Is It Yours?",
+      "link": "https://www.science.org/content/blog-post/was-it-picasso-s-work-it-yours",
+      "is_new": true
+    },
+    {
+      "title": "The free-energy principle: a unified brain theory? (2010) [pdf]",
+      "link": "https://www.uab.edu/medicine/cinl/images/KFriston_FreeEnergy_BrainTheory.pdf",
+      "is_new": true
+    },
+    {
+      "title": "Great Stalacpipe Organ",
+      "link": "https://en.wikipedia.org/wiki/Great_Stalacpipe_Organ",
+      "is_new": true
+    },
+    {
+      "title": "Cloudflare blocks users who try to avoid being fingerprinted",
+      "link": "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg",
       "is_new": true
     },
     {
       "title": "The reconstructed Simula 1986 standard is now available",
       "link": "https://news.ycombinator.com/item?id=50929628",
-      "is_new": true
-    },
-    {
-      "title": "Show HN: Supergif – Rethinking GIF compression 38 years later",
-      "link": "https://github.com/jordanful/supergif",
-      "is_new": true
+      "is_new": false
     },
     {
       "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
@@ -33,8 +73,28 @@
       "is_new": false
     },
     {
-      "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
-      "link": "https://compute.cheap/models/deepseek-v4-1-flash",
+      "title": "Show HN: Open list of 51 direct cancellation links and refund dispute scripts",
+      "link": "https://github.com/hitxueliang/cancel-without-pain",
+      "is_new": true
+    },
+    {
+      "title": "Co-Founder of Thomas Map Guides Vanished in 1928: Granddaughter Solved Mystery",
+      "link": "https://www.nytimes.com/2026/12/13/us/thomas-guides-mapmaker-dna.html",
+      "is_new": true
+    },
+    {
+      "title": "What if the genie helped us experience beauty in code?",
+      "link": "https://newsletter.kentbeck.com/p/human-need-beauty",
+      "is_new": true
+    },
+    {
+      "title": "US found forever chemicals, sewage sludge in milk, beef; downplayed risk",
+      "link": "https://apnews.com/article/forever-chemicals-investigation-4645c8ca5a52ea82419a0a3601027388",
+      "is_new": true
+    },
+    {
+      "title": "Show HN: Supergif – Rethinking GIF compression 38 years later",
+      "link": "https://github.com/jordanful/supergif",
       "is_new": false
     },
     {
@@ -43,9 +103,14 @@
       "is_new": false
     },
     {
-      "title": "Don't pay Claude API rates",
-      "link": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
-      "is_new": false
+      "title": "Announcing: Login with Bridgy",
+      "link": "https://blog.anew.social/announcing-login-with-bridgy/",
+      "is_new": true
+    },
+    {
+      "title": "What RLHF and human in the loop mean",
+      "link": "https://skillfrog.io/articles/what-rlhf-and-human-in-the-loop-mean",
+      "is_new": true
     },
     {
       "title": "Woman experienced 'hibernation-like' state in winter for more than 30 years",
@@ -58,8 +123,40 @@
       "is_new": false
     },
     {
+      "title": "Ask HN: What are your predictions for 2027?",
+      "link": "https://news.ycombinator.com/item?id=50977627",
+      "is_new": true
+    },
+    {
       "title": "City Wikis could make the internet kinda fun again",
       "link": "https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again",
+      "is_new": false
+    },
+    {
+      "title": "Don't pay Claude API rates",
+      "link": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+      "is_new": false
+    },
+    {
+      "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+      "link": "https://twitter.com/mark_k/status/2134189805395120497",
+      "is_new": false
+    },
+    {
+      "title": "Can Archives Remain Open in the Age of AI?",
+      "link": "https://publicseminar.org/2026/12/archives-in-the-age-of-ai/",
+      "is_new": true
+    },
+    {
+      "title": "1Password to stop using Linux devices after fake job interview led to breach",
+      "link": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
+      "is_new": false
+    }
+  ],
+  "removed": [
+    {
+      "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
+      "link": "https://compute.cheap/models/deepseek-v4-1-flash",
       "is_new": false
     },
     {
@@ -71,21 +168,6 @@
       "title": "Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip",
       "link": "https://github.com/gianklug/esp-dect",
       "is_new": false
-    },
-    {
-      "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
-      "link": "https://twitter.com/mark_k/status/2134189805395120497",
-      "is_new": false
-    },
-    {
-      "title": "1Password to stop using Linux devices after fake job interview led to breach",
-      "link": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
-      "is_new": false
-    },
-    {
-      "title": "Show HN: Tiny Camera with Lidar and SLAM for drones and robots",
-      "link": "https://mightycamera.com/pro",
-      "is_new": true
     },
     {
       "title": "FLAME: Modified LAME MP3 encoder",
@@ -150,53 +232,6 @@
     {
       "title": "The idea was so cool I just had to try it",
       "link": "https://unsung.aresluna.org/the-idea-was-so-cool-i-just-had-to-try-it/",
-      "is_new": false
-    }
-  ],
-  "removed": [
-    {
-      "title": "ADHD Simulator",
-      "link": "https://www.straitstimes.com/multimedia/graphics/2026/12/how-adhd-feels/index.html",
-      "is_new": false
-    },
-    {
-      "title": "Signal Desktop Retains Contact Info After You Delete a Chat",
-      "link": "https://resident.ngo/lab/writeups/signals-of-contact-what-signal-desktop-keeps-after-you-delete-a-chat/",
-      "is_new": false
-    },
-    {
-      "title": "What Were the Squinkies?",
-      "link": "https://bckomix.substack.com/p/what-were-the-squinkies",
-      "is_new": true
-    },
-    {
-      "title": "I Reverse-Engineered My TV Remote Just to Change the Color of an RGB Lamp",
-      "link": "https://orazioscicolone.it/posts/2026-12-14-sony-remote-refit/",
-      "is_new": true
-    },
-    {
-      "title": "Fast Software Rendered 3D Graphics in an Interpreted Language",
-      "link": "https://pointersgonewild.com/2026-12-15-fast-software-rendered-3d-graphics-in-an-interpreted-language/",
-      "is_new": false
-    },
-    {
-      "title": "SSHush – a policy-aware SSH agent",
-      "link": "https://sshu.sh/",
-      "is_new": false
-    },
-    {
-      "title": "Tell HN: LinkedIn is resorting to fraud to sell premium",
-      "link": "https://news.ycombinator.com/item?id=50968901",
-      "is_new": false
-    },
-    {
-      "title": "Precision Clock XL",
-      "link": "https://mitxela.com/projects/precision_clock_xl",
-      "is_new": false
-    },
-    {
-      "title": "Digital Watercolors Postcards",
-      "link": "https://postcards.olup.me/windward-point",
       "is_new": false
     }
   ]
