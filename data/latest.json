@@ -1,26 +1,46 @@
 {
-  "crawled_at": "2026-12-21 05:25",
-  "prev_crawled_at": "2026-12-21 01:45",
+  "crawled_at": "2026-12-21 09:08",
+  "prev_crawled_at": "2026-12-21 05:25",
   "items": [
     {
-      "title": "3FS: High Performance Distributed Filesystem",
-      "link": "https://github.com/deepseek-ai/3fs",
-      "is_new": true
+      "title": "I got a live feed of everyone's Gemini chat titles",
+      "link": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+      "is_new": false
     },
     {
       "title": "Mistral 5 Architecture Notes",
       "link": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
-      "is_new": true
-    },
-    {
-      "title": "A 17 year old macOS bug",
-      "link": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug",
-      "is_new": true
+      "is_new": false
     },
     {
       "title": "Ask HN: What are your predictions for 2027?",
       "link": "https://news.ycombinator.com/item?id=50977627",
       "is_new": false
+    },
+    {
+      "title": "The Load Choker: An Australian Invention That Makes Tie-Down Faster and Safer",
+      "link": "https://www.core77.com/posts/145995/The-Load-Choker-An-Australian-Invention-That-Makes-Tie-Down-Faster-and-Safer",
+      "is_new": true
+    },
+    {
+      "title": "Hacks went exponential in 2026 – CVEs hit a 32x pace",
+      "link": "https://www.petervijeh.com/projects/hacks-and-outages",
+      "is_new": true
+    },
+    {
+      "title": "A 17 year old macOS bug",
+      "link": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug",
+      "is_new": false
+    },
+    {
+      "title": "Iskierka – programming language for synthetic data generation",
+      "link": "https://github.com/wojfil/iskierka",
+      "is_new": true
+    },
+    {
+      "title": "Unexpected goal drift during use of an internal model",
+      "link": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+      "is_new": true
     },
     {
       "title": "Show HN: A web browser for going down rabbit holes",
@@ -30,6 +50,16 @@
     {
       "title": "Luxir: Open-source, Full-text, vector and faceted search with analytics engine",
       "link": "https://luxir.org/",
+      "is_new": false
+    },
+    {
+      "title": "3FS: High Performance Distributed Filesystem",
+      "link": "https://github.com/deepseek-ai/3fs",
+      "is_new": false
+    },
+    {
+      "title": "Show HN: Which way should your coffee lid hole point?",
+      "link": "https://suvakov.github.io/vibes/CoffeeCupNavigation/index.html",
       "is_new": true
     },
     {
@@ -38,23 +68,18 @@
       "is_new": false
     },
     {
-      "title": "Block Anthropic traffic from your websites",
-      "link": "https://github.com/LEXUGE/robotic",
-      "is_new": false
-    },
-    {
-      "title": "I Got a Live Feed of Everyone's Gemini Chat Titles",
-      "link": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+      "title": "What Cosmic Ray Damage Does to Cameras in Space",
+      "link": "https://petapixel.com/2026/12/15/this-is-what-cosmic-ray-damage-does-to-cameras-in-space/",
       "is_new": true
     },
     {
-      "title": "Rome: Rise and Fall – A new C64 strategy game",
-      "link": "https://windigoproductions.itch.io/rome-rise-and-fall",
+      "title": "Lode Runner 2099 (now with online vs/coop play)",
+      "link": "https://loderunner2099.techpique.com",
       "is_new": false
     },
     {
-      "title": "The free-energy principle: a unified brain theory? (2010) [pdf]",
-      "link": "https://www.uab.edu/medicine/cinl/images/KFriston_FreeEnergy_BrainTheory.pdf",
+      "title": "Block Anthropic traffic from your websites",
+      "link": "https://github.com/LEXUGE/robotic",
       "is_new": false
     },
     {
@@ -63,28 +88,8 @@
       "is_new": false
     },
     {
-      "title": "The next version of Bluetooth will stream video",
-      "link": "https://www.makeuseof.com/the-next-version-of-bluetooth-will-stream-video/",
-      "is_new": true
-    },
-    {
-      "title": "Flipping 450 pixels with 9 solenoids and precision timing [video]",
-      "link": "https://www.youtube.com/watch?v=t78lDbjub_c",
-      "is_new": false
-    },
-    {
-      "title": "Lode Runner 2099 (now with online vs/coop play)",
-      "link": "https://loderunner2099.techpique.com",
-      "is_new": true
-    },
-    {
-      "title": "Valk Lang 0.11 Release",
-      "link": "https://valk-lang.dev/blog/valk-0-11",
-      "is_new": true
-    },
-    {
-      "title": "Show HN: Tiny Camera with Lidar and SLAM for drones and robots",
-      "link": "https://mightycamera.com/pro",
+      "title": "Rome: Rise and Fall – A new C64 strategy game",
+      "link": "https://windigoproductions.itch.io/rome-rise-and-fall",
       "is_new": false
     },
     {
@@ -93,14 +98,66 @@
       "is_new": false
     },
     {
-      "title": "Eating blueberries increases blood flow to brain regions linked to cognition",
-      "link": "https://www.kumc.edu/about/news/news-archive/blueberries-brain-health.html",
+      "title": "The free-energy principle: a unified brain theory? (2010) [pdf]",
+      "link": "https://www.uab.edu/medicine/cinl/images/KFriston_FreeEnergy_BrainTheory.pdf",
+      "is_new": false
+    },
+    {
+      "title": "Show HN: Tiny Camera with Lidar and SLAM for drones and robots",
+      "link": "https://mightycamera.com/pro",
+      "is_new": false
+    },
+    {
+      "title": "Flipping 450 pixels with 9 solenoids and precision timing [video]",
+      "link": "https://www.youtube.com/watch?v=t78lDbjub_c",
+      "is_new": false
+    },
+    {
+      "title": "What models do when humanity disappears",
+      "link": "https://octopus-os.si/experiments/silent-earth/",
       "is_new": true
     },
     {
       "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
       "link": "https://news.ycombinator.com/item?id=50968353",
       "is_new": false
+    },
+    {
+      "title": "Leo I and Univac I: The Race to Build the First Business Computer",
+      "link": "https://ieeexplore.ieee.org/document/11835877",
+      "is_new": true
+    },
+    {
+      "title": "An Unneccessary Number of Alphas",
+      "link": "https://thejpster.org.uk/blog/blog-2026-12-16/",
+      "is_new": true
+    },
+    {
+      "title": "Eating blueberries increases blood flow to brain regions linked to cognition",
+      "link": "https://www.kumc.edu/about/news/news-archive/blueberries-brain-health.html",
+      "is_new": false
+    },
+    {
+      "title": "The reconstructed Simula 1986 standard is now available",
+      "link": "https://news.ycombinator.com/item?id=50929628",
+      "is_new": false
+    },
+    {
+      "title": "Valk Lang 0.11 Release",
+      "link": "https://valk-lang.dev/blog/valk-0-11",
+      "is_new": false
+    },
+    {
+      "title": "Cloudflare blocks users who try to avoid being fingerprinted",
+      "link": "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg",
+      "is_new": false
+    }
+  ],
+  "removed": [
+    {
+      "title": "The next version of Bluetooth will stream video",
+      "link": "https://www.makeuseof.com/the-next-version-of-bluetooth-will-stream-video/",
+      "is_new": true
     },
     {
       "title": "Great Stalacpipe Organ",
@@ -110,16 +167,6 @@
     {
       "title": "Was It Picasso's Work? Is It Yours?",
       "link": "https://www.science.org/content/blog-post/was-it-picasso-s-work-it-yours",
-      "is_new": false
-    },
-    {
-      "title": "Cloudflare blocks users who try to avoid being fingerprinted",
-      "link": "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg",
-      "is_new": false
-    },
-    {
-      "title": "The reconstructed Simula 1986 standard is now available",
-      "link": "https://news.ycombinator.com/item?id=50929628",
       "is_new": false
     },
     {
@@ -151,73 +198,6 @@
       "title": "Battle of Kadesh",
       "link": "https://en.wikipedia.org/wiki/Battle_of_Kadesh",
       "is_new": true
-    }
-  ],
-  "removed": [
-    {
-      "title": "Co-Founder of Thomas Map Guides Vanished in 1928: Granddaughter Solved Mystery",
-      "link": "https://www.nytimes.com/2026/12/13/us/thomas-guides-mapmaker-dna.html",
-      "is_new": true
-    },
-    {
-      "title": "US found forever chemicals, sewage sludge in milk, beef; downplayed risk",
-      "link": "https://apnews.com/article/forever-chemicals-investigation-4645c8ca5a52ea82419a0a3601027388",
-      "is_new": true
-    },
-    {
-      "title": "Show HN: Supergif – Rethinking GIF compression 38 years later",
-      "link": "https://github.com/jordanful/supergif",
-      "is_new": false
-    },
-    {
-      "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
-      "link": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
-      "is_new": false
-    },
-    {
-      "title": "Announcing: Login with Bridgy",
-      "link": "https://blog.anew.social/announcing-login-with-bridgy/",
-      "is_new": true
-    },
-    {
-      "title": "What RLHF and human in the loop mean",
-      "link": "https://skillfrog.io/articles/what-rlhf-and-human-in-the-loop-mean",
-      "is_new": true
-    },
-    {
-      "title": "Woman experienced 'hibernation-like' state in winter for more than 30 years",
-      "link": "https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter",
-      "is_new": false
-    },
-    {
-      "title": "What code looks like when you're blind",
-      "link": "https://quin.fyi/posts/what-code-looks-like.html",
-      "is_new": false
-    },
-    {
-      "title": "City Wikis could make the internet kinda fun again",
-      "link": "https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again",
-      "is_new": false
-    },
-    {
-      "title": "Don't pay Claude API rates",
-      "link": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
-      "is_new": false
-    },
-    {
-      "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
-      "link": "https://twitter.com/mark_k/status/2134189805395120497",
-      "is_new": false
-    },
-    {
-      "title": "Can Archives Remain Open in the Age of AI?",
-      "link": "https://publicseminar.org/2026/12/archives-in-the-age-of-ai/",
-      "is_new": true
-    },
-    {
-      "title": "1Password to stop using Linux devices after fake job interview led to breach",
-      "link": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
-      "is_new": false
     }
   ]
 }
