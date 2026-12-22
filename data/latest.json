@@ -1,25 +1,162 @@
 {
-  "crawled_at": "2026-12-22 08:25",
-  "prev_crawled_at": "2026-12-22 01:34",
+  "crawled_at": "2026-12-22 14:24",
+  "prev_crawled_at": "2026-12-22 08:25",
   "items": [
     {
-      "title": "Opus 5.6 and Sonnet 5.6",
-      "link": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "title": "\"I can't give you that tokenizer\"",
+      "link": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
       "is_new": true
     },
     {
-      "title": "Don't cancel your subscriptions, open-source your traces",
-      "link": "https://www.jonat.li/writing/share-your-traces",
+      "title": "Kimi K3.2 Flash",
+      "link": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+      "is_new": true
+    },
+    {
+      "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+      "link": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
+      "is_new": true
+    },
+    {
+      "title": "Sitting Congress members have ties to Anthropic",
+      "link": "https://kevinnbass.github.io/anthropic-network-money-congress/",
+      "is_new": true
+    },
+    {
+      "title": "Opus 5.6 and Sonnet 5.6",
+      "link": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "is_new": false
+    },
+    {
+      "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+      "link": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
       "is_new": true
     },
     {
       "title": "Upload your agent logs to accelerate open-source LLM research",
       "link": "https://commontraces.org/",
+      "is_new": false
+    },
+    {
+      "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
+      "link": "https://news.ycombinator.com/item?id=51000903",
       "is_new": true
     },
     {
       "title": "Pi Roam",
       "link": "https://pi.dev/roam",
+      "is_new": false
+    },
+    {
+      "title": "Show HN: Free EU stock prices API thanks to EU reg. MiFID II",
+      "link": "https://sparcero.com/apis/eu-uk-exchanges/",
+      "is_new": true
+    },
+    {
+      "title": "Apple Container (2025)",
+      "link": "https://github.com/apple/container",
+      "is_new": true
+    },
+    {
+      "title": "Google Antigravity on Android and iOS",
+      "link": "https://antigravity.google/blog/antigravity-mobile/",
+      "is_new": false
+    },
+    {
+      "title": "Show HN: 600-1200x realtime TTS, 0.7 MB. Distilled KokoroTTS",
+      "link": "https://mesmer.tools/free-tools/tts-generator",
+      "is_new": true
+    },
+    {
+      "title": "slean: A faster, drop-in Lean 4 toolchain that just works",
+      "link": "https://github.com/vjeux/slean",
+      "is_new": true
+    },
+    {
+      "title": "Vending-Bench 3",
+      "link": "https://andonlabs.com/evals/vending-bench-3",
+      "is_new": false
+    },
+    {
+      "title": "Opus 5.6 blocks any research in number theory and algebraic geometry",
+      "link": "https://twitter.com/littmath/status/2135122318204526837",
+      "is_new": true
+    },
+    {
+      "title": "OpenAI Voyager",
+      "link": "https://openai.com/index/voyager/",
+      "is_new": false
+    },
+    {
+      "title": "macOS Golden Gate 27.3.1 Released",
+      "link": "https://support.apple.com/en-us/150285",
+      "is_new": false
+    },
+    {
+      "title": "Nvidia and SpaceXSI Join the Frontier Model Forum",
+      "link": "https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/",
+      "is_new": false
+    },
+    {
+      "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
+      "link": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+      "is_new": false
+    },
+    {
+      "title": "Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals",
+      "link": "https://github.com/day50-dev/unrefuse",
+      "is_new": true
+    },
+    {
+      "title": "Git 2.98",
+      "link": "https://blog.github.com/open-source/git/highlights-from-git-2-98/",
+      "is_new": false
+    },
+    {
+      "title": "A cheating scandal at the world stone skimming championship",
+      "link": "https://www.espn.com/olympics/story/_/id/50782502/world-stone-skimming-championship-cheating-scandal",
+      "is_new": false
+    },
+    {
+      "title": "Radiance Sweeping – Building Real-Time Global Illumination",
+      "link": "https://jason.today/radiance-sweeping-post",
+      "is_new": true
+    },
+    {
+      "title": "IACR Board Statement on AI and the Future of Open Cryptographic Research",
+      "link": "https://iacr.org/policy/ai_statement.html",
+      "is_new": false
+    },
+    {
+      "title": "GNM – Google's new open-source 3D digital human head engine",
+      "link": "https://google.github.io/GNM/",
+      "is_new": false
+    },
+    {
+      "title": "GPT‑Ada helps physicists make progress on decades-old problems",
+      "link": "https://openai.com/index/gpt-ada-physics/",
+      "is_new": false
+    },
+    {
+      "title": "Lost John le Carré novella featuring George Smiley discovered in Oxford",
+      "link": "https://www.theguardian.com/books/2026/dec/10/lost-john-le-carre-novella-featuring-george-smiley-at-his-most-subtle-discovered-in-oxford",
+      "is_new": false
+    },
+    {
+      "title": "Darktable 5.8",
+      "link": "https://www.darktable.org/2026/12/darktable-5.8.0-released/",
+      "is_new": false
+    },
+    {
+      "title": "Quanta: Interactive platform for exploring quantum physics, math and science",
+      "link": "https://quanta.moonlabs.one/",
+      "is_new": true
+    }
+  ],
+  "removed": [
+    {
+      "title": "Don't cancel your subscriptions, open-source your traces",
+      "link": "https://www.jonat.li/writing/share-your-traces",
       "is_new": true
     },
     {
@@ -33,38 +170,8 @@
       "is_new": true
     },
     {
-      "title": "Google Antigravity on Android and iOS",
-      "link": "https://antigravity.google/blog/antigravity-mobile/",
-      "is_new": true
-    },
-    {
-      "title": "Nvidia and SpaceXSI Join the Frontier Model Forum",
-      "link": "https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/",
-      "is_new": true
-    },
-    {
       "title": "Old Intel Datasheets Are a Mess",
       "link": "https://www.os2museum.com/wp/learn-something-old-every-day-part-xxii-old-intel-datasheets-are-a-mess/",
-      "is_new": true
-    },
-    {
-      "title": "macOS Golden Gate 27.3.1 Released",
-      "link": "https://support.apple.com/en-us/150285",
-      "is_new": true
-    },
-    {
-      "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
-      "link": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
-      "is_new": false
-    },
-    {
-      "title": "OpenAI Voyager",
-      "link": "https://openai.com/index/voyager/",
-      "is_new": false
-    },
-    {
-      "title": "IACR Board Statement on AI and the Future of Open Cryptographic Research",
-      "link": "https://iacr.org/policy/ai_statement.html",
       "is_new": true
     },
     {
@@ -73,33 +180,8 @@
       "is_new": true
     },
     {
-      "title": "Lost John le Carré novella featuring George Smiley discovered in Oxford",
-      "link": "https://www.theguardian.com/books/2026/dec/10/lost-john-le-carre-novella-featuring-george-smiley-at-his-most-subtle-discovered-in-oxford",
-      "is_new": true
-    },
-    {
-      "title": "Vending-Bench 3",
-      "link": "https://andonlabs.com/evals/vending-bench-3",
-      "is_new": true
-    },
-    {
-      "title": "GPT‑Ada helps physicists make progress on decades-old problems",
-      "link": "https://openai.com/index/gpt-ada-physics/",
-      "is_new": false
-    },
-    {
       "title": "Show HN: I built an HTML tool that decodes HN comment history",
       "link": "https://abixb.github.io/hindsight/",
-      "is_new": true
-    },
-    {
-      "title": "GNM – Google's new open-source 3D digital human head engine",
-      "link": "https://google.github.io/GNM/",
-      "is_new": true
-    },
-    {
-      "title": "A cheating scandal at the world stone skimming championship",
-      "link": "https://www.espn.com/olympics/story/_/id/50782502/world-stone-skimming-championship-cheating-scandal",
       "is_new": true
     },
     {
@@ -108,18 +190,8 @@
       "is_new": false
     },
     {
-      "title": "Darktable 5.8",
-      "link": "https://www.darktable.org/2026/12/darktable-5.8.0-released/",
-      "is_new": false
-    },
-    {
       "title": "The unreasonable effectiveness of affine transformations",
       "link": "https://liorpachter.wordpress.com/2026/12/21/affine-transformations/",
-      "is_new": true
-    },
-    {
-      "title": "Git 2.98",
-      "link": "https://blog.github.com/open-source/git/highlights-from-git-2-98/",
       "is_new": true
     },
     {
@@ -151,118 +223,6 @@
       "title": "I am not afraid for the future of mathematics",
       "link": "https://terrytao.wordpress.com/2026/12/20/ai-and-the-infinite-beach-of-mathematics/",
       "is_new": false
-    }
-  ],
-  "removed": [
-    {
-      "title": "Anthropic Wants to End Humanity's Good Fortunes",
-      "link": "https://simmsreeve.com/blog/lucky/",
-      "is_new": true
-    },
-    {
-      "title": "The Anti-Singularity",
-      "link": "https://www.math.columbia.edu/~woit/wordpress/?p=16057",
-      "is_new": true
-    },
-    {
-      "title": "ActionMeshV2: Self-Supervised 3D Shape Factorization for Long 4D Generation",
-      "link": "https://actionmeshv2.rsabathier.com/",
-      "is_new": true
-    },
-    {
-      "title": "To Anthropic: \"Not a great way for paying back what you learned from others\"",
-      "link": "https://twitter.com/arthurmensch/status/2134902728568774739",
-      "is_new": true
-    },
-    {
-      "title": "Formal Methods Theater",
-      "link": "https://buttondown.com/hillelwayne/archive/formal-methods-theater/",
-      "is_new": true
-    },
-    {
-      "title": "The Psychological Operation of Sentient Artificial Intelligence",
-      "link": "https://sk500.online/tech/the-psychological-operation-of-sentient-artificial-intelligence/",
-      "is_new": true
-    },
-    {
-      "title": "Meta Spies on Muse Conversations",
-      "link": "https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html",
-      "is_new": true
-    },
-    {
-      "title": "Professional Darts: Brutal schedule, merciless crowds, always on the road (2025)",
-      "link": "https://www.theguardian.com/sport/2025/dec/23/brutal-schedule-merciless-crowds-always-on-road-is-professional-darts-all-its-cracked-up-to-be",
-      "is_new": true
-    },
-    {
-      "title": "Good Rag: Typography details and meticulous typesetting",
-      "link": "https://goodrag.design/",
-      "is_new": true
-    },
-    {
-      "title": "Ask HN: What are your predictions for 2027?",
-      "link": "https://news.ycombinator.com/item?id=50977627",
-      "is_new": false
-    },
-    {
-      "title": "Free the Firmware",
-      "link": "https://freethefirmware.org/",
-      "is_new": true
-    },
-    {
-      "title": "Japan's smartphone act at one year: app fees fall, 4% switched browser or search",
-      "link": "https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens",
-      "is_new": false
-    },
-    {
-      "title": "Unexpected goal drift during use of an internal model",
-      "link": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
-      "is_new": false
-    },
-    {
-      "title": "Mistral 5 Architecture Notes",
-      "link": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
-      "is_new": false
-    },
-    {
-      "title": "Basic Beep Theory",
-      "link": "https://blog.coredump.cx/p/basic-beep-theory",
-      "is_new": true
-    },
-    {
-      "title": "Yubikey-Agent, Now with Post-Quantum SSH Keys",
-      "link": "https://words.filippo.io/yubikey-agent-pqc/",
-      "is_new": false
-    },
-    {
-      "title": "Co-Founder of Thomas Map Guides Vanished in 1928: Granddaughter Solved Mystery",
-      "link": "https://www.nytimes.com/2026/12/13/us/thomas-guides-mapmaker-dna.html",
-      "is_new": true
-    },
-    {
-      "title": "The next generation of game development",
-      "link": "https://openai.com/index/next-generation-game-development/",
-      "is_new": true
-    },
-    {
-      "title": "It took me 13 years to build a successor to Excel VBA",
-      "link": "https://www.xlwings.org/blog/it-took-me-13-years-to-build-a-vba-successor",
-      "is_new": false
-    },
-    {
-      "title": "The digital library of inscriptions and calligraphies",
-      "link": "https://inscriptionslibrary.bibalex.org/presentation/MainPage.aspx?lang=en",
-      "is_new": true
-    },
-    {
-      "title": "Where does one find a surviving compact X terminal?",
-      "link": "https://retrocomputing.stackexchange.com/questions/24088/small-format-x-terminal-with-el-screen",
-      "is_new": true
-    },
-    {
-      "title": "Everyone knows your location: tracking myself down through in-app ads (2025)",
-      "link": "https://timsh.org/tracking-myself-down-through-in-app-ads/",
-      "is_new": true
     }
   ]
 }
