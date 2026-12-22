@@ -1,25 +1,162 @@
 {
-  "crawled_at": "2026-12-22 22:25",
-  "prev_crawled_at": "2026-12-22 14:24",
+  "crawled_at": "2026-12-23 05:10",
+  "prev_crawled_at": "2026-12-22 22:25",
   "items": [
+    {
+      "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+      "link": "https://mistral.ai/news/mistral-discovery/",
+      "is_new": true
+    },
+    {
+      "title": "Ask HN: Are you going to stop using Claude at work?",
+      "link": "https://news.ycombinator.com/item?id=51010756",
+      "is_new": true
+    },
+    {
+      "title": "Cyberattack Forces Japan's Suntory to Halt Alcohol, Food Shipments",
+      "link": "https://japannews.yomiuri.co.jp/business/companies/20261211-363556/",
+      "is_new": true
+    },
+    {
+      "title": "Forgejo repo on Codeberg potentially compromised",
+      "link": "https://codeberg.org/forgejo/forgejo/commit/c22889bd39944392f81d00c0c02f348f86350047",
+      "is_new": true
+    },
+    {
+      "title": "Linux on Apple Silicon M1-M6",
+      "link": "https://aurorasilicon.org/",
+      "is_new": true
+    },
     {
       "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
       "link": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
-      "is_new": true
-    },
-    {
-      "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
-      "link": "https://news.ycombinator.com/item?id=51004044",
-      "is_new": true
-    },
-    {
-      "title": "\"I can't give you that tokenizer\"",
-      "link": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
       "is_new": false
+    },
+    {
+      "title": "Endometriosis: A cancer-like phenomenon",
+      "link": "https://www.intechopen.com/chapters/1241764",
+      "is_new": true
+    },
+    {
+      "title": "Rattle, Anthropic's new language: 70% from open source, under 6% net-new code?",
+      "link": "https://www.garygitton.com/notes/rattle-lineage-audit",
+      "is_new": true
+    },
+    {
+      "title": "Trial finds Wolbachia cuts dengue infections by 69% and chikungunya by 73%",
+      "link": "https://www.worldmosquitoprogram.org/news-stories/news/wolbachia-brazil-evita-trial-dengue-chikungunya-results",
+      "is_new": true
+    },
+    {
+      "title": "Starship Caught",
+      "link": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
+      "is_new": true
     },
     {
       "title": "Bosch launches official heat pump APIs for local and remote access",
       "link": "https://developer.bosch-homecomfortgroup.com/",
+      "is_new": false
+    },
+    {
+      "title": "You probably want to train your own decision model",
+      "link": "https://www.gradiated.com/library/train-your-own-decision-model/",
+      "is_new": true
+    },
+    {
+      "title": "Claude Opus 5.6 requires data retention by default",
+      "link": "https://claude.com/changelog/claude-opus-5-6-data-retention",
+      "is_new": true
+    },
+    {
+      "title": "Ruby 4.1 is the most memory efficient version of Ruby",
+      "link": "https://railsatscale.com/2026-12-19-ruby-4-1-is-the-most-memory-efficient-version-of-ruby/",
+      "is_new": true
+    },
+    {
+      "title": "Show HN: Lone Lisp, a Freestanding Lisp for Linux",
+      "link": "https://github.com/lone-lang/lone",
+      "is_new": true
+    },
+    {
+      "title": "W3C Security incident of 19–20 December 2026",
+      "link": "https://www.w3.org/blog/2026/security-incident-of-19-20-december-2026/",
+      "is_new": true
+    },
+    {
+      "title": "Show HN: Paraph – Self-hosted Google Docs-style collaboration for Markdown",
+      "link": "https://github.com/mr-karan/paraph",
+      "is_new": true
+    },
+    {
+      "title": "OpenWrt 25.12.7 fixes critical vulnerability",
+      "link": "https://lwn.net/Articles/1115634/",
+      "is_new": true
+    },
+    {
+      "title": "Show HN: Walk through Apple's first office",
+      "link": "https://www.designshippers.com/apple/#walk",
+      "is_new": true
+    },
+    {
+      "title": "Chicago's last manual public elevators retire after more than a century",
+      "link": "https://wgntv.com/news/cover-story/chicagos-last-manually-operated-public-elevators-retire-after-more-than-a-century/",
+      "is_new": true
+    },
+    {
+      "title": "Anthropic is speedrunning the \"trust\" problem",
+      "link": "https://news.ycombinator.com/item?id=51010557",
+      "is_new": true
+    },
+    {
+      "title": "Show HN: Native macOS Immich App",
+      "link": "https://semblense.ricobeck.de",
+      "is_new": true
+    },
+    {
+      "title": "Ask HN: Where did you move to from Claude Code",
+      "link": "https://news.ycombinator.com/item?id=51002896",
+      "is_new": false
+    },
+    {
+      "title": "Quantifier Elimination",
+      "link": "https://www.strandmark.net/noquant.html",
+      "is_new": true
+    },
+    {
+      "title": "Anthropic's Crypto-Notes",
+      "link": "https://github.com/anthropics/crypto-notes",
+      "is_new": true
+    },
+    {
+      "title": "Simulated Violin",
+      "link": "https://www.virtu.is/p/simulated-violin",
+      "is_new": false
+    },
+    {
+      "title": "Typeface choice affects how quickly, accurately drivers read in-car screens",
+      "link": "https://www.ucf.edu/news/typeface-choice-affects-how-quickly-accurately-drivers-read-in-car-screens/",
+      "is_new": true
+    },
+    {
+      "title": "“I can't give you that tokenizer”",
+      "link": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
+      "is_new": false
+    },
+    {
+      "title": "Room Enough at Last",
+      "link": "https://www.thedeletedscenes.com/p/room-enough-at-last",
+      "is_new": true
+    },
+    {
+      "title": "A simple shot shows promise to reverse osteoarthritis within weeks",
+      "link": "https://www.colorado.edu/today/2026/04/06/simple-shot-shows-promise-reverse-osteoarthritis-within-weeks",
+      "is_new": false
+    }
+  ],
+  "removed": [
+    {
+      "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
+      "link": "https://news.ycombinator.com/item?id=51004044",
       "is_new": true
     },
     {
@@ -31,11 +168,6 @@
       "title": "Kimi K3.2 Flash",
       "link": "https://www.kimi.ai/blog/kimi-k3-2-flash",
       "is_new": false
-    },
-    {
-      "title": "Ask HN: Where did you move to from Claude Code",
-      "link": "https://news.ycombinator.com/item?id=51002896",
-      "is_new": true
     },
     {
       "title": "I'm canceling my Anthropic Max subscription",
@@ -56,16 +188,6 @@
       "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
       "link": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
       "is_new": false
-    },
-    {
-      "title": "Simulated Violin",
-      "link": "https://www.virtu.is/p/simulated-violin",
-      "is_new": true
-    },
-    {
-      "title": "A simple shot shows promise to reverse osteoarthritis within weeks",
-      "link": "https://www.colorado.edu/today/2026/04/06/simple-shot-shows-promise-reverse-osteoarthritis-within-weeks",
-      "is_new": true
     },
     {
       "title": "Upload your agent logs to accelerate open-source LLM research",
@@ -151,93 +273,6 @@
       "title": "Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals",
       "link": "https://github.com/day50-dev/unrefuse",
       "is_new": false
-    }
-  ],
-  "removed": [
-    {
-      "title": "Sitting Congress members have ties to Anthropic",
-      "link": "https://kevinnbass.github.io/anthropic-network-money-congress/",
-      "is_new": true
-    },
-    {
-      "title": "slean: A faster, drop-in Lean 4 toolchain that just works",
-      "link": "https://github.com/vjeux/slean",
-      "is_new": true
-    },
-    {
-      "title": "Vending-Bench 3",
-      "link": "https://andonlabs.com/evals/vending-bench-3",
-      "is_new": false
-    },
-    {
-      "title": "Opus 5.6 blocks any research in number theory and algebraic geometry",
-      "link": "https://twitter.com/littmath/status/2135122318204526837",
-      "is_new": true
-    },
-    {
-      "title": "OpenAI Voyager",
-      "link": "https://openai.com/index/voyager/",
-      "is_new": false
-    },
-    {
-      "title": "macOS Golden Gate 27.3.1 Released",
-      "link": "https://support.apple.com/en-us/150285",
-      "is_new": false
-    },
-    {
-      "title": "Nvidia and SpaceXSI Join the Frontier Model Forum",
-      "link": "https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/",
-      "is_new": false
-    },
-    {
-      "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
-      "link": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
-      "is_new": false
-    },
-    {
-      "title": "Git 2.98",
-      "link": "https://blog.github.com/open-source/git/highlights-from-git-2-98/",
-      "is_new": false
-    },
-    {
-      "title": "A cheating scandal at the world stone skimming championship",
-      "link": "https://www.espn.com/olympics/story/_/id/50782502/world-stone-skimming-championship-cheating-scandal",
-      "is_new": false
-    },
-    {
-      "title": "Radiance Sweeping – Building Real-Time Global Illumination",
-      "link": "https://jason.today/radiance-sweeping-post",
-      "is_new": true
-    },
-    {
-      "title": "IACR Board Statement on AI and the Future of Open Cryptographic Research",
-      "link": "https://iacr.org/policy/ai_statement.html",
-      "is_new": false
-    },
-    {
-      "title": "GNM – Google's new open-source 3D digital human head engine",
-      "link": "https://google.github.io/GNM/",
-      "is_new": false
-    },
-    {
-      "title": "GPT‑Ada helps physicists make progress on decades-old problems",
-      "link": "https://openai.com/index/gpt-ada-physics/",
-      "is_new": false
-    },
-    {
-      "title": "Lost John le Carré novella featuring George Smiley discovered in Oxford",
-      "link": "https://www.theguardian.com/books/2026/dec/10/lost-john-le-carre-novella-featuring-george-smiley-at-his-most-subtle-discovered-in-oxford",
-      "is_new": false
-    },
-    {
-      "title": "Darktable 5.8",
-      "link": "https://www.darktable.org/2026/12/darktable-5.8.0-released/",
-      "is_new": false
-    },
-    {
-      "title": "Quanta: Interactive platform for exploring quantum physics, math and science",
-      "link": "https://quanta.moonlabs.one/",
-      "is_new": true
     }
   ]
 }
