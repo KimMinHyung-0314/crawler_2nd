@@ -1,25 +1,50 @@
 {
-  "crawled_at": "2026-12-22 14:24",
-  "prev_crawled_at": "2026-12-22 08:25",
+  "crawled_at": "2026-12-22 22:25",
+  "prev_crawled_at": "2026-12-22 14:24",
   "items": [
     {
-      "title": "\"I can't give you that tokenizer\"",
-      "link": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
+      "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
+      "link": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
       "is_new": true
     },
     {
-      "title": "Kimi K3.2 Flash",
-      "link": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+      "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
+      "link": "https://news.ycombinator.com/item?id=51004044",
+      "is_new": true
+    },
+    {
+      "title": "\"I can't give you that tokenizer\"",
+      "link": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
+      "is_new": false
+    },
+    {
+      "title": "Bosch launches official heat pump APIs for local and remote access",
+      "link": "https://developer.bosch-homecomfortgroup.com/",
       "is_new": true
     },
     {
       "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
       "link": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
+      "is_new": false
+    },
+    {
+      "title": "Kimi K3.2 Flash",
+      "link": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+      "is_new": false
+    },
+    {
+      "title": "Ask HN: Where did you move to from Claude Code",
+      "link": "https://news.ycombinator.com/item?id=51002896",
       "is_new": true
     },
     {
-      "title": "Sitting Congress members have ties to Anthropic",
-      "link": "https://kevinnbass.github.io/anthropic-network-money-congress/",
+      "title": "I'm canceling my Anthropic Max subscription",
+      "link": "https://news.ycombinator.com/item?id=51002983",
+      "is_new": true
+    },
+    {
+      "title": "A Language Model Built by Hand",
+      "link": "https://www.vals.ai/research/hand-built-language-model",
       "is_new": true
     },
     {
@@ -30,6 +55,16 @@
     {
       "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
       "link": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+      "is_new": false
+    },
+    {
+      "title": "Simulated Violin",
+      "link": "https://www.virtu.is/p/simulated-violin",
+      "is_new": true
+    },
+    {
+      "title": "A simple shot shows promise to reverse osteoarthritis within weeks",
+      "link": "https://www.colorado.edu/today/2026/04/06/simple-shot-shows-promise-reverse-osteoarthritis-within-weeks",
       "is_new": true
     },
     {
@@ -40,6 +75,16 @@
     {
       "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
       "link": "https://news.ycombinator.com/item?id=51000903",
+      "is_new": false
+    },
+    {
+      "title": "Show HN: Free EU stock prices API thanks to EU reg. MiFID II",
+      "link": "https://sparcero.com/apis/eu-uk-exchanges/",
+      "is_new": false
+    },
+    {
+      "title": "Does Software Architecture Still Matter When AI Writes All the Code",
+      "link": "https://rex.mindmeld360.com/blog/does-software-architecture-still-matter-when-ai-writes-all-the-code",
       "is_new": true
     },
     {
@@ -48,13 +93,28 @@
       "is_new": false
     },
     {
-      "title": "Show HN: Free EU stock prices API thanks to EU reg. MiFID II",
-      "link": "https://sparcero.com/apis/eu-uk-exchanges/",
+      "title": "The Sword Polisher Who Chooses Not to Finish",
+      "link": "https://masters.bespoke-discovery.com/interviews/the-sword-polisher-who-chooses-not-to-finish",
       "is_new": true
     },
     {
-      "title": "Apple Container (2025)",
-      "link": "https://github.com/apple/container",
+      "title": "I'm in Love with the Logo",
+      "link": "https://hitogata.neocities.org/Logo",
+      "is_new": true
+    },
+    {
+      "title": "Astra Refuses to Write Code",
+      "link": "https://news.ycombinator.com/item?id=51004152",
+      "is_new": true
+    },
+    {
+      "title": "A Little Gift: Inboxctl",
+      "link": "https://xlii.space/eng/little-gift-inboxctl/",
+      "is_new": true
+    },
+    {
+      "title": "Tomy Tutor Transfer: a bitbanged serial port in TMS9995 assembly",
+      "link": "http://oldvcr.blogspot.com/2026/12/tomy-tutor-transfer-bitbanged-serial.html",
       "is_new": true
     },
     {
@@ -63,8 +123,40 @@
       "is_new": false
     },
     {
+      "title": "Zotero 11",
+      "link": "https://www.zotero.org/blog/zotero-11/",
+      "is_new": true
+    },
+    {
       "title": "Show HN: 600-1200x realtime TTS, 0.7 MB. Distilled KokoroTTS",
       "link": "https://mesmer.tools/free-tools/tts-generator",
+      "is_new": false
+    },
+    {
+      "title": "A map of almost 40k places in the US that have been renamed",
+      "link": "https://www.beautifulpublicdata.com/places-renamed/",
+      "is_new": true
+    },
+    {
+      "title": "Apple Container (2025)",
+      "link": "https://github.com/apple/container",
+      "is_new": false
+    },
+    {
+      "title": "ASML Statement on Match Act",
+      "link": "https://investor.asml.com/news-releases/news-release-details/asml-statement-match-act",
+      "is_new": true
+    },
+    {
+      "title": "Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals",
+      "link": "https://github.com/day50-dev/unrefuse",
+      "is_new": false
+    }
+  ],
+  "removed": [
+    {
+      "title": "Sitting Congress members have ties to Anthropic",
+      "link": "https://kevinnbass.github.io/anthropic-network-money-congress/",
       "is_new": true
     },
     {
@@ -101,11 +193,6 @@
       "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
       "link": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
       "is_new": false
-    },
-    {
-      "title": "Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals",
-      "link": "https://github.com/day50-dev/unrefuse",
-      "is_new": true
     },
     {
       "title": "Git 2.98",
@@ -151,78 +238,6 @@
       "title": "Quanta: Interactive platform for exploring quantum physics, math and science",
       "link": "https://quanta.moonlabs.one/",
       "is_new": true
-    }
-  ],
-  "removed": [
-    {
-      "title": "Don't cancel your subscriptions, open-source your traces",
-      "link": "https://www.jonat.li/writing/share-your-traces",
-      "is_new": true
-    },
-    {
-      "title": "Portugal's largest bank shuts website and app after cyberattack",
-      "link": "https://www.cgd.pt/",
-      "is_new": true
-    },
-    {
-      "title": "Starship Flight 16",
-      "link": "https://www.spacex.com/launches/starship-flight-16",
-      "is_new": true
-    },
-    {
-      "title": "Old Intel Datasheets Are a Mess",
-      "link": "https://www.os2museum.com/wp/learn-something-old-every-day-part-xxii-old-intel-datasheets-are-a-mess/",
-      "is_new": true
-    },
-    {
-      "title": "Cursor, Antigravity and Positron vulnerable to zero-click RCE on folder open",
-      "link": "https://pluto.security/blog/ai-ides-zero-click-rce/",
-      "is_new": true
-    },
-    {
-      "title": "Show HN: I built an HTML tool that decodes HN comment history",
-      "link": "https://abixb.github.io/hindsight/",
-      "is_new": true
-    },
-    {
-      "title": "Brain adapts to robotic 'Third Thumb' almost instantly, study finds",
-      "link": "https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds",
-      "is_new": false
-    },
-    {
-      "title": "The unreasonable effectiveness of affine transformations",
-      "link": "https://liorpachter.wordpress.com/2026/12/21/affine-transformations/",
-      "is_new": true
-    },
-    {
-      "title": "A protein-folding expert would like a word with mathematicians",
-      "link": "https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/",
-      "is_new": false
-    },
-    {
-      "title": "Computing matmul with exponent 9/4",
-      "link": "https://rdpc.ai/ComputingMatrixMultiplicationWithExponentNineFourths/",
-      "is_new": true
-    },
-    {
-      "title": "Meta allegedly seeded 82 TB of pirated books via Anna's Archive in largest known",
-      "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/meta-allegedly-seeded-82-tib-of-pirated-books-via-annas-archive-in-largest-known-piracy-operation-lawsuit-claims-2-000-aws-servers-ran-torrents-for-21-months",
-      "is_new": true
-    },
-    {
-      "title": "Working on Servo and improving the web platform for everyone",
-      "link": "https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/",
-      "is_new": false
-    },
-    {
-      "title": "Japan favoured by AI models when tested on open-ended cultural questions",
-      "link": "https://www.cardiff.ac.uk/news/view/3127077-japan-favoured-by-ai-models-when-tested-on-thousands-of-open-ended-cultural-questions,-study-finds",
-      "is_new": true
-    },
-    {
-      "title": "I am not afraid for the future of mathematics",
-      "link": "https://terrytao.wordpress.com/2026/12/20/ai-and-the-infinite-beach-of-mathematics/",
-      "is_new": false
     }
   ]
 }
