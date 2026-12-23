@@ -1,10 +1,140 @@
 {
-  "crawled_at": "2026-12-23 16:01",
-  "prev_crawled_at": "2026-12-23 09:59",
+  "crawled_at": "2026-12-24 00:28",
+  "prev_crawled_at": "2026-12-23 16:01",
   "items": [
+    {
+      "title": "Undocumented Hacker News Features",
+      "link": "https://github.com/minimaxir/hacker-news-undocumented",
+      "is_new": true
+    },
+    {
+      "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+      "link": "https://github.com/erfanzar/inferrex",
+      "is_new": true
+    },
+    {
+      "title": "Tell HN: Claude Is Stopping My Everything",
+      "link": "https://news.ycombinator.com/item?id=51019938",
+      "is_new": true
+    },
+    {
+      "title": "Is Technological Stagnation Behind Construction's Poor Productivity?",
+      "link": "https://www.construction-physics.com/p/is-technological-stagnation-behind",
+      "is_new": true
+    },
+    {
+      "title": "GLM-5.4 Weights Released",
+      "link": "https://huggingface.co/zai-org/GLM-5.4",
+      "is_new": true
+    },
+    {
+      "title": "The UK Web Archive: continuing our work behind the scenes",
+      "link": "https://www.bl.uk/stories/blogs/posts/the-uk-web-archive-continuing-our-work-behind-the-scenes",
+      "is_new": true
+    },
+    {
+      "title": "Moonshot Kimi 3.2 Flash",
+      "link": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
+      "is_new": true
+    },
+    {
+      "title": "Companies Race to Make Their Cochlear Implants Invisible",
+      "link": "https://spectrum.ieee.org/fully-implantable-cochlear-implant-device",
+      "is_new": true
+    },
+    {
+      "title": "Digikey Dynamic Pricing",
+      "link": "https://news.ycombinator.com/item?id=51023937",
+      "is_new": true
+    },
+    {
+      "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
+      "link": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
+      "is_new": true
+    },
+    {
+      "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
+      "link": "https://news.ycombinator.com/item?id=51020354",
+      "is_new": true
+    },
+    {
+      "title": "What Claude 3D Builds produces",
+      "link": "https://compilecad.com/claude-3d-builds",
+      "is_new": true
+    },
     {
       "title": "UTM 5 brings snapshots and disposable VMs to Apple Virtualization",
       "link": "https://github.com/utmapp/UTM/releases/tag/v5.0.8",
+      "is_new": false
+    },
+    {
+      "title": "Making sense of Anthropic's crypto dump",
+      "link": "https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump/",
+      "is_new": true
+    },
+    {
+      "title": "Baldur's Gate II",
+      "link": "https://www.filfre.net/2026/12/baldurs-gate-ii/",
+      "is_new": true
+    },
+    {
+      "title": "Ask HN: What is your experience with DeepSeek harness?",
+      "link": "https://news.ycombinator.com/item?id=51021542",
+      "is_new": true
+    },
+    {
+      "title": "Microsoft's 1.4B Buildings",
+      "link": "https://tech.marksblogg.com/ms-buildings-2026-11.html",
+      "is_new": true
+    },
+    {
+      "title": "Learn You Galois Fields for Great Good",
+      "link": "https://xorvoid.com/galois_fields_for_great_good_00.html",
+      "is_new": true
+    },
+    {
+      "title": "Calgary Compression Challenge",
+      "link": "https://mattmahoney.net/dc/calgary.html",
+      "is_new": true
+    },
+    {
+      "title": "The PhD System in Mathematics",
+      "link": "https://xenaproject.wordpress.com/2026/12/22/the-langlands-lab/",
+      "is_new": true
+    },
+    {
+      "title": "Show HN: Cubicles",
+      "link": "https://karimmaassen.com/cubicles/",
+      "is_new": true
+    },
+    {
+      "title": "Walkable Library of Alexandria (48 BC) in 154 KB of Procedural Three.js",
+      "link": "https://sunfield.dev/alexandria",
+      "is_new": true
+    },
+    {
+      "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+      "link": "https://news.ycombinator.com/item?id=51016411",
+      "is_new": false
+    },
+    {
+      "title": "Using GitHub from IPv6-only hosts",
+      "link": "https://bitblueten.de/posts/2026-01-24-github-ipv6/",
+      "is_new": true
+    },
+    {
+      "title": "Merkle Trees: One Key for Many Signatures (Hash-based signatures, part 2)",
+      "link": "https://upcoder.com/24/merkle-trees-one-key-for-many-signatures/",
+      "is_new": true
+    },
+    {
+      "title": "How the Clipboard Works (2022)",
+      "link": "https://whynothugo.nl/journal/2022/10/21/how-the-clipboard-works/",
+      "is_new": true
+    },
+    {
+      "title": "Targeted model compression leads to compute multipliers",
+      "link": "https://www.doubleai.com/research/compression-and-mechanistic-intervention",
       "is_new": true
     },
     {
@@ -13,10 +143,17 @@
       "is_new": false
     },
     {
+      "title": "Building a Flying Whale",
+      "link": "https://uzupan.com/projects/flying-whale/",
+      "is_new": true
+    },
+    {
       "title": "Tell HN: Upvote interesting stories on /newest",
       "link": "https://news.ycombinator.com/item?id=51008888",
       "is_new": false
-    },
+    }
+  ],
+  "removed": [
     {
       "title": "Mistral Discovery: Frontier AI in the hands of scientists",
       "link": "https://mistral.ai/news/mistral-discovery/",
@@ -25,11 +162,6 @@
     {
       "title": "OpenRouter Introduces \"Verified ZDR\"",
       "link": "https://openrouter.ai/blog/announcements/verified-zdr/",
-      "is_new": false
-    },
-    {
-      "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
-      "link": "https://news.ycombinator.com/item?id=51016411",
       "is_new": false
     },
     {
@@ -151,88 +283,6 @@
       "title": "BOOX Picco",
       "link": "https://shop.boox.com/products/picco",
       "is_new": false
-    }
-  ],
-  "removed": [
-    {
-      "title": "letting go of an identity",
-      "link": "https://jaronpate.com/writing/2026/letting-go",
-      "is_new": true
-    },
-    {
-      "title": "Linux on Apple Silicon M1-M6",
-      "link": "https://aurorasilicon.org/",
-      "is_new": false
-    },
-    {
-      "title": "An update on OpenAI's approach to safety cases",
-      "link": "https://openai.com/index/openai-safety-cases-update/",
-      "is_new": true
-    },
-    {
-      "title": "What made Bell Labs special? (2012) [pdf]",
-      "link": "https://sites.stat.columbia.edu/gelman/research/published/bell.pdf",
-      "is_new": true
-    },
-    {
-      "title": "Anthropic's Crypto-Notes",
-      "link": "https://github.com/anthropics/crypto-notes",
-      "is_new": false
-    },
-    {
-      "title": "Endometriosis: A cancer-like phenomenon",
-      "link": "https://www.intechopen.com/chapters/1241764",
-      "is_new": false
-    },
-    {
-      "title": "Forgejo source repository compromised by disgruntled contributor",
-      "link": "https://social.anoxinon.de/@Codeberg/117831508891479730",
-      "is_new": true
-    },
-    {
-      "title": "Melbourne, One Tram Stop at a Time",
-      "link": "https://teddyaryono.dev/melbourne-one-tram-stop-at-a-time/",
-      "is_new": true
-    },
-    {
-      "title": "My challenge to everyone making TLA+ model checkers",
-      "link": "https://buttondown.com/hillelwayne/archive/my-challenge-to-everyone-making-tla-model-checkers/",
-      "is_new": true
-    },
-    {
-      "title": "Web images leak private information",
-      "link": "https://johnaugust.com/2026/web-images-quietly-leak-private-information",
-      "is_new": true
-    },
-    {
-      "title": "Insectothopter, a tiny robot from the 70s by the CIA",
-      "link": "https://www.cia.gov/legacy/museum/artifact/insectothopter/",
-      "is_new": true
-    },
-    {
-      "title": "Bosch launches official heat pump APIs for local and remote access",
-      "link": "https://developer.bosch-homecomfortgroup.com/",
-      "is_new": false
-    },
-    {
-      "title": "Curved-space VR rendering using flat-space game engines",
-      "link": "https://jcgt.org/published/0015/02/05/",
-      "is_new": true
-    },
-    {
-      "title": "Bike Around NYC",
-      "link": "https://bikenyc.netlify.app/",
-      "is_new": true
-    },
-    {
-      "title": "Making AI represent knowledge more accurately using less space",
-      "link": "https://arxiv.org/abs/2612.32595",
-      "is_new": true
-    },
-    {
-      "title": "I do not consent to be governed by AI corporations",
-      "link": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/",
-      "is_new": true
     }
   ]
 }
