@@ -1,7 +1,12 @@
 {
-  "crawled_at": "2026-12-23 09:59",
-  "prev_crawled_at": "2026-12-23 05:10",
+  "crawled_at": "2026-12-23 16:01",
+  "prev_crawled_at": "2026-12-23 09:59",
   "items": [
+    {
+      "title": "UTM 5 brings snapshots and disposable VMs to Apple Virtualization",
+      "link": "https://github.com/utmapp/UTM/releases/tag/v5.0.8",
+      "is_new": true
+    },
     {
       "title": "Starship Caught",
       "link": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
@@ -10,7 +15,7 @@
     {
       "title": "Tell HN: Upvote interesting stories on /newest",
       "link": "https://news.ycombinator.com/item?id=51008888",
-      "is_new": true
+      "is_new": false
     },
     {
       "title": "Mistral Discovery: Frontier AI in the hands of scientists",
@@ -20,43 +25,135 @@
     {
       "title": "OpenRouter Introduces \"Verified ZDR\"",
       "link": "https://openrouter.ai/blog/announcements/verified-zdr/",
-      "is_new": true
+      "is_new": false
     },
     {
-      "title": "A woman who mapped the moon",
-      "link": "https://www.themarginalian.org/2026/12/20/annabel-olson-usgs/",
+      "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+      "link": "https://news.ycombinator.com/item?id=51016411",
+      "is_new": false
+    },
+    {
+      "title": "METR Independent Assessment of Anthropic's Agent Control and Monitoring Systems",
+      "link": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
       "is_new": true
     },
     {
       "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
       "link": "https://mistral.ai/pricing/",
-      "is_new": true
+      "is_new": false
     },
     {
       "title": "New York governor vetoes threat to the open web",
       "link": "https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web",
+      "is_new": false
+    },
+    {
+      "title": "We're probably looking at the end of running \"stable versions\"",
+      "link": "https://utcc.utoronto.ca/~cks/space/blog/sysadmin/StableVersionsLikelyNoMore",
       "is_new": true
     },
     {
-      "title": "The Blood programming language",
-      "link": "https://github.com/anomalyco/blood",
+      "title": "The bitter lesson is still upon us",
+      "link": "https://plicara.ai/essays/bitter-lesson-still-upon-us/",
       "is_new": true
     },
     {
-      "title": "VioletOS: Smartphone operating system built on the seL4 microkernel",
-      "link": "https://tellviolet.com/",
+      "title": "Clint Eastwood has died",
+      "link": "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html",
+      "is_new": true
+    },
+    {
+      "title": "Finding Shakespeare in a Haystack",
+      "link": "https://resobscura.substack.com/p/finding-shakespeare-in-a-haystack",
       "is_new": true
     },
     {
       "title": "Google got Gemini back to the frontier",
       "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+      "is_new": false
+    },
+    {
+      "title": "Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling",
+      "link": "https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/",
       "is_new": true
+    },
+    {
+      "title": "Tiny Hat Linux – the new distro for old computers",
+      "link": "https://github.com/xyproto/tinyhat",
+      "is_new": true
+    },
+    {
+      "title": "A woman who mapped the moon",
+      "link": "https://www.themarginalian.org/2026/12/20/annabel-olson-usgs/",
+      "is_new": false
+    },
+    {
+      "title": "A simple trick to fix the data center debate",
+      "link": "https://andymasley.com/writing/a-simple-trick-to-fix-the-data-center/",
+      "is_new": true
+    },
+    {
+      "title": "The Blood programming language",
+      "link": "https://github.com/anomalyco/blood",
+      "is_new": false
+    },
+    {
+      "title": "Ask HN: Best book you read in 2026?",
+      "link": "https://news.ycombinator.com/item?id=51008021",
+      "is_new": false
     },
     {
       "title": "I love you, William Morris",
       "link": "https://www.deadlanguagesociety.com/p/i-love-you-william-morris",
+      "is_new": false
+    },
+    {
+      "title": "Andreessen Horowitz has invested in 'nudify' apps and sex chatbots",
+      "link": "https://www.ft.com/content/0efebbc8-b889-4637-b25b-957761dfde03",
       "is_new": true
     },
+    {
+      "title": "WLBR is born: help us fund GIMP",
+      "link": "https://www.gimp.org/news/2026/12/22/gimp-non-profit-birth-donation-drive/",
+      "is_new": true
+    },
+    {
+      "title": "Osaka Castle spent 266 years without a keep",
+      "link": "https://jivx.com/castles",
+      "is_new": true
+    },
+    {
+      "title": "Happy Birthday, London Underground",
+      "link": "https://plus.maths.org/happy-birthday-london-underground",
+      "is_new": true
+    },
+    {
+      "title": "VioletOS: Smartphone operating system built on the seL4 microkernel",
+      "link": "https://tellviolet.com/",
+      "is_new": false
+    },
+    {
+      "title": "JP Morgan AI Tracker report [pdf]",
+      "link": "https://am.jpmorgan.com/content/dam/jpm-am-aem/global/en/insights/eye-on-the-market/ai-tracker-amv.pdf",
+      "is_new": true
+    },
+    {
+      "title": "The Aurora Beta is here",
+      "link": "https://aurorasilicon.org/blog/aurora-beta/",
+      "is_new": true
+    },
+    {
+      "title": "Can decoding dog DNA explain how genes influence personality?",
+      "link": "https://news.arizona.edu/news/can-decoding-doggie-dna-explain-how-genes-influence-personality",
+      "is_new": true
+    },
+    {
+      "title": "BOOX Picco",
+      "link": "https://shop.boox.com/products/picco",
+      "is_new": false
+    }
+  ],
+  "removed": [
     {
       "title": "letting go of an identity",
       "link": "https://jaronpate.com/writing/2026/letting-go",
@@ -68,28 +165,13 @@
       "is_new": false
     },
     {
-      "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
-      "link": "https://news.ycombinator.com/item?id=51016411",
-      "is_new": true
-    },
-    {
       "title": "An update on OpenAI's approach to safety cases",
       "link": "https://openai.com/index/openai-safety-cases-update/",
       "is_new": true
     },
     {
-      "title": "Ask HN: Best book you read in 2026?",
-      "link": "https://news.ycombinator.com/item?id=51008021",
-      "is_new": true
-    },
-    {
       "title": "What made Bell Labs special? (2012) [pdf]",
       "link": "https://sites.stat.columbia.edu/gelman/research/published/bell.pdf",
-      "is_new": true
-    },
-    {
-      "title": "BOOX Picco",
-      "link": "https://shop.boox.com/products/picco",
       "is_new": true
     },
     {
@@ -151,128 +233,6 @@
       "title": "I do not consent to be governed by AI corporations",
       "link": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/",
       "is_new": true
-    }
-  ],
-  "removed": [
-    {
-      "title": "Ask HN: Are you going to stop using Claude at work?",
-      "link": "https://news.ycombinator.com/item?id=51010756",
-      "is_new": true
-    },
-    {
-      "title": "Cyberattack Forces Japan's Suntory to Halt Alcohol, Food Shipments",
-      "link": "https://japannews.yomiuri.co.jp/business/companies/20261211-363556/",
-      "is_new": true
-    },
-    {
-      "title": "Forgejo repo on Codeberg potentially compromised",
-      "link": "https://codeberg.org/forgejo/forgejo/commit/c22889bd39944392f81d00c0c02f348f86350047",
-      "is_new": true
-    },
-    {
-      "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
-      "link": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
-      "is_new": false
-    },
-    {
-      "title": "Rattle, Anthropic's new language: 70% from open source, under 6% net-new code?",
-      "link": "https://www.garygitton.com/notes/rattle-lineage-audit",
-      "is_new": true
-    },
-    {
-      "title": "Trial finds Wolbachia cuts dengue infections by 69% and chikungunya by 73%",
-      "link": "https://www.worldmosquitoprogram.org/news-stories/news/wolbachia-brazil-evita-trial-dengue-chikungunya-results",
-      "is_new": true
-    },
-    {
-      "title": "You probably want to train your own decision model",
-      "link": "https://www.gradiated.com/library/train-your-own-decision-model/",
-      "is_new": true
-    },
-    {
-      "title": "Claude Opus 5.6 requires data retention by default",
-      "link": "https://claude.com/changelog/claude-opus-5-6-data-retention",
-      "is_new": true
-    },
-    {
-      "title": "Ruby 4.1 is the most memory efficient version of Ruby",
-      "link": "https://railsatscale.com/2026-12-19-ruby-4-1-is-the-most-memory-efficient-version-of-ruby/",
-      "is_new": true
-    },
-    {
-      "title": "Show HN: Lone Lisp, a Freestanding Lisp for Linux",
-      "link": "https://github.com/lone-lang/lone",
-      "is_new": true
-    },
-    {
-      "title": "W3C Security incident of 19–20 December 2026",
-      "link": "https://www.w3.org/blog/2026/security-incident-of-19-20-december-2026/",
-      "is_new": true
-    },
-    {
-      "title": "Show HN: Paraph – Self-hosted Google Docs-style collaboration for Markdown",
-      "link": "https://github.com/mr-karan/paraph",
-      "is_new": true
-    },
-    {
-      "title": "OpenWrt 25.12.7 fixes critical vulnerability",
-      "link": "https://lwn.net/Articles/1115634/",
-      "is_new": true
-    },
-    {
-      "title": "Show HN: Walk through Apple's first office",
-      "link": "https://www.designshippers.com/apple/#walk",
-      "is_new": true
-    },
-    {
-      "title": "Chicago's last manual public elevators retire after more than a century",
-      "link": "https://wgntv.com/news/cover-story/chicagos-last-manually-operated-public-elevators-retire-after-more-than-a-century/",
-      "is_new": true
-    },
-    {
-      "title": "Anthropic is speedrunning the \"trust\" problem",
-      "link": "https://news.ycombinator.com/item?id=51010557",
-      "is_new": true
-    },
-    {
-      "title": "Show HN: Native macOS Immich App",
-      "link": "https://semblense.ricobeck.de",
-      "is_new": true
-    },
-    {
-      "title": "Ask HN: Where did you move to from Claude Code",
-      "link": "https://news.ycombinator.com/item?id=51002896",
-      "is_new": false
-    },
-    {
-      "title": "Quantifier Elimination",
-      "link": "https://www.strandmark.net/noquant.html",
-      "is_new": true
-    },
-    {
-      "title": "Simulated Violin",
-      "link": "https://www.virtu.is/p/simulated-violin",
-      "is_new": false
-    },
-    {
-      "title": "Typeface choice affects how quickly, accurately drivers read in-car screens",
-      "link": "https://www.ucf.edu/news/typeface-choice-affects-how-quickly-accurately-drivers-read-in-car-screens/",
-      "is_new": true
-    },
-    {
-      "title": "“I can't give you that tokenizer”",
-      "link": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
-      "is_new": false
-    },
-    {
-      "title": "Room Enough at Last",
-      "link": "https://www.thedeletedscenes.com/p/room-enough-at-last",
-      "is_new": true
-    },
-    {
-      "title": "A simple shot shows promise to reverse osteoarthritis within weeks",
-      "link": "https://www.colorado.edu/today/2026/04/06/simple-shot-shows-promise-reverse-osteoarthritis-within-weeks",
-      "is_new": false
     }
   ]
 }
