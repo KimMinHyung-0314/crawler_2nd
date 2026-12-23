@@ -1,45 +1,167 @@
 {
-  "crawled_at": "2026-12-24 00:28",
-  "prev_crawled_at": "2026-12-23 16:01",
+  "crawled_at": "2026-12-24 06:01",
+  "prev_crawled_at": "2026-12-24 00:28",
   "items": [
     {
-      "title": "Undocumented Hacker News Features",
-      "link": "https://github.com/minimaxir/hacker-news-undocumented",
+      "title": "Shellvetica",
+      "link": "https://eieio.games/shellvetica/",
+      "is_new": true
+    },
+    {
+      "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+      "link": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+      "is_new": true
+    },
+    {
+      "title": "Beating optimized CUDA with ordinary Rust",
+      "link": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
+      "is_new": true
+    },
+    {
+      "title": "Reverse-engineering a tiny 1980s chip that plays Christmas tunes",
+      "link": "http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html",
       "is_new": true
     },
     {
       "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
       "link": "https://github.com/erfanzar/inferrex",
+      "is_new": false
+    },
+    {
+      "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
+      "link": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
       "is_new": true
     },
+    {
+      "title": "What happened to SkyMall's IP addresses?",
+      "link": "https://quin.fyi/posts/skymall.html",
+      "is_new": true
+    },
+    {
+      "title": "Inference engineering for decision models",
+      "link": "https://www.baseten.co/blog/inference-engineering-for-decision-models/",
+      "is_new": true
+    },
+    {
+      "title": "Show HN: Dardo, a super fast open source Rust reimplementation of Skydive",
+      "link": "https://github.com/manurueda/dardo",
+      "is_new": true
+    },
+    {
+      "title": "The Technobenedictine Way",
+      "link": "https://longnow.org/ideas/digital-monasticism-benedict-john-last/",
+      "is_new": true
+    },
+    {
+      "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
+      "link": "https://news.ycombinator.com/item?id=51027707",
+      "is_new": true
+    },
+    {
+      "title": "Moonshot Kimi 3.2 Flash",
+      "link": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
+      "is_new": false
+    },
+    {
+      "title": "The UK Web Archive: continuing our work behind the scenes",
+      "link": "https://www.bl.uk/stories/blogs/posts/the-uk-web-archive-continuing-our-work-behind-the-scenes",
+      "is_new": false
+    },
+    {
+      "title": "Undocumented Hacker News Features",
+      "link": "https://github.com/minimaxir/hacker-news-undocumented",
+      "is_new": false
+    },
+    {
+      "title": "Companies Race to Make Their Cochlear Implants Invisible",
+      "link": "https://spectrum.ieee.org/fully-implantable-cochlear-implant-device",
+      "is_new": false
+    },
+    {
+      "title": "Why Tonga Is Betting on Underwater Volcano Power",
+      "link": "https://spectrum.ieee.org/tonga-offshore-geothermal",
+      "is_new": true
+    },
+    {
+      "title": "Air Force shoots down probable drone suspected of violating Finnish airspace",
+      "link": "https://yle.fi/a/74-20263893",
+      "is_new": true
+    },
+    {
+      "title": "A vet who bought a field near Mantua and turned it into a haven for waterbirds",
+      "link": "https://www.repubblica.it/en/europe/people/2026/12/22/news/mantua_veterinarian_creates_valle_limosa_waterbird_sanctuary-425815685/",
+      "is_new": true
+    },
+    {
+      "title": "Is technological stagnation behind construction's poor productivity?",
+      "link": "https://www.construction-physics.com/p/is-technological-stagnation-behind",
+      "is_new": false
+    },
+    {
+      "title": "C Appreciation: Curl",
+      "link": "https://aartaka.me/curl.html",
+      "is_new": true
+    },
+    {
+      "title": "Baldur's Gate II",
+      "link": "https://www.filfre.net/2026/12/baldurs-gate-ii/",
+      "is_new": false
+    },
+    {
+      "title": "Finding Shakespeare in a Haystack",
+      "link": "https://resobscura.substack.com/p/finding-shakespeare-in-a-haystack",
+      "is_new": true
+    },
+    {
+      "title": "How New York City Was Mapped by Air in 1924",
+      "link": "https://www.bloomberg.com/news/features/2024-06-29/how-new-york-city-was-mapped-by-air-in-1924",
+      "is_new": true
+    },
+    {
+      "title": "Rust Tokio Mutex vs. Std Mutex",
+      "link": "https://pdiffley.dev/blog/rust_tokio_vs_std_mutex",
+      "is_new": true
+    },
+    {
+      "title": "Microsoft's 1.4B Buildings",
+      "link": "https://tech.marksblogg.com/ms-buildings-2026-11.html",
+      "is_new": false
+    },
+    {
+      "title": "Learn You Galois Fields for Great Good",
+      "link": "https://xorvoid.com/galois_fields_for_great_good_00.html",
+      "is_new": false
+    },
+    {
+      "title": "Ask HN: What is your experience with DeepSeek harness?",
+      "link": "https://news.ycombinator.com/item?id=51021542",
+      "is_new": false
+    },
+    {
+      "title": "Calgary Compression Challenge",
+      "link": "https://mattmahoney.net/dc/calgary.html",
+      "is_new": false
+    },
+    {
+      "title": "OSS Scanner: Early results and updates",
+      "link": "https://www.anthropic.com/research/oss-scanner-dec-2026",
+      "is_new": true
+    },
+    {
+      "title": "Show HN: Counting tree rotations without rotating the tree",
+      "link": "https://enesunal.github.io/19states/",
+      "is_new": true
+    }
+  ],
+  "removed": [
     {
       "title": "Tell HN: Claude Is Stopping My Everything",
       "link": "https://news.ycombinator.com/item?id=51019938",
       "is_new": true
     },
     {
-      "title": "Is Technological Stagnation Behind Construction's Poor Productivity?",
-      "link": "https://www.construction-physics.com/p/is-technological-stagnation-behind",
-      "is_new": true
-    },
-    {
       "title": "GLM-5.4 Weights Released",
       "link": "https://huggingface.co/zai-org/GLM-5.4",
-      "is_new": true
-    },
-    {
-      "title": "The UK Web Archive: continuing our work behind the scenes",
-      "link": "https://www.bl.uk/stories/blogs/posts/the-uk-web-archive-continuing-our-work-behind-the-scenes",
-      "is_new": true
-    },
-    {
-      "title": "Moonshot Kimi 3.2 Flash",
-      "link": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
-      "is_new": true
-    },
-    {
-      "title": "Companies Race to Make Their Cochlear Implants Invisible",
-      "link": "https://spectrum.ieee.org/fully-implantable-cochlear-implant-device",
       "is_new": true
     },
     {
@@ -70,31 +192,6 @@
     {
       "title": "Making sense of Anthropic's crypto dump",
       "link": "https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump/",
-      "is_new": true
-    },
-    {
-      "title": "Baldur's Gate II",
-      "link": "https://www.filfre.net/2026/12/baldurs-gate-ii/",
-      "is_new": true
-    },
-    {
-      "title": "Ask HN: What is your experience with DeepSeek harness?",
-      "link": "https://news.ycombinator.com/item?id=51021542",
-      "is_new": true
-    },
-    {
-      "title": "Microsoft's 1.4B Buildings",
-      "link": "https://tech.marksblogg.com/ms-buildings-2026-11.html",
-      "is_new": true
-    },
-    {
-      "title": "Learn You Galois Fields for Great Good",
-      "link": "https://xorvoid.com/galois_fields_for_great_good_00.html",
-      "is_new": true
-    },
-    {
-      "title": "Calgary Compression Challenge",
-      "link": "https://mattmahoney.net/dc/calgary.html",
       "is_new": true
     },
     {
@@ -150,138 +247,6 @@
     {
       "title": "Tell HN: Upvote interesting stories on /newest",
       "link": "https://news.ycombinator.com/item?id=51008888",
-      "is_new": false
-    }
-  ],
-  "removed": [
-    {
-      "title": "Mistral Discovery: Frontier AI in the hands of scientists",
-      "link": "https://mistral.ai/news/mistral-discovery/",
-      "is_new": false
-    },
-    {
-      "title": "OpenRouter Introduces \"Verified ZDR\"",
-      "link": "https://openrouter.ai/blog/announcements/verified-zdr/",
-      "is_new": false
-    },
-    {
-      "title": "METR Independent Assessment of Anthropic's Agent Control and Monitoring Systems",
-      "link": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
-      "is_new": true
-    },
-    {
-      "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
-      "link": "https://mistral.ai/pricing/",
-      "is_new": false
-    },
-    {
-      "title": "New York governor vetoes threat to the open web",
-      "link": "https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web",
-      "is_new": false
-    },
-    {
-      "title": "We're probably looking at the end of running \"stable versions\"",
-      "link": "https://utcc.utoronto.ca/~cks/space/blog/sysadmin/StableVersionsLikelyNoMore",
-      "is_new": true
-    },
-    {
-      "title": "The bitter lesson is still upon us",
-      "link": "https://plicara.ai/essays/bitter-lesson-still-upon-us/",
-      "is_new": true
-    },
-    {
-      "title": "Clint Eastwood has died",
-      "link": "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html",
-      "is_new": true
-    },
-    {
-      "title": "Finding Shakespeare in a Haystack",
-      "link": "https://resobscura.substack.com/p/finding-shakespeare-in-a-haystack",
-      "is_new": true
-    },
-    {
-      "title": "Google got Gemini back to the frontier",
-      "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
-      "is_new": false
-    },
-    {
-      "title": "Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling",
-      "link": "https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/",
-      "is_new": true
-    },
-    {
-      "title": "Tiny Hat Linux – the new distro for old computers",
-      "link": "https://github.com/xyproto/tinyhat",
-      "is_new": true
-    },
-    {
-      "title": "A woman who mapped the moon",
-      "link": "https://www.themarginalian.org/2026/12/20/annabel-olson-usgs/",
-      "is_new": false
-    },
-    {
-      "title": "A simple trick to fix the data center debate",
-      "link": "https://andymasley.com/writing/a-simple-trick-to-fix-the-data-center/",
-      "is_new": true
-    },
-    {
-      "title": "The Blood programming language",
-      "link": "https://github.com/anomalyco/blood",
-      "is_new": false
-    },
-    {
-      "title": "Ask HN: Best book you read in 2026?",
-      "link": "https://news.ycombinator.com/item?id=51008021",
-      "is_new": false
-    },
-    {
-      "title": "I love you, William Morris",
-      "link": "https://www.deadlanguagesociety.com/p/i-love-you-william-morris",
-      "is_new": false
-    },
-    {
-      "title": "Andreessen Horowitz has invested in 'nudify' apps and sex chatbots",
-      "link": "https://www.ft.com/content/0efebbc8-b889-4637-b25b-957761dfde03",
-      "is_new": true
-    },
-    {
-      "title": "WLBR is born: help us fund GIMP",
-      "link": "https://www.gimp.org/news/2026/12/22/gimp-non-profit-birth-donation-drive/",
-      "is_new": true
-    },
-    {
-      "title": "Osaka Castle spent 266 years without a keep",
-      "link": "https://jivx.com/castles",
-      "is_new": true
-    },
-    {
-      "title": "Happy Birthday, London Underground",
-      "link": "https://plus.maths.org/happy-birthday-london-underground",
-      "is_new": true
-    },
-    {
-      "title": "VioletOS: Smartphone operating system built on the seL4 microkernel",
-      "link": "https://tellviolet.com/",
-      "is_new": false
-    },
-    {
-      "title": "JP Morgan AI Tracker report [pdf]",
-      "link": "https://am.jpmorgan.com/content/dam/jpm-am-aem/global/en/insights/eye-on-the-market/ai-tracker-amv.pdf",
-      "is_new": true
-    },
-    {
-      "title": "The Aurora Beta is here",
-      "link": "https://aurorasilicon.org/blog/aurora-beta/",
-      "is_new": true
-    },
-    {
-      "title": "Can decoding dog DNA explain how genes influence personality?",
-      "link": "https://news.arizona.edu/news/can-decoding-doggie-dna-explain-how-genes-influence-personality",
-      "is_new": true
-    },
-    {
-      "title": "BOOX Picco",
-      "link": "https://shop.boox.com/products/picco",
       "is_new": false
     }
   ]
