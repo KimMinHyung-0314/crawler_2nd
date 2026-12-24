@@ -1,25 +1,162 @@
 {
-  "crawled_at": "2026-12-25 01:59",
-  "prev_crawled_at": "2026-12-24 18:47",
+  "crawled_at": "2026-12-25 06:54",
+  "prev_crawled_at": "2026-12-25 01:59",
   "items": [
     {
-      "title": "Judge bans Meta glasses in the Netherlands",
-      "link": "https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct",
+      "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+      "link": "https://github.com/openai/codex/issues/70477",
+      "is_new": true
+    },
+    {
+      "title": "Open-source AI backers are organizing for a Washington fight",
+      "link": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+      "is_new": true
+    },
+    {
+      "title": "Getting Started with Open Models",
+      "link": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
+      "is_new": true
+    },
+    {
+      "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
+      "link": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
+      "is_new": false
+    },
+    {
+      "title": "Roc is sans-io",
+      "link": "https://arjunbajaj.com/roc-is-sans-io/",
+      "is_new": true
+    },
+    {
+      "title": "The CIA Station in Mexico: The Last JFK Assassination Records Secrets",
+      "link": "https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records",
+      "is_new": true
+    },
+    {
+      "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
+      "link": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
+      "is_new": false
+    },
+    {
+      "title": "The hard problem of consciousness doesn't correlate with anything",
+      "link": "https://www.astralcodexten.com/p/the-hard-problem-of-consciousness",
+      "is_new": true
+    },
+    {
+      "title": "Show HN: Say Sans – see how English sounds",
+      "link": "https://adam.am/saysans/",
+      "is_new": true
+    },
+    {
+      "title": "Backdoor in upstream anacron since Dec 2025",
+      "link": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
+      "is_new": true
+    },
+    {
+      "title": "For decades, he unclogged Mexico City's sewers. No one wants to replace him",
+      "link": "https://www.nytimes.com/2026/12/23/world/americas/mexico-city-sewer-drains-diver.html",
+      "is_new": true
+    },
+    {
+      "title": "Cutting files is a broken abstraction",
+      "link": "https://whynothugo.nl/journal/2026/10/04/cutting-files-is-a-broken-abstraction/",
+      "is_new": true
+    },
+    {
+      "title": "Tell HN: Merry Christmas",
+      "link": "https://news.ycombinator.com/item?id=51042923",
+      "is_new": true
+    },
+    {
+      "title": "I built a live commentator for my kids' table hockey game",
+      "link": "https://simedw.com/2026/12/23/tinyrink-ice-hockey/",
+      "is_new": true
+    },
+    {
+      "title": "The IBM mainframe: How it runs and why it survives (2023)",
+      "link": "https://arstechnica.com/information-technology/2023/07/the-ibm-mainframe-how-it-runs-and-why-it-survives/",
+      "is_new": true
+    },
+    {
+      "title": "Shellvetica",
+      "link": "https://eieio.games/shellvetica/",
+      "is_new": false
+    },
+    {
+      "title": "NitroUI builds native iOS and Android apps with React and TypeScript",
+      "link": "https://github.com/margelo/nitro-ui",
       "is_new": true
     },
     {
       "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
       "link": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+      "is_new": false
+    },
+    {
+      "title": "A surgery could help prosthetics feel like a natural extension of the body",
+      "link": "https://www.statnews.com/2026/12/23/muscle-surgery-prosthetic-limb-embodiment-hugh-herr-mit-lab/",
       "is_new": true
     },
     {
-      "title": "The Hackintosh Is Back",
-      "link": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
+      "title": "US ambassador to Belgium threatens country",
+      "link": "https://thehill.com/homenews/administration/6300478-white-warns-belgium-f-35-purchase/",
       "is_new": true
     },
     {
-      "title": "Merry Christmas!",
+      "title": "An Ode to Header Files",
+      "link": "https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html",
+      "is_new": true
+    },
+    {
+      "title": "Tell HN: Merry Christmas",
       "link": "https://news.ycombinator.com/item?id=51039205",
+      "is_new": false
+    },
+    {
+      "title": "New technology can diagnose four deadly diseases in an hour with little blood",
+      "link": "https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/",
+      "is_new": false
+    },
+    {
+      "title": "How Paul Dirac Discovered His Famous Equation",
+      "link": "https://physicsespresso.substack.com/p/how-paul-dirac-discovered-his-famous",
+      "is_new": true
+    },
+    {
+      "title": "Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti",
+      "link": "https://mackgrenfell.com/berlin-wall",
+      "is_new": false
+    },
+    {
+      "title": "Show HN: Wikimile: Pokémon Go for Wikipedia",
+      "link": "https://wikimile.com/",
+      "is_new": true
+    },
+    {
+      "title": "Ask HN: Anyone here run A/B tests in physical stores?",
+      "link": "https://news.ycombinator.com/item?id=51018893",
+      "is_new": true
+    },
+    {
+      "title": "Einstein and Gödel, Reversed",
+      "link": "https://mikecaulfield.substack.com/p/einstein-and-godel-reversed",
+      "is_new": true
+    },
+    {
+      "title": "Anatomy of a Shakespeare Discovery",
+      "link": "https://www.folger.edu/blogs/shakespeare-and-beyond/anatomy-of-a-shakespeare-discovery/",
+      "is_new": true
+    },
+    {
+      "title": "White-tailed deer glow under UV light, generating photoluminescence",
+      "link": "https://news.uga.edu/glowing-deer/",
+      "is_new": false
+    }
+  ],
+  "removed": [
+    {
+      "title": "Judge bans Meta glasses in the Netherlands",
+      "link": "https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct",
       "is_new": true
     },
     {
@@ -43,24 +180,9 @@
       "is_new": true
     },
     {
-      "title": "Shellvetica",
-      "link": "https://eieio.games/shellvetica/",
-      "is_new": false
-    },
-    {
-      "title": "New technology can diagnose four deadly diseases in an hour with little blood",
-      "link": "https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/",
-      "is_new": true
-    },
-    {
       "title": "Samsung moves SmartThings API access behind paywall",
       "link": "https://community.smartthings.com/t/changes-to-the-smartthings-integration-for-home-assistant-what-s-happening-and-what-you-need-to-do/311942",
       "is_new": false
-    },
-    {
-      "title": "Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti",
-      "link": "https://mackgrenfell.com/berlin-wall",
-      "is_new": true
     },
     {
       "title": "OpenAI has banned composing music in Codex",
@@ -98,11 +220,6 @@
       "is_new": true
     },
     {
-      "title": "White-tailed deer glow under UV light, generating photoluminescence",
-      "link": "https://news.uga.edu/glowing-deer/",
-      "is_new": true
-    },
-    {
       "title": "New Inkling Interaction Model",
       "link": "https://thinkingmachines.ai/news/inkling-interaction/",
       "is_new": false
@@ -121,11 +238,6 @@
       "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
       "link": "https://devin.ai/blog/neon-vs-opus",
       "is_new": false
-    },
-    {
-      "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
-      "link": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
-      "is_new": true
     },
     {
       "title": "OneText (YC W23) Is Hiring an Engineering Leader (Remote or SF Bay Area)",
@@ -150,103 +262,6 @@
     {
       "title": "Ugly (But Fast) Dot Product",
       "link": "https://fedemagnani.github.io/llm/2026/12/07/ugly-but-fast-dot-product.html",
-      "is_new": false
-    }
-  ],
-  "removed": [
-    {
-      "title": "I Won Fabraix's Playground Challenge. Then They Asked for My ID",
-      "link": "https://www.lovethatforyou.blog/article/fabraix-playground-prize-not-paid",
-      "is_new": true
-    },
-    {
-      "title": "ChromaType: Syntax Highlighting Baked into the Font",
-      "link": "https://paulirish.github.io/chromatype/",
-      "is_new": true
-    },
-    {
-      "title": "A sonnet for another machine",
-      "link": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
-      "is_new": true
-    },
-    {
-      "title": "DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth",
-      "link": "https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e",
-      "is_new": false
-    },
-    {
-      "title": "Phantom of Heilbronn",
-      "link": "https://en.wikipedia.org/wiki/Phantom_of_Heilbronn",
-      "is_new": true
-    },
-    {
-      "title": "Beating optimized CUDA with ordinary Rust",
-      "link": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
-      "is_new": false
-    },
-    {
-      "title": "Derek Lowe: A Clinical Trial Nightmare",
-      "link": "https://www.science.org/content/blog-post/clinical-trial-nightmare",
-      "is_new": true
-    },
-    {
-      "title": "Warn HN: Vultr server down for 3 days, support unreachable",
-      "link": "https://news.ycombinator.com/item?id=51031812",
-      "is_new": true
-    },
-    {
-      "title": "Paged Out Issue #10 [pdf]",
-      "link": "https://pagedout.institute/download/PagedOut_010.pdf",
-      "is_new": false
-    },
-    {
-      "title": "Exercise does not cause atrial fibrillation in men, new research suggests",
-      "link": "https://www.hippocraticpost.com/heart-lung/exercise-does-not-cause-atrial-fibrillation-in-men/",
-      "is_new": false
-    },
-    {
-      "title": "Coloring Call Stacks",
-      "link": "https://kammerdienerb.github.io/blog/12-21-2026-coloring-call-stacks/12-21-2026-coloring-call-stacks.html",
-      "is_new": true
-    },
-    {
-      "title": "Reverse-engineering a tiny 1980s chip that plays Christmas tunes (2021)",
-      "link": "http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html",
-      "is_new": false
-    },
-    {
-      "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
-      "link": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
-      "is_new": false
-    },
-    {
-      "title": "The Tragedy of WebRTC",
-      "link": "https://pion.ly/blog/the-tragedy-of-webrtc/",
-      "is_new": false
-    },
-    {
-      "title": "Did OpenAI just ban Codex from composing music through code?",
-      "link": "https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/",
-      "is_new": true
-    },
-    {
-      "title": "Integer Factorization Reduces to Finding Nash Equilibrium",
-      "link": "https://hexagonmath.org/2612.06298v1",
-      "is_new": false
-    },
-    {
-      "title": "What happened to SkyMall's IP addresses?",
-      "link": "https://quin.fyi/posts/skymall.html",
-      "is_new": false
-    },
-    {
-      "title": "Moonshot Kimi 3.2 Flash",
-      "link": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
-      "is_new": false
-    },
-    {
-      "title": "Welcome to NisseStyrelsen: Danish governmental agency for handling gnomes",
-      "link": "https://nissestyrelsen.dk/en/index.html",
       "is_new": false
     }
   ]
