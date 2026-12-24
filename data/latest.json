@@ -1,15 +1,10 @@
 {
-  "crawled_at": "2026-12-24 11:12",
-  "prev_crawled_at": "2026-12-24 06:01",
+  "crawled_at": "2026-12-24 18:47",
+  "prev_crawled_at": "2026-12-24 11:12",
   "items": [
     {
-      "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
-      "link": "https://micjm.com/blog/opus-5.6-most-condescending/",
-      "is_new": true
-    },
-    {
-      "title": "We are entering the software singularity",
-      "link": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
+      "title": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
+      "link": "https://www.fermionresearch.com/research/neutrino-2/",
       "is_new": true
     },
     {
@@ -18,14 +13,39 @@
       "is_new": false
     },
     {
-      "title": "I Stand with ASML",
-      "link": "https://lithowar.com/stand-with-asml/",
+      "title": "I Won Fabraix's Playground Challenge. Then They Asked for My ID",
+      "link": "https://www.lovethatforyou.blog/article/fabraix-playground-prize-not-paid",
+      "is_new": true
+    },
+    {
+      "title": "We are entering the software singularity",
+      "link": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
+      "is_new": false
+    },
+    {
+      "title": "The PalmPilot was a software wonderland–no app store required",
+      "link": "https://www.fastcompany.com/91648185/palmpilot-apps",
+      "is_new": true
+    },
+    {
+      "title": "New Inkling Interaction Model",
+      "link": "https://thinkingmachines.ai/news/inkling-interaction/",
       "is_new": true
     },
     {
       "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
       "link": "https://devin.ai/blog/neon-vs-opus",
+      "is_new": false
+    },
+    {
+      "title": "Ugly (But Fast) Dot Product",
+      "link": "https://fedemagnani.github.io/llm/2026/12/07/ugly-but-fast-dot-product.html",
       "is_new": true
+    },
+    {
+      "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
+      "link": "https://micjm.com/blog/opus-5.6-most-condescending/",
+      "is_new": false
     },
     {
       "title": "Show HN: Tracking HN sentiment on AI labs and their models",
@@ -33,23 +53,28 @@
       "is_new": false
     },
     {
-      "title": "DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth",
-      "link": "https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e",
+      "title": "OneText (YC W23) Is Hiring an Engineering Leader (Remote or SF Bay Area)",
+      "link": "https://gist.github.com/bluepnume/2be1e766a043093833e3caed026f569c",
       "is_new": true
     },
     {
-      "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
-      "link": "https://news.ycombinator.com/item?id=51027707",
+      "title": "ChromaType: Syntax Highlighting Baked into the Font",
+      "link": "https://paulirish.github.io/chromatype/",
+      "is_new": true
+    },
+    {
+      "title": "A sonnet for another machine",
+      "link": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+      "is_new": true
+    },
+    {
+      "title": "DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth",
+      "link": "https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e",
       "is_new": false
     },
     {
-      "title": "Reverse-engineering a tiny 1980s chip that plays Christmas tunes (2021)",
-      "link": "http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html",
-      "is_new": false
-    },
-    {
-      "title": "Paged Out Issue #10 [pdf]",
-      "link": "https://pagedout.institute/download/PagedOut_010.pdf",
+      "title": "Phantom of Heilbronn",
+      "link": "https://en.wikipedia.org/wiki/Phantom_of_Heilbronn",
       "is_new": true
     },
     {
@@ -58,9 +83,34 @@
       "is_new": false
     },
     {
-      "title": "Exercise does not cause Atrial Fibrillation in men",
-      "link": "https://www.hippocraticpost.com/heart-lung/exercise-does-not-cause-atrial-fibrillation-in-men/",
+      "title": "Derek Lowe: A Clinical Trial Nightmare",
+      "link": "https://www.science.org/content/blog-post/clinical-trial-nightmare",
       "is_new": true
+    },
+    {
+      "title": "Warn HN: Vultr server down for 3 days, support unreachable",
+      "link": "https://news.ycombinator.com/item?id=51031812",
+      "is_new": true
+    },
+    {
+      "title": "Paged Out Issue #10 [pdf]",
+      "link": "https://pagedout.institute/download/PagedOut_010.pdf",
+      "is_new": false
+    },
+    {
+      "title": "Exercise does not cause atrial fibrillation in men, new research suggests",
+      "link": "https://www.hippocraticpost.com/heart-lung/exercise-does-not-cause-atrial-fibrillation-in-men/",
+      "is_new": false
+    },
+    {
+      "title": "Coloring Call Stacks",
+      "link": "https://kammerdienerb.github.io/blog/12-21-2026-coloring-call-stacks/12-21-2026-coloring-call-stacks.html",
+      "is_new": true
+    },
+    {
+      "title": "Reverse-engineering a tiny 1980s chip that plays Christmas tunes (2021)",
+      "link": "http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html",
+      "is_new": false
     },
     {
       "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
@@ -68,9 +118,51 @@
       "is_new": false
     },
     {
+      "title": "The Tragedy of WebRTC",
+      "link": "https://pion.ly/blog/the-tragedy-of-webrtc/",
+      "is_new": false
+    },
+    {
+      "title": "Samsung moves SmartThings API access behind paywall",
+      "link": "https://community.smartthings.com/t/changes-to-the-smartthings-integration-for-home-assistant-what-s-happening-and-what-you-need-to-do/311942",
+      "is_new": true
+    },
+    {
+      "title": "Did OpenAI just ban Codex from composing music through code?",
+      "link": "https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/",
+      "is_new": true
+    },
+    {
       "title": "Integer Factorization Reduces to Finding Nash Equilibrium",
       "link": "https://hexagonmath.org/2612.06298v1",
+      "is_new": false
+    },
+    {
+      "title": "What happened to SkyMall's IP addresses?",
+      "link": "https://quin.fyi/posts/skymall.html",
+      "is_new": false
+    },
+    {
+      "title": "Moonshot Kimi 3.2 Flash",
+      "link": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
+      "is_new": false
+    },
+    {
+      "title": "Welcome to NisseStyrelsen: Danish governmental agency for handling gnomes",
+      "link": "https://nissestyrelsen.dk/en/index.html",
+      "is_new": false
+    }
+  ],
+  "removed": [
+    {
+      "title": "I Stand with ASML",
+      "link": "https://lithowar.com/stand-with-asml/",
       "is_new": true
+    },
+    {
+      "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
+      "link": "https://news.ycombinator.com/item?id=51027707",
+      "is_new": false
     },
     {
       "title": "Ono-Sendai Model 7",
@@ -83,16 +175,6 @@
       "is_new": false
     },
     {
-      "title": "Welcome to NisseStyrelsen: Danish governmental agency for handling gnomes",
-      "link": "https://nissestyrelsen.dk/en/index.html",
-      "is_new": true
-    },
-    {
-      "title": "The Tragedy of WebRTC",
-      "link": "https://pion.ly/blog/the-tragedy-of-webrtc/",
-      "is_new": true
-    },
-    {
       "title": "Deterministic GPU training and inference with integers instead of floats",
       "link": "https://github.com/dj-haley/nocklayer",
       "is_new": true
@@ -103,11 +185,6 @@
       "is_new": true
     },
     {
-      "title": "What happened to SkyMall's IP addresses?",
-      "link": "https://quin.fyi/posts/skymall.html",
-      "is_new": false
-    },
-    {
       "title": "Perplexity for Engineering",
       "link": "https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering",
       "is_new": true
@@ -115,11 +192,6 @@
     {
       "title": "The Technobenedictine Way",
       "link": "https://longnow.org/ideas/digital-monasticism-benedict-john-last/",
-      "is_new": false
-    },
-    {
-      "title": "Moonshot Kimi 3.2 Flash",
-      "link": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
       "is_new": false
     },
     {
@@ -151,93 +223,6 @@
       "title": "Inference engineering for decision models",
       "link": "https://www.baseten.co/blog/inference-engineering-for-decision-models/",
       "is_new": false
-    }
-  ],
-  "removed": [
-    {
-      "title": "The UK Web Archive: continuing our work behind the scenes",
-      "link": "https://www.bl.uk/stories/blogs/posts/the-uk-web-archive-continuing-our-work-behind-the-scenes",
-      "is_new": false
-    },
-    {
-      "title": "Undocumented Hacker News Features",
-      "link": "https://github.com/minimaxir/hacker-news-undocumented",
-      "is_new": false
-    },
-    {
-      "title": "Companies Race to Make Their Cochlear Implants Invisible",
-      "link": "https://spectrum.ieee.org/fully-implantable-cochlear-implant-device",
-      "is_new": false
-    },
-    {
-      "title": "Why Tonga Is Betting on Underwater Volcano Power",
-      "link": "https://spectrum.ieee.org/tonga-offshore-geothermal",
-      "is_new": true
-    },
-    {
-      "title": "Air Force shoots down probable drone suspected of violating Finnish airspace",
-      "link": "https://yle.fi/a/74-20263893",
-      "is_new": true
-    },
-    {
-      "title": "A vet who bought a field near Mantua and turned it into a haven for waterbirds",
-      "link": "https://www.repubblica.it/en/europe/people/2026/12/22/news/mantua_veterinarian_creates_valle_limosa_waterbird_sanctuary-425815685/",
-      "is_new": true
-    },
-    {
-      "title": "Is technological stagnation behind construction's poor productivity?",
-      "link": "https://www.construction-physics.com/p/is-technological-stagnation-behind",
-      "is_new": false
-    },
-    {
-      "title": "C Appreciation: Curl",
-      "link": "https://aartaka.me/curl.html",
-      "is_new": true
-    },
-    {
-      "title": "Finding Shakespeare in a Haystack",
-      "link": "https://resobscura.substack.com/p/finding-shakespeare-in-a-haystack",
-      "is_new": true
-    },
-    {
-      "title": "How New York City Was Mapped by Air in 1924",
-      "link": "https://www.bloomberg.com/news/features/2024-06-29/how-new-york-city-was-mapped-by-air-in-1924",
-      "is_new": true
-    },
-    {
-      "title": "Rust Tokio Mutex vs. Std Mutex",
-      "link": "https://pdiffley.dev/blog/rust_tokio_vs_std_mutex",
-      "is_new": true
-    },
-    {
-      "title": "Microsoft's 1.4B Buildings",
-      "link": "https://tech.marksblogg.com/ms-buildings-2026-11.html",
-      "is_new": false
-    },
-    {
-      "title": "Learn You Galois Fields for Great Good",
-      "link": "https://xorvoid.com/galois_fields_for_great_good_00.html",
-      "is_new": false
-    },
-    {
-      "title": "Ask HN: What is your experience with DeepSeek harness?",
-      "link": "https://news.ycombinator.com/item?id=51021542",
-      "is_new": false
-    },
-    {
-      "title": "Calgary Compression Challenge",
-      "link": "https://mattmahoney.net/dc/calgary.html",
-      "is_new": false
-    },
-    {
-      "title": "OSS Scanner: Early results and updates",
-      "link": "https://www.anthropic.com/research/oss-scanner-dec-2026",
-      "is_new": true
-    },
-    {
-      "title": "Show HN: Counting tree rotations without rotating the tree",
-      "link": "https://enesunal.github.io/19states/",
-      "is_new": true
     }
   ]
 }
