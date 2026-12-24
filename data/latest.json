@@ -1,25 +1,80 @@
 {
-  "crawled_at": "2026-12-24 06:01",
-  "prev_crawled_at": "2026-12-24 00:28",
+  "crawled_at": "2026-12-24 11:12",
+  "prev_crawled_at": "2026-12-24 06:01",
   "items": [
+    {
+      "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
+      "link": "https://micjm.com/blog/opus-5.6-most-condescending/",
+      "is_new": true
+    },
+    {
+      "title": "We are entering the software singularity",
+      "link": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
+      "is_new": true
+    },
     {
       "title": "Shellvetica",
       "link": "https://eieio.games/shellvetica/",
+      "is_new": false
+    },
+    {
+      "title": "I Stand with ASML",
+      "link": "https://lithowar.com/stand-with-asml/",
+      "is_new": true
+    },
+    {
+      "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
+      "link": "https://devin.ai/blog/neon-vs-opus",
       "is_new": true
     },
     {
       "title": "Show HN: Tracking HN sentiment on AI labs and their models",
       "link": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+      "is_new": false
+    },
+    {
+      "title": "DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth",
+      "link": "https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e",
+      "is_new": true
+    },
+    {
+      "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
+      "link": "https://news.ycombinator.com/item?id=51027707",
+      "is_new": false
+    },
+    {
+      "title": "Reverse-engineering a tiny 1980s chip that plays Christmas tunes (2021)",
+      "link": "http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html",
+      "is_new": false
+    },
+    {
+      "title": "Paged Out Issue #10 [pdf]",
+      "link": "https://pagedout.institute/download/PagedOut_010.pdf",
       "is_new": true
     },
     {
       "title": "Beating optimized CUDA with ordinary Rust",
       "link": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
+      "is_new": false
+    },
+    {
+      "title": "Exercise does not cause Atrial Fibrillation in men",
+      "link": "https://www.hippocraticpost.com/heart-lung/exercise-does-not-cause-atrial-fibrillation-in-men/",
       "is_new": true
     },
     {
-      "title": "Reverse-engineering a tiny 1980s chip that plays Christmas tunes",
-      "link": "http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html",
+      "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
+      "link": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+      "is_new": false
+    },
+    {
+      "title": "Integer Factorization Reduces to Finding Nash Equilibrium",
+      "link": "https://hexagonmath.org/2612.06298v1",
+      "is_new": true
+    },
+    {
+      "title": "Ono-Sendai Model 7",
+      "link": "https://runbeyondreality.com/",
       "is_new": true
     },
     {
@@ -28,40 +83,77 @@
       "is_new": false
     },
     {
-      "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
-      "link": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+      "title": "Welcome to NisseStyrelsen: Danish governmental agency for handling gnomes",
+      "link": "https://nissestyrelsen.dk/en/index.html",
+      "is_new": true
+    },
+    {
+      "title": "The Tragedy of WebRTC",
+      "link": "https://pion.ly/blog/the-tragedy-of-webrtc/",
+      "is_new": true
+    },
+    {
+      "title": "Deterministic GPU training and inference with integers instead of floats",
+      "link": "https://github.com/dj-haley/nocklayer",
+      "is_new": true
+    },
+    {
+      "title": "Where the joules go in verified code: Rattle's zlib, measured",
+      "link": "https://chakibbelgaid.com/writing/rattle-zlib-energy/",
       "is_new": true
     },
     {
       "title": "What happened to SkyMall's IP addresses?",
       "link": "https://quin.fyi/posts/skymall.html",
-      "is_new": true
+      "is_new": false
     },
     {
-      "title": "Inference engineering for decision models",
-      "link": "https://www.baseten.co/blog/inference-engineering-for-decision-models/",
-      "is_new": true
-    },
-    {
-      "title": "Show HN: Dardo, a super fast open source Rust reimplementation of Skydive",
-      "link": "https://github.com/manurueda/dardo",
+      "title": "Perplexity for Engineering",
+      "link": "https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering",
       "is_new": true
     },
     {
       "title": "The Technobenedictine Way",
       "link": "https://longnow.org/ideas/digital-monasticism-benedict-john-last/",
-      "is_new": true
-    },
-    {
-      "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
-      "link": "https://news.ycombinator.com/item?id=51027707",
-      "is_new": true
+      "is_new": false
     },
     {
       "title": "Moonshot Kimi 3.2 Flash",
       "link": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
       "is_new": false
     },
+    {
+      "title": "Ironies of Automation [pdf] (1983)",
+      "link": "https://ckrybus.com/static/papers/Bainbridge_1983_Automatica.pdf",
+      "is_new": true
+    },
+    {
+      "title": "Show HN: Dardo, a super fast open source Rust reimplementation of Skydive",
+      "link": "https://github.com/manurueda/dardo",
+      "is_new": false
+    },
+    {
+      "title": "DOSember 2026: Super VGA and the Edge of Yesterday",
+      "link": "https://bumbershootsoft.wordpress.com/2026/12/19/dosember-2026-super-vga-and-the-edge-of-yesterday/",
+      "is_new": true
+    },
+    {
+      "title": "OLED ink jet printing: introduction and market status (2025)",
+      "link": "https://www.oled-info.com/oled-inkjet-printing",
+      "is_new": true
+    },
+    {
+      "title": "Baldur's Gate II",
+      "link": "https://www.filfre.net/2026/12/baldurs-gate-ii/",
+      "is_new": false
+    },
+    {
+      "title": "Inference engineering for decision models",
+      "link": "https://www.baseten.co/blog/inference-engineering-for-decision-models/",
+      "is_new": false
+    }
+  ],
+  "removed": [
     {
       "title": "The UK Web Archive: continuing our work behind the scenes",
       "link": "https://www.bl.uk/stories/blogs/posts/the-uk-web-archive-continuing-our-work-behind-the-scenes",
@@ -101,11 +193,6 @@
       "title": "C Appreciation: Curl",
       "link": "https://aartaka.me/curl.html",
       "is_new": true
-    },
-    {
-      "title": "Baldur's Gate II",
-      "link": "https://www.filfre.net/2026/12/baldurs-gate-ii/",
-      "is_new": false
     },
     {
       "title": "Finding Shakespeare in a Haystack",
@@ -151,103 +238,6 @@
       "title": "Show HN: Counting tree rotations without rotating the tree",
       "link": "https://enesunal.github.io/19states/",
       "is_new": true
-    }
-  ],
-  "removed": [
-    {
-      "title": "Tell HN: Claude Is Stopping My Everything",
-      "link": "https://news.ycombinator.com/item?id=51019938",
-      "is_new": true
-    },
-    {
-      "title": "GLM-5.4 Weights Released",
-      "link": "https://huggingface.co/zai-org/GLM-5.4",
-      "is_new": true
-    },
-    {
-      "title": "Digikey Dynamic Pricing",
-      "link": "https://news.ycombinator.com/item?id=51023937",
-      "is_new": true
-    },
-    {
-      "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
-      "link": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
-      "is_new": true
-    },
-    {
-      "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
-      "link": "https://news.ycombinator.com/item?id=51020354",
-      "is_new": true
-    },
-    {
-      "title": "What Claude 3D Builds produces",
-      "link": "https://compilecad.com/claude-3d-builds",
-      "is_new": true
-    },
-    {
-      "title": "UTM 5 brings snapshots and disposable VMs to Apple Virtualization",
-      "link": "https://github.com/utmapp/UTM/releases/tag/v5.0.8",
-      "is_new": false
-    },
-    {
-      "title": "Making sense of Anthropic's crypto dump",
-      "link": "https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump/",
-      "is_new": true
-    },
-    {
-      "title": "The PhD System in Mathematics",
-      "link": "https://xenaproject.wordpress.com/2026/12/22/the-langlands-lab/",
-      "is_new": true
-    },
-    {
-      "title": "Show HN: Cubicles",
-      "link": "https://karimmaassen.com/cubicles/",
-      "is_new": true
-    },
-    {
-      "title": "Walkable Library of Alexandria (48 BC) in 154 KB of Procedural Three.js",
-      "link": "https://sunfield.dev/alexandria",
-      "is_new": true
-    },
-    {
-      "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
-      "link": "https://news.ycombinator.com/item?id=51016411",
-      "is_new": false
-    },
-    {
-      "title": "Using GitHub from IPv6-only hosts",
-      "link": "https://bitblueten.de/posts/2026-01-24-github-ipv6/",
-      "is_new": true
-    },
-    {
-      "title": "Merkle Trees: One Key for Many Signatures (Hash-based signatures, part 2)",
-      "link": "https://upcoder.com/24/merkle-trees-one-key-for-many-signatures/",
-      "is_new": true
-    },
-    {
-      "title": "How the Clipboard Works (2022)",
-      "link": "https://whynothugo.nl/journal/2022/10/21/how-the-clipboard-works/",
-      "is_new": true
-    },
-    {
-      "title": "Targeted model compression leads to compute multipliers",
-      "link": "https://www.doubleai.com/research/compression-and-mechanistic-intervention",
-      "is_new": true
-    },
-    {
-      "title": "Starship Caught",
-      "link": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
-      "is_new": false
-    },
-    {
-      "title": "Building a Flying Whale",
-      "link": "https://uzupan.com/projects/flying-whale/",
-      "is_new": true
-    },
-    {
-      "title": "Tell HN: Upvote interesting stories on /newest",
-      "link": "https://news.ycombinator.com/item?id=51008888",
-      "is_new": false
     }
   ]
 }
