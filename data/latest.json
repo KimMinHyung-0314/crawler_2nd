@@ -1,27 +1,159 @@
 {
-  "crawled_at": "2026-12-26 02:01",
-  "prev_crawled_at": "2026-12-25 18:50",
+  "crawled_at": "2026-12-26 07:26",
+  "prev_crawled_at": "2026-12-26 02:01",
   "items": [
+    {
+      "title": "Freenet 1.0",
+      "link": "https://freenet.org/about/news/freenet-1-0/",
+      "is_new": true
+    },
+    {
+      "title": "Inference Cooperative",
+      "link": "https://docs.inference.coop/",
+      "is_new": false
+    },
+    {
+      "title": "I Built a Ruby Compiler",
+      "link": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/",
+      "is_new": true
+    },
+    {
+      "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
+      "link": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
+      "is_new": true
+    },
+    {
+      "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
+      "link": "https://github.com/daedlock/hyperbox",
+      "is_new": true
+    },
+    {
+      "title": "World's largest telescope dome perform its first half-turn",
+      "link": "https://nautil.us/check-out-the-worlds-largest-telescope-dome-perform-its-first-ever-half-turn-1287912",
+      "is_new": true
+    },
+    {
+      "title": "Challenging projects every programmer should try (2019)",
+      "link": "https://austinhenley.com/blog/challengingprojects.html",
+      "is_new": true
+    },
+    {
+      "title": "/visualize (open-source skill to visualize anything)",
+      "link": "https://aaryan1524.github.io/Visualize/",
+      "is_new": true
+    },
+    {
+      "title": "Show HN: Rogue – Edit open-weight language models without using a refusal vector",
+      "link": "https://github.com/italianconcerto/roguelm",
+      "is_new": true
+    },
+    {
+      "title": "The Teletext Museum",
+      "link": "https://teletext.mb21.co.uk/",
+      "is_new": true
+    },
+    {
+      "title": "Post-Millennium Problem 1",
+      "link": "https://johncarlosbaez.wordpress.com/2026/12/25/post-millennium-problem-1/",
+      "is_new": true
+    },
     {
       "title": "Found a backdoor on my NixOS laptop",
       "link": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
-      "is_new": true
+      "is_new": false
     },
     {
       "title": "The Grug Brained Developer (2022)",
       "link": "https://grugbrain.dev/",
+      "is_new": false
+    },
+    {
+      "title": "Hy4.1 Flash",
+      "link": "https://github.com/Tencent-Hunyuan/Hy4.1-flash",
       "is_new": true
     },
     {
-      "title": "Inference Cooperative is AI under users' control",
-      "link": "https://docs.inference.coop/",
+      "title": "A proposal for a new KDE design system",
+      "link": "https://thelibre.news/a-proposal-for-a-new-kde-styling-system/",
+      "is_new": true
+    },
+    {
+      "title": "Recreation of the EIM-1 wedding alignment incident",
+      "link": "https://heartofthelake.art/",
+      "is_new": true
+    },
+    {
+      "title": "Why does England have green belts?",
+      "link": "https://worksinprogress.co/issue/why-does-england-have-green-belts/",
       "is_new": true
     },
     {
       "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
       "link": "https://news.ycombinator.com/item?id=51050528",
+      "is_new": false
+    },
+    {
+      "title": "Show HN: Rejigged - New Designs from Technic sets you already own",
+      "link": "https://rejigged.app/",
       "is_new": true
     },
+    {
+      "title": "How Google builds a data center supply chain AI platform with ADK and MCP",
+      "link": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/",
+      "is_new": true
+    },
+    {
+      "title": "What makes a quantum programming language?",
+      "link": "https://abhamra.com/blog/what-makes-a-quantum-pl/",
+      "is_new": true
+    },
+    {
+      "title": "Jev 1.16",
+      "link": "https://typesafe.ai/blog/jev-1-16",
+      "is_new": true
+    },
+    {
+      "title": "C-Portify: USB-B to USB-C conversion kit",
+      "link": "https://github.com/1c3d1v3r/C-Portify",
+      "is_new": true
+    },
+    {
+      "title": "Leonard Bernstein – What is a Melody? [video]",
+      "link": "https://www.youtube.com/watch?v=rytQgMhjh5I",
+      "is_new": true
+    },
+    {
+      "title": "Ask HN: Christmas HN Edition?",
+      "link": "https://news.ycombinator.com/item?id=51050983",
+      "is_new": false
+    },
+    {
+      "title": "A V.92 software modem that connects to real modems, plus the BBS",
+      "link": "https://github.com/D-Modem",
+      "is_new": true
+    },
+    {
+      "title": "Ladybird 2026.52.0 (alpha); password manager improvements, among others",
+      "link": "https://github.com/LadybirdBrowser/ladybird/releases/tag/2026.52.0",
+      "is_new": false
+    },
+    {
+      "title": "A programmable 3D Christmas tree with 1000 lights inspired by Matt Parker",
+      "link": "https://progklub.si/news/programmable-christmas-tree/",
+      "is_new": true
+    },
+    {
+      "title": "Show HN: Zr – Ruby compiler written in Ruby",
+      "link": "https://github.com/ryanseys/zr",
+      "is_new": true
+    },
+    {
+      "title": "Show HN: Microsprite – Pixel art editor with Godot/Phaser export and MCP",
+      "link": "https://microsprite.com/",
+      "is_new": true
+    }
+  ],
+  "removed": [
     {
       "title": "KFC Japan breach exposes up to 17.45M app accounts",
       "link": "https://japan.kfc.co.jp/news_release/8208",
@@ -45,11 +177,6 @@
     {
       "title": "What's New in Ruby 4.1, Compared with Ruby 4.0 and 3.4",
       "link": "https://codewithrails.com/blog/ruby-4-1-whats-new/",
-      "is_new": true
-    },
-    {
-      "title": "Christmas HN Edition?",
-      "link": "https://news.ycombinator.com/item?id=51050983",
       "is_new": true
     },
     {
@@ -91,11 +218,6 @@
       "title": "What's New in Ruby 4.1",
       "link": "https://nithinbekal.com/posts/ruby-4-1/",
       "is_new": false
-    },
-    {
-      "title": "Ladybird 2026.52.0 (alpha); password manager improvements, among others",
-      "link": "https://github.com/LadybirdBrowser/ladybird/releases/tag/2026.52.0",
-      "is_new": true
     },
     {
       "title": "Ask HN: Cyberattacks and data breaches – what do you do?",
@@ -151,98 +273,6 @@
       "title": "Zerotier Data Security Incident",
       "link": "https://status.zerotier.com/posts/details/PEAUZTB",
       "is_new": false
-    }
-  ],
-  "removed": [
-    {
-      "title": "Regolith: Productivity focused desktop environment for Debian and Ubuntu Linux",
-      "link": "https://regolith-desktop.com/",
-      "is_new": true
-    },
-    {
-      "title": "Evenlab, a new color space",
-      "link": "https://meetevenlab.vercel.app/",
-      "is_new": true
-    },
-    {
-      "title": "Shellvetica",
-      "link": "https://eieio.games/shellvetica/",
-      "is_new": false
-    },
-    {
-      "title": "The hard problem of consciousness doesn't correlate with anything",
-      "link": "https://www.astralcodexten.com/p/the-hard-problem-of-consciousness",
-      "is_new": false
-    },
-    {
-      "title": "The CIA Station in Mexico: The Last JFK Assassination Records Secrets",
-      "link": "https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records",
-      "is_new": false
-    },
-    {
-      "title": "For decades, he unclogged Mexico City's sewers. No one wants to replace him",
-      "link": "https://www.nytimes.com/2026/12/23/world/americas/mexico-city-sewer-drains-diver.html",
-      "is_new": false
-    },
-    {
-      "title": "Show HN: Say Sans – see how English sounds",
-      "link": "https://adam.am/saysans/",
-      "is_new": false
-    },
-    {
-      "title": "Roc is sans-io",
-      "link": "https://arjunbajaj.com/roc-is-sans-io/",
-      "is_new": false
-    },
-    {
-      "title": "The IBM mainframe: How it runs and why it survives (2023)",
-      "link": "https://arstechnica.com/information-technology/2023/07/the-ibm-mainframe-how-it-runs-and-why-it-survives/",
-      "is_new": false
-    },
-    {
-      "title": "I built a live commentator for my kids' table hockey game",
-      "link": "https://simedw.com/2026/12/23/tinyrink-ice-hockey/",
-      "is_new": false
-    },
-    {
-      "title": "I spent three months investigating Pangram's false positives",
-      "link": "https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector/",
-      "is_new": false
-    },
-    {
-      "title": "Windows 3.1 source code from OS/2 leaked",
-      "link": "https://archive.org/details/ibm-os2-v2.x-windows-3.1-source-code",
-      "is_new": true
-    },
-    {
-      "title": "An Ode to Header Files (2025)",
-      "link": "https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html",
-      "is_new": false
-    },
-    {
-      "title": "Cutting files is a broken abstraction",
-      "link": "https://whynothugo.nl/journal/2026/10/04/cutting-files-is-a-broken-abstraction/",
-      "is_new": false
-    },
-    {
-      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
-      "link": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
-      "is_new": false
-    },
-    {
-      "title": "Meta's legal exposure for spammy ads isn't going away quickly",
-      "link": "https://blog.ericgoldman.org/archives/2026/12/metas-legal-exposure-for-spammy-ads-isnt-going-away-quickly.htm",
-      "is_new": false
-    },
-    {
-      "title": "Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti",
-      "link": "https://mackgrenfell.com/berlin-wall",
-      "is_new": false
-    },
-    {
-      "title": "The Langlands Lab",
-      "link": "https://xenaproject.wordpress.com/2026/12/22/the-langlands-lab/",
-      "is_new": true
     }
   ]
 }
