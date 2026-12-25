@@ -1,6 +1,6 @@
 {
-  "crawled_at": "2026-12-25 11:07",
-  "prev_crawled_at": "2026-12-25 06:54",
+  "crawled_at": "2026-12-25 18:50",
+  "prev_crawled_at": "2026-12-25 11:07",
   "items": [
     {
       "title": "Open-source AI backers are organizing for a Washington fight",
@@ -8,9 +8,19 @@
       "is_new": false
     },
     {
+      "title": "Opus had silently removed full protein sequences from our mutation SFT data",
+      "link": "https://twitter.com/wufang40615703/status/2136311263143874671",
+      "is_new": true
+    },
+    {
       "title": "Getting Started with Open Models",
       "link": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
       "is_new": false
+    },
+    {
+      "title": "What's New in Ruby 4.1",
+      "link": "https://nithinbekal.com/posts/ruby-4-1/",
+      "is_new": true
     },
     {
       "title": "Backdoor in upstream anacron since Dec 2025",
@@ -18,13 +28,28 @@
       "is_new": false
     },
     {
-      "title": "A full 0-click AirDrop chain from a TLS bug",
-      "link": "https://calif.io/research/airdrop",
+      "title": "Regolith: Productivity focused desktop environment for Debian and Ubuntu Linux",
+      "link": "https://regolith-desktop.com/",
       "is_new": true
     },
     {
-      "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
-      "link": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
+      "title": "A full 0-click AirDrop chain from a TLS bug",
+      "link": "https://calif.io/research/airdrop",
+      "is_new": false
+    },
+    {
+      "title": "Evenlab, a new color space",
+      "link": "https://meetevenlab.vercel.app/",
+      "is_new": true
+    },
+    {
+      "title": "Zerotier Data Security Incident",
+      "link": "https://status.zerotier.com/posts/details/PEAUZTB",
+      "is_new": true
+    },
+    {
+      "title": "Tell HN: Merry Christmas",
+      "link": "https://news.ycombinator.com/item?id=51039205",
       "is_new": false
     },
     {
@@ -33,13 +58,28 @@
       "is_new": false
     },
     {
-      "title": "The hard problem of consciousness doesn't correlate with anything",
-      "link": "https://www.astralcodexten.com/p/the-hard-problem-of-consciousness",
+      "title": "CollectWise (YC F24) Is Hiring",
+      "link": "https://www.ycombinator.com/companies/collectwise/jobs/uKvLGxS-senior-software-engineer-machine-learning-infrastructure",
+      "is_new": true
+    },
+    {
+      "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
+      "link": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
       "is_new": false
     },
     {
-      "title": "Roc is sans-io",
-      "link": "https://arjunbajaj.com/roc-is-sans-io/",
+      "title": "Anacron was backdoored, what now",
+      "link": "https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/",
+      "is_new": true
+    },
+    {
+      "title": "Shellvetica",
+      "link": "https://eieio.games/shellvetica/",
+      "is_new": false
+    },
+    {
+      "title": "The hard problem of consciousness doesn't correlate with anything",
+      "link": "https://www.astralcodexten.com/p/the-hard-problem-of-consciousness",
       "is_new": false
     },
     {
@@ -48,9 +88,9 @@
       "is_new": false
     },
     {
-      "title": "Meta's Legal Exposure for Spammy Ads Isn't Going Away Quickly",
-      "link": "https://blog.ericgoldman.org/archives/2026/12/metas-legal-exposure-for-spammy-ads-isnt-going-away-quickly.htm",
-      "is_new": true
+      "title": "For decades, he unclogged Mexico City's sewers. No one wants to replace him",
+      "link": "https://www.nytimes.com/2026/12/23/world/americas/mexico-city-sewer-drains-diver.html",
+      "is_new": false
     },
     {
       "title": "Show HN: Say Sans – see how English sounds",
@@ -58,28 +98,8 @@
       "is_new": false
     },
     {
-      "title": "For decades, he unclogged Mexico City's sewers. No one wants to replace him",
-      "link": "https://www.nytimes.com/2026/12/23/world/americas/mexico-city-sewer-drains-diver.html",
-      "is_new": false
-    },
-    {
-      "title": "An Ode to Header Files",
-      "link": "https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html",
-      "is_new": false
-    },
-    {
-      "title": "Shellvetica",
-      "link": "https://eieio.games/shellvetica/",
-      "is_new": false
-    },
-    {
-      "title": "I spent three months investigating Pangram's false positives",
-      "link": "https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector/",
-      "is_new": true
-    },
-    {
-      "title": "Cutting files is a broken abstraction",
-      "link": "https://whynothugo.nl/journal/2026/10/04/cutting-files-is-a-broken-abstraction/",
+      "title": "Roc is sans-io",
+      "link": "https://arjunbajaj.com/roc-is-sans-io/",
       "is_new": false
     },
     {
@@ -93,6 +113,48 @@
       "is_new": false
     },
     {
+      "title": "I spent three months investigating Pangram's false positives",
+      "link": "https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector/",
+      "is_new": false
+    },
+    {
+      "title": "Windows 3.1 source code from OS/2 leaked",
+      "link": "https://archive.org/details/ibm-os2-v2.x-windows-3.1-source-code",
+      "is_new": true
+    },
+    {
+      "title": "An Ode to Header Files (2025)",
+      "link": "https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html",
+      "is_new": false
+    },
+    {
+      "title": "Cutting files is a broken abstraction",
+      "link": "https://whynothugo.nl/journal/2026/10/04/cutting-files-is-a-broken-abstraction/",
+      "is_new": false
+    },
+    {
+      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+      "link": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+      "is_new": false
+    },
+    {
+      "title": "Meta's legal exposure for spammy ads isn't going away quickly",
+      "link": "https://blog.ericgoldman.org/archives/2026/12/metas-legal-exposure-for-spammy-ads-isnt-going-away-quickly.htm",
+      "is_new": false
+    },
+    {
+      "title": "Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti",
+      "link": "https://mackgrenfell.com/berlin-wall",
+      "is_new": false
+    },
+    {
+      "title": "The Langlands Lab",
+      "link": "https://xenaproject.wordpress.com/2026/12/22/the-langlands-lab/",
+      "is_new": true
+    }
+  ],
+  "removed": [
+    {
       "title": "The App Store and the end of software scarcity",
       "link": "https://www.manton.org/2026/12/24/the-app-store-and-the.html",
       "is_new": true
@@ -101,11 +163,6 @@
       "title": "Amazon Makes Its Pregnant Workers Hoist, Haul, and Strain in Violation",
       "link": "https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/",
       "is_new": true
-    },
-    {
-      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
-      "link": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
-      "is_new": false
     },
     {
       "title": "Show HN: Wikimile: Pokémon Go for Wikipedia",
@@ -128,11 +185,6 @@
       "is_new": true
     },
     {
-      "title": "Tell HN: Merry Christmas",
-      "link": "https://news.ycombinator.com/item?id=51039205",
-      "is_new": false
-    },
-    {
       "title": "Ask HN: Anyone here run A/B tests in physical stores?",
       "link": "https://news.ycombinator.com/item?id=51018893",
       "is_new": false
@@ -145,48 +197,6 @@
     {
       "title": "NitroUI builds native iOS and Android apps with React and TypeScript",
       "link": "https://github.com/margelo/nitro-ui",
-      "is_new": false
-    },
-    {
-      "title": "Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti",
-      "link": "https://mackgrenfell.com/berlin-wall",
-      "is_new": false
-    }
-  ],
-  "removed": [
-    {
-      "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
-      "link": "https://github.com/openai/codex/issues/70477",
-      "is_new": true
-    },
-    {
-      "title": "Tell HN: Merry Christmas",
-      "link": "https://news.ycombinator.com/item?id=51042923",
-      "is_new": true
-    },
-    {
-      "title": "A surgery could help prosthetics feel like a natural extension of the body",
-      "link": "https://www.statnews.com/2026/12/23/muscle-surgery-prosthetic-limb-embodiment-hugh-herr-mit-lab/",
-      "is_new": true
-    },
-    {
-      "title": "US ambassador to Belgium threatens country",
-      "link": "https://thehill.com/homenews/administration/6300478-white-warns-belgium-f-35-purchase/",
-      "is_new": true
-    },
-    {
-      "title": "Einstein and Gödel, Reversed",
-      "link": "https://mikecaulfield.substack.com/p/einstein-and-godel-reversed",
-      "is_new": true
-    },
-    {
-      "title": "Anatomy of a Shakespeare Discovery",
-      "link": "https://www.folger.edu/blogs/shakespeare-and-beyond/anatomy-of-a-shakespeare-discovery/",
-      "is_new": true
-    },
-    {
-      "title": "White-tailed deer glow under UV light, generating photoluminescence",
-      "link": "https://news.uga.edu/glowing-deer/",
       "is_new": false
     }
   ]
