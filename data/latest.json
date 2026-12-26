@@ -1,10 +1,30 @@
 {
-  "crawled_at": "2026-12-26 07:26",
-  "prev_crawled_at": "2026-12-26 02:01",
+  "crawled_at": "2026-12-26 11:43",
+  "prev_crawled_at": "2026-12-26 07:26",
   "items": [
     {
       "title": "Freenet 1.0",
       "link": "https://freenet.org/about/news/freenet-1-0/",
+      "is_new": false
+    },
+    {
+      "title": "Dolphin Progress Release 2612",
+      "link": "https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/",
+      "is_new": true
+    },
+    {
+      "title": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
+      "link": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6",
+      "is_new": true
+    },
+    {
+      "title": "Ask HN: What fiction books have you been reading in 2026?",
+      "link": "https://news.ycombinator.com/item?id=51053147",
+      "is_new": true
+    },
+    {
+      "title": "Evil Attractor States in LLMs",
+      "link": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
       "is_new": true
     },
     {
@@ -13,53 +33,33 @@
       "is_new": false
     },
     {
-      "title": "I Built a Ruby Compiler",
-      "link": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/",
+      "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
+      "link": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
+      "is_new": false
+    },
+    {
+      "title": "150 Years of the Telephone",
+      "link": "https://spectrum.ieee.org/ieee-150-years-telephone",
       "is_new": true
     },
     {
-      "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
-      "link": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
-      "is_new": true
+      "title": "I Built a Ruby Compiler",
+      "link": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/",
+      "is_new": false
     },
     {
       "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
       "link": "https://github.com/daedlock/hyperbox",
+      "is_new": false
+    },
+    {
+      "title": "Thin NbP wires outperform copper in computer chips – ASM International",
+      "link": "https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/",
       "is_new": true
     },
     {
       "title": "World's largest telescope dome perform its first half-turn",
       "link": "https://nautil.us/check-out-the-worlds-largest-telescope-dome-perform-its-first-ever-half-turn-1287912",
-      "is_new": true
-    },
-    {
-      "title": "Challenging projects every programmer should try (2019)",
-      "link": "https://austinhenley.com/blog/challengingprojects.html",
-      "is_new": true
-    },
-    {
-      "title": "/visualize (open-source skill to visualize anything)",
-      "link": "https://aaryan1524.github.io/Visualize/",
-      "is_new": true
-    },
-    {
-      "title": "Show HN: Rogue – Edit open-weight language models without using a refusal vector",
-      "link": "https://github.com/italianconcerto/roguelm",
-      "is_new": true
-    },
-    {
-      "title": "The Teletext Museum",
-      "link": "https://teletext.mb21.co.uk/",
-      "is_new": true
-    },
-    {
-      "title": "Post-Millennium Problem 1",
-      "link": "https://johncarlosbaez.wordpress.com/2026/12/25/post-millennium-problem-1/",
-      "is_new": true
-    },
-    {
-      "title": "Found a backdoor on my NixOS laptop",
-      "link": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
       "is_new": false
     },
     {
@@ -68,13 +68,95 @@
       "is_new": false
     },
     {
-      "title": "Hy4.1 Flash",
-      "link": "https://github.com/Tencent-Hunyuan/Hy4.1-flash",
+      "title": "A proposal for a new KDE design system",
+      "link": "https://thelibre.news/a-proposal-for-a-new-kde-styling-system/",
+      "is_new": false
+    },
+    {
+      "title": "The Teletext Museum",
+      "link": "https://teletext.mb21.co.uk/",
+      "is_new": false
+    },
+    {
+      "title": "Challenging projects every programmer should try (2019)",
+      "link": "https://austinhenley.com/blog/challengingprojects.html",
+      "is_new": false
+    },
+    {
+      "title": "Post-Millennium Problem 1",
+      "link": "https://johncarlosbaez.wordpress.com/2026/12/25/post-millennium-problem-1/",
+      "is_new": false
+    },
+    {
+      "title": "Found a backdoor on my NixOS laptop",
+      "link": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
+      "is_new": false
+    },
+    {
+      "title": "Bash is the only tool a coding agent needs",
+      "link": "https://ytimesy.com/blog/bash-only",
       "is_new": true
     },
     {
-      "title": "A proposal for a new KDE design system",
-      "link": "https://thelibre.news/a-proposal-for-a-new-kde-styling-system/",
+      "title": "C-Portify: USB-B to USB-C conversion kit",
+      "link": "https://github.com/1c3d1v3r/C-Portify",
+      "is_new": false
+    },
+    {
+      "title": "Leonard Bernstein – What is a Melody? [video]",
+      "link": "https://www.youtube.com/watch?v=rytQgMhjh5I",
+      "is_new": false
+    },
+    {
+      "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+      "link": "https://news.ycombinator.com/item?id=51050528",
+      "is_new": false
+    },
+    {
+      "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+      "link": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+      "is_new": true
+    },
+    {
+      "title": "Hardening Neural Networks for Space",
+      "link": "https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/",
+      "is_new": true
+    },
+    {
+      "title": "How Google builds a data center supply chain AI platform with ADK and MCP",
+      "link": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/",
+      "is_new": false
+    },
+    {
+      "title": "Hy4.1 Flash",
+      "link": "https://github.com/Tencent-Hunyuan/Hy4.1-flash",
+      "is_new": false
+    },
+    {
+      "title": "Show HN: Rogue – Edit open-weight language models without using a refusal vector",
+      "link": "https://github.com/italianconcerto/roguelm",
+      "is_new": false
+    },
+    {
+      "title": "A V.92 software modem that connects to real modems, plus the BBS",
+      "link": "https://github.com/D-Modem",
+      "is_new": false
+    },
+    {
+      "title": "Show HN: Rejigged - New Designs from Technic sets you already own",
+      "link": "https://rejigged.app/",
+      "is_new": false
+    },
+    {
+      "title": "Ladybird 2026.52.0 (alpha); password manager improvements, among others",
+      "link": "https://github.com/LadybirdBrowser/ladybird/releases/tag/2026.52.0",
+      "is_new": false
+    }
+  ],
+  "removed": [
+    {
+      "title": "/visualize (open-source skill to visualize anything)",
+      "link": "https://aaryan1524.github.io/Visualize/",
       "is_new": true
     },
     {
@@ -88,21 +170,6 @@
       "is_new": true
     },
     {
-      "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
-      "link": "https://news.ycombinator.com/item?id=51050528",
-      "is_new": false
-    },
-    {
-      "title": "Show HN: Rejigged - New Designs from Technic sets you already own",
-      "link": "https://rejigged.app/",
-      "is_new": true
-    },
-    {
-      "title": "How Google builds a data center supply chain AI platform with ADK and MCP",
-      "link": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/",
-      "is_new": true
-    },
-    {
       "title": "What makes a quantum programming language?",
       "link": "https://abhamra.com/blog/what-makes-a-quantum-pl/",
       "is_new": true
@@ -113,28 +180,8 @@
       "is_new": true
     },
     {
-      "title": "C-Portify: USB-B to USB-C conversion kit",
-      "link": "https://github.com/1c3d1v3r/C-Portify",
-      "is_new": true
-    },
-    {
-      "title": "Leonard Bernstein – What is a Melody? [video]",
-      "link": "https://www.youtube.com/watch?v=rytQgMhjh5I",
-      "is_new": true
-    },
-    {
       "title": "Ask HN: Christmas HN Edition?",
       "link": "https://news.ycombinator.com/item?id=51050983",
-      "is_new": false
-    },
-    {
-      "title": "A V.92 software modem that connects to real modems, plus the BBS",
-      "link": "https://github.com/D-Modem",
-      "is_new": true
-    },
-    {
-      "title": "Ladybird 2026.52.0 (alpha); password manager improvements, among others",
-      "link": "https://github.com/LadybirdBrowser/ladybird/releases/tag/2026.52.0",
       "is_new": false
     },
     {
@@ -151,128 +198,6 @@
       "title": "Show HN: Microsprite – Pixel art editor with Godot/Phaser export and MCP",
       "link": "https://microsprite.com/",
       "is_new": true
-    }
-  ],
-  "removed": [
-    {
-      "title": "KFC Japan breach exposes up to 17.45M app accounts",
-      "link": "https://japan.kfc.co.jp/news_release/8208",
-      "is_new": true
-    },
-    {
-      "title": "Opus disagreed with my decisions changed my project and lied about it",
-      "link": "https://twitter.com/ky__zo/status/2136193907243286847",
-      "is_new": true
-    },
-    {
-      "title": "France suspends online fine payments after ANSSI confirms compromise",
-      "link": "https://hol.org/blog/france-antai-amendes-fine-payment-suspended",
-      "is_new": true
-    },
-    {
-      "title": "Open-source AI backers are organizing for a Washington fight",
-      "link": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
-      "is_new": false
-    },
-    {
-      "title": "What's New in Ruby 4.1, Compared with Ruby 4.0 and 3.4",
-      "link": "https://codewithrails.com/blog/ruby-4-1-whats-new/",
-      "is_new": true
-    },
-    {
-      "title": "Coinbase Hack – $80M+ Stolen",
-      "link": "https://crypto.news/coinbase-confirms-corporate-funds-theft/",
-      "is_new": true
-    },
-    {
-      "title": "Getting Started with Open Models",
-      "link": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
-      "is_new": false
-    },
-    {
-      "title": "The Grug Brained AI-Developer: An LLM Appendix (2025)",
-      "link": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
-      "is_new": true
-    },
-    {
-      "title": "Opus had silently removed full protein sequences from our mutation SFT data",
-      "link": "https://twitter.com/wufang40615703/status/2136311263143874671",
-      "is_new": false
-    },
-    {
-      "title": "Tell HN: Bitbucket deleted my years old repositories without warning",
-      "link": "https://news.ycombinator.com/item?id=51048950",
-      "is_new": true
-    },
-    {
-      "title": "Backdoor in upstream anacron since Dec 2025",
-      "link": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
-      "is_new": false
-    },
-    {
-      "title": "Show HN: Swift Native – iOS and Android apps in Swift with hot reload",
-      "link": "https://github.com/cl3m/swift-native",
-      "is_new": true
-    },
-    {
-      "title": "What's New in Ruby 4.1",
-      "link": "https://nithinbekal.com/posts/ruby-4-1/",
-      "is_new": false
-    },
-    {
-      "title": "Ask HN: Cyberattacks and data breaches – what do you do?",
-      "link": "https://news.ycombinator.com/item?id=51050386",
-      "is_new": true
-    },
-    {
-      "title": "Anacron was backdoored, what now",
-      "link": "https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/",
-      "is_new": false
-    },
-    {
-      "title": "Series of failures caused measles epidemic, killed more than 1400 in Bangladesh",
-      "link": "https://www.science.org/content/article/series-failures-caused-measles-epidemic-killed-more-1400-children-bangladesh",
-      "is_new": true
-    },
-    {
-      "title": "A full 0-click AirDrop chain from a TLS bug",
-      "link": "https://calif.io/research/airdrop",
-      "is_new": false
-    },
-    {
-      "title": "Tell HN: Merry Christmas",
-      "link": "https://news.ycombinator.com/item?id=51039205",
-      "is_new": false
-    },
-    {
-      "title": "How Perplexity made sessions faster",
-      "link": "https://www.perplexity.ai/hub/blog/how-perplexity-made-sessions-faster",
-      "is_new": true
-    },
-    {
-      "title": "CollectWise (YC F24) Is Hiring",
-      "link": "https://www.ycombinator.com/companies/collectwise/jobs/uKvLGxS-senior-software-engineer-machine-learning-infrastructure",
-      "is_new": false
-    },
-    {
-      "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
-      "link": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
-      "is_new": false
-    },
-    {
-      "title": "Cohere and AlephAlpha Merged",
-      "link": "https://cohere.com/blog/cohere-and-aleph-alpha-complete-business-combination",
-      "is_new": true
-    },
-    {
-      "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
-      "link": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
-      "is_new": false
-    },
-    {
-      "title": "Zerotier Data Security Incident",
-      "link": "https://status.zerotier.com/posts/details/PEAUZTB",
-      "is_new": false
     }
   ]
 }
