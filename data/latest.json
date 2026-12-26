@@ -1,6 +1,6 @@
 {
-  "crawled_at": "2026-12-26 11:43",
-  "prev_crawled_at": "2026-12-26 07:26",
+  "crawled_at": "2026-12-26 18:22",
+  "prev_crawled_at": "2026-12-26 11:43",
   "items": [
     {
       "title": "Freenet 1.0",
@@ -8,24 +8,34 @@
       "is_new": false
     },
     {
-      "title": "Dolphin Progress Release 2612",
-      "link": "https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/",
-      "is_new": true
-    },
-    {
-      "title": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
-      "link": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6",
-      "is_new": true
-    },
-    {
       "title": "Ask HN: What fiction books have you been reading in 2026?",
       "link": "https://news.ycombinator.com/item?id=51053147",
+      "is_new": false
+    },
+    {
+      "title": "Abandonment of safe medical advice by LLMs under patient resistance",
+      "link": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
       "is_new": true
     },
     {
-      "title": "Evil Attractor States in LLMs",
-      "link": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
+      "title": "Happy Eyeballs v3 in Firefox",
+      "link": "https://datatracker.ietf.org/meeting/125/materials/slides-125-happy-hev3-in-firefox-00",
       "is_new": true
+    },
+    {
+      "title": "End of an Era",
+      "link": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era",
+      "is_new": true
+    },
+    {
+      "title": "Bookworm is a 3D PDF reader",
+      "link": "https://github.com/resarytrew/bookworm",
+      "is_new": true
+    },
+    {
+      "title": "Thin NbP wires outperform copper in computer chips",
+      "link": "https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/",
+      "is_new": false
     },
     {
       "title": "Inference Cooperative",
@@ -38,29 +48,9 @@
       "is_new": false
     },
     {
-      "title": "150 Years of the Telephone",
-      "link": "https://spectrum.ieee.org/ieee-150-years-telephone",
+      "title": "In-browser STM32 bare metal Arduino-like IDE",
+      "link": "https://www.eevblog.com/forum/microcontrollers/in-browser-stm32-bare-metal-ide/",
       "is_new": true
-    },
-    {
-      "title": "I Built a Ruby Compiler",
-      "link": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/",
-      "is_new": false
-    },
-    {
-      "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
-      "link": "https://github.com/daedlock/hyperbox",
-      "is_new": false
-    },
-    {
-      "title": "Thin NbP wires outperform copper in computer chips – ASM International",
-      "link": "https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/",
-      "is_new": true
-    },
-    {
-      "title": "World's largest telescope dome perform its first half-turn",
-      "link": "https://nautil.us/check-out-the-worlds-largest-telescope-dome-perform-its-first-ever-half-turn-1287912",
-      "is_new": false
     },
     {
       "title": "The Grug Brained Developer (2022)",
@@ -73,13 +63,33 @@
       "is_new": false
     },
     {
-      "title": "The Teletext Museum",
-      "link": "https://teletext.mb21.co.uk/",
+      "title": "I Built a Ruby Compiler",
+      "link": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/",
       "is_new": false
     },
     {
-      "title": "Challenging projects every programmer should try (2019)",
-      "link": "https://austinhenley.com/blog/challengingprojects.html",
+      "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
+      "link": "https://github.com/daedlock/hyperbox",
+      "is_new": false
+    },
+    {
+      "title": "150 Years of the Telephone",
+      "link": "https://spectrum.ieee.org/ieee-150-years-telephone",
+      "is_new": false
+    },
+    {
+      "title": "SonicBoom-v0.2.0, Vulkan and compacted SBoM",
+      "link": "https://hardenedvault.com/articles/sonicboom-v0-2-0",
+      "is_new": true
+    },
+    {
+      "title": "World's largest telescope dome perform its first half-turn",
+      "link": "https://nautil.us/check-out-the-worlds-largest-telescope-dome-perform-its-first-ever-half-turn-1287912",
+      "is_new": false
+    },
+    {
+      "title": "C-Portify: USB-B to USB-C conversion kit",
+      "link": "https://github.com/1c3d1v3r/C-Portify",
       "is_new": false
     },
     {
@@ -88,23 +98,13 @@
       "is_new": false
     },
     {
-      "title": "Found a backdoor on my NixOS laptop",
-      "link": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
-      "is_new": false
-    },
-    {
-      "title": "Bash is the only tool a coding agent needs",
-      "link": "https://ytimesy.com/blog/bash-only",
-      "is_new": true
-    },
-    {
-      "title": "C-Portify: USB-B to USB-C conversion kit",
-      "link": "https://github.com/1c3d1v3r/C-Portify",
-      "is_new": false
-    },
-    {
       "title": "Leonard Bernstein – What is a Melody? [video]",
       "link": "https://www.youtube.com/watch?v=rytQgMhjh5I",
+      "is_new": false
+    },
+    {
+      "title": "Challenging projects every programmer should try (2019)",
+      "link": "https://austinhenley.com/blog/challengingprojects.html",
       "is_new": false
     },
     {
@@ -113,19 +113,66 @@
       "is_new": false
     },
     {
+      "title": "Evil Attractor States in LLMs",
+      "link": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
+      "is_new": false
+    },
+    {
+      "title": "The Teletext Museum",
+      "link": "https://teletext.mb21.co.uk/",
+      "is_new": false
+    },
+    {
       "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
       "link": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+      "is_new": false
+    },
+    {
+      "title": "Open-source AI backers are organizing for a Washington fight",
+      "link": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
       "is_new": true
     },
     {
-      "title": "Hardening Neural Networks for Space",
-      "link": "https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/",
+      "title": "Found a backdoor on my NixOS laptop",
+      "link": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
+      "is_new": false
+    },
+    {
+      "title": "Shellvetica",
+      "link": "https://eieio.games/shellvetica/",
       "is_new": true
     },
     {
       "title": "How Google builds a data center supply chain AI platform with ADK and MCP",
       "link": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/",
       "is_new": false
+    },
+    {
+      "title": "A V.92 software modem that connects to real modems, plus the BBS",
+      "link": "https://github.com/D-Modem",
+      "is_new": false
+    }
+  ],
+  "removed": [
+    {
+      "title": "Dolphin Progress Release 2612",
+      "link": "https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/",
+      "is_new": true
+    },
+    {
+      "title": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
+      "link": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6",
+      "is_new": true
+    },
+    {
+      "title": "Bash is the only tool a coding agent needs",
+      "link": "https://ytimesy.com/blog/bash-only",
+      "is_new": true
+    },
+    {
+      "title": "Hardening Neural Networks for Space",
+      "link": "https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/",
+      "is_new": true
     },
     {
       "title": "Hy4.1 Flash",
@@ -138,11 +185,6 @@
       "is_new": false
     },
     {
-      "title": "A V.92 software modem that connects to real modems, plus the BBS",
-      "link": "https://github.com/D-Modem",
-      "is_new": false
-    },
-    {
       "title": "Show HN: Rejigged - New Designs from Technic sets you already own",
       "link": "https://rejigged.app/",
       "is_new": false
@@ -151,53 +193,6 @@
       "title": "Ladybird 2026.52.0 (alpha); password manager improvements, among others",
       "link": "https://github.com/LadybirdBrowser/ladybird/releases/tag/2026.52.0",
       "is_new": false
-    }
-  ],
-  "removed": [
-    {
-      "title": "/visualize (open-source skill to visualize anything)",
-      "link": "https://aaryan1524.github.io/Visualize/",
-      "is_new": true
-    },
-    {
-      "title": "Recreation of the EIM-1 wedding alignment incident",
-      "link": "https://heartofthelake.art/",
-      "is_new": true
-    },
-    {
-      "title": "Why does England have green belts?",
-      "link": "https://worksinprogress.co/issue/why-does-england-have-green-belts/",
-      "is_new": true
-    },
-    {
-      "title": "What makes a quantum programming language?",
-      "link": "https://abhamra.com/blog/what-makes-a-quantum-pl/",
-      "is_new": true
-    },
-    {
-      "title": "Jev 1.16",
-      "link": "https://typesafe.ai/blog/jev-1-16",
-      "is_new": true
-    },
-    {
-      "title": "Ask HN: Christmas HN Edition?",
-      "link": "https://news.ycombinator.com/item?id=51050983",
-      "is_new": false
-    },
-    {
-      "title": "A programmable 3D Christmas tree with 1000 lights inspired by Matt Parker",
-      "link": "https://progklub.si/news/programmable-christmas-tree/",
-      "is_new": true
-    },
-    {
-      "title": "Show HN: Zr – Ruby compiler written in Ruby",
-      "link": "https://github.com/ryanseys/zr",
-      "is_new": true
-    },
-    {
-      "title": "Show HN: Microsprite – Pixel art editor with Godot/Phaser export and MCP",
-      "link": "https://microsprite.com/",
-      "is_new": true
     }
   ]
 }
