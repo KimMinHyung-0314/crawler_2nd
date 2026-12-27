@@ -1,20 +1,20 @@
 {
-  "crawled_at": "2026-12-28 04:23",
-  "prev_crawled_at": "2026-12-27 23:11",
+  "crawled_at": "2026-12-28 08:27",
+  "prev_crawled_at": "2026-12-28 04:23",
   "items": [
-    {
-      "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
-      "link": "http://chunkofcoal.com/posts/gpu-json/",
-      "is_new": true
-    },
     {
       "title": "Pulling Up the Ladder, Locking Down the Future",
       "link": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
-      "is_new": true
+      "is_new": false
     },
     {
-      "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
-      "link": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+      "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
+      "link": "http://chunkofcoal.com/posts/gpu-json/",
+      "is_new": false
+    },
+    {
+      "title": "Everything I know about arithmetic tensor geometry",
+      "link": "http://blog.sigfpe.com/2026/12/everything-i-know-about-arithmetic.html",
       "is_new": true
     },
     {
@@ -23,13 +23,28 @@
       "is_new": false
     },
     {
-      "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
-      "link": "https://tinyapps.org/",
-      "is_new": true
+      "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+      "link": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+      "is_new": false
     },
     {
       "title": "Model_Citizens: 40th Chaos Communication Congress",
       "link": "https://events.ccc.de/congress/2026/infos/startpage.html",
+      "is_new": false
+    },
+    {
+      "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
+      "link": "https://tinyapps.org/",
+      "is_new": false
+    },
+    {
+      "title": "US AI Compute to More Than Quintuple by 2028",
+      "link": "https://www.apollo.com/wealth/insights-news/insights/daily-spark/us-ai-compute-to-more-than-quintuple-by-2028",
+      "is_new": true
+    },
+    {
+      "title": "Everything Wrong With Anubis('s default configuration)",
+      "link": "https://hackerdude.tech/vault/Anubis/",
       "is_new": true
     },
     {
@@ -38,9 +53,44 @@
       "is_new": false
     },
     {
+      "title": "New stool test detects 90% of colorectal cancer cases",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
+      "is_new": false
+    },
+    {
+      "title": "Anthropic engineer argues Claude should have conditional lethal authority",
+      "link": "https://x.com/nicodalporto/status/2137242152950452287?Dk=A8h1U4g3ClTyuvbKEsk&s=20",
+      "is_new": true
+    },
+    {
+      "title": "Multimedia patents: MPEG-1, MPEG-2 and MPEG-4 Visual",
+      "link": "https://jbkempf.com/blog/2026/multimedia-patents-mpeg-1-2-4/",
+      "is_new": true
+    },
+    {
+      "title": "AI debt insurance cost surges to record level",
+      "link": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+      "is_new": true
+    },
+    {
+      "title": "Jucheware: The Everyday Software of North Korean IT Workers [video]",
+      "link": "https://media.ccc.de/v/40c3-3595-jucheware-inside-the-everyday-software-of-north-korean-it-workers",
+      "is_new": false
+    },
+    {
+      "title": "My framework for AI-free game dev",
+      "link": "https://www.joelotter.com/posts/2026/12/ai-free-dev/",
+      "is_new": true
+    },
+    {
+      "title": "Frequency Modulation Synthesis",
+      "link": "https://blog.spencersalazar.com/archive/frequency-modulation-synthesis/",
+      "is_new": true
+    },
+    {
       "title": "Predictive store forwarding on Zen 3",
       "link": "https://hexrat.cc/pages/blog/2026_12_23",
-      "is_new": true
+      "is_new": false
     },
     {
       "title": "I spent 4 days trying to fake a human mouse",
@@ -50,17 +100,7 @@
     {
       "title": "Tailremote, a WebRTC desktop streaming that fits on a floppy",
       "link": "https://github.com/LewisOrton/tailremote",
-      "is_new": true
-    },
-    {
-      "title": "Dav1d 1.6.0 Concorde",
-      "link": "https://jbkempf.com/blog/2026/dav1d-1.6.0/",
       "is_new": false
-    },
-    {
-      "title": "Jucheware: The Everyday Software of North Korean IT Workers [video]",
-      "link": "https://media.ccc.de/v/40c3-3595-jucheware-inside-the-everyday-software-of-north-korean-it-workers",
-      "is_new": true
     },
     {
       "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
@@ -70,7 +110,12 @@
     {
       "title": "He was one of the world’s most wanted men, so he bought a west African country",
       "link": "https://pulitzercenter.org/stories/he-was-one-worlds-most-wanted-men-so-he-bought-west-african-country",
-      "is_new": true
+      "is_new": false
+    },
+    {
+      "title": "Dav1d 1.6.0 Concorde",
+      "link": "https://jbkempf.com/blog/2026/dav1d-1.6.0/",
+      "is_new": false
     },
     {
       "title": "Ask HN: What is your favorite deep, elegant, or beautiful explanation?",
@@ -78,28 +123,13 @@
       "is_new": false
     },
     {
-      "title": "Dedicated Cryptanalysis Safeguards for Gemini",
-      "link": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
-      "is_new": true
-    },
-    {
-      "title": "Tell HN: Dot refuses to run sudo, lies about reason",
-      "link": "https://news.ycombinator.com/item?id=51076681",
-      "is_new": true
-    },
-    {
-      "title": "New stool test detects 90% of colorectal cancer cases",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
+      "title": "The anime girl blocking bots from websites",
+      "link": "https://www.keyspace.blog/p/the-anime-girl-protecting-websites",
       "is_new": true
     },
     {
       "title": "Windows 3.1 source code leaked",
       "link": "https://www.osnews.com/story/147188/windows-3-1-source-code-leaked/",
-      "is_new": true
-    },
-    {
-      "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
-      "link": "https://www.nippon.com/en/articles/-/58275",
       "is_new": false
     },
     {
@@ -111,6 +141,28 @@
       "title": "Meta-review identifies what works and what doesn't, to reduce crime and violence",
       "link": "https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and",
       "is_new": false
+    },
+    {
+      "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+      "link": "https://www.nippon.com/en/articles/-/58275",
+      "is_new": false
+    },
+    {
+      "title": "Chinese Puzzle Ball",
+      "link": "https://en.wikipedia.org/wiki/Chinese_puzzle_ball",
+      "is_new": true
+    }
+  ],
+  "removed": [
+    {
+      "title": "Dedicated Cryptanalysis Safeguards for Gemini",
+      "link": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "is_new": true
+    },
+    {
+      "title": "Tell HN: Dot refuses to run sudo, lies about reason",
+      "link": "https://news.ycombinator.com/item?id=51076681",
+      "is_new": true
     },
     {
       "title": "Full Birch and Swinnerton-Dyer Conjecture",
@@ -151,78 +203,6 @@
       "title": "Unraveling the Iridescence of Bird Feathers",
       "link": "https://www.fau.eu/2026/12/news/dem-schillern-der-vogelfedern-auf-der-spur/",
       "is_new": false
-    }
-  ],
-  "removed": [
-    {
-      "title": "\"Goodbye, World \" A funeral for coding",
-      "link": "https://shkspr.mobi/blog/2026/12/goodbye-world-a-funeral-for-coding/",
-      "is_new": true
-    },
-    {
-      "title": "He was one of the World's most wanted men. So he bought a west African country",
-      "link": "https://unwall.app/www.economist.com/interactive/1843/2026/09/18/cocaine-trafficking-sierra-leone",
-      "is_new": true
-    },
-    {
-      "title": "Neural nets, fluids and splats on a 1988 console [video]",
-      "link": "https://twitter.com/gandamu_ml/status/2136341459129565560",
-      "is_new": true
-    },
-    {
-      "title": "Why you should still hire human engineers",
-      "link": "https://www.seangoedecke.com/managers-heres-why-you-should-still-hire-human-engineers/",
-      "is_new": true
-    },
-    {
-      "title": "WorldFlow – Large-scale Text-to-Video Generation in Representation Space",
-      "link": "https://tianxingwu.github.io/pages/WorldFlow/",
-      "is_new": false
-    },
-    {
-      "title": "UK Pirate Radio – Archive of British pirate radio stations",
-      "link": "https://ukpirateradio.co.uk/",
-      "is_new": false
-    },
-    {
-      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
-      "link": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
-      "is_new": false
-    },
-    {
-      "title": "Stryker – What is mutation testing?",
-      "link": "https://stryker-mutator.io/docs/",
-      "is_new": true
-    },
-    {
-      "title": "Revisiting Windows NT circa April 1991",
-      "link": "https://www.pcjs.org/blog/2026/12/21/",
-      "is_new": false
-    },
-    {
-      "title": "The bitter lesson of biology: Compute doesn’t always win",
-      "link": "https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology",
-      "is_new": false
-    },
-    {
-      "title": "ClassicTraffic – traffic camera timelapses from across the United States",
-      "link": "https://classictraffic.fyi/",
-      "is_new": true
-    },
-    {
-      "title": "Pebble mosaic found at the school where Aristotle taught Alexander the Great",
-      "link": "https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/",
-      "is_new": false
-    },
-    {
-      "title": "Is buffer overflow detection already clean in Qwen3-32B?",
-      "link": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b",
-      "is_new": false
-    },
-    {
-      "title": "State of Obsidian 2026",
-      "link": "https://obsidian.md/2026/",
-      "is_new": true
     }
   ]
 }
