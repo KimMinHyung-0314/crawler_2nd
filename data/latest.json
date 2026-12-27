@@ -1,20 +1,65 @@
 {
-  "crawled_at": "2026-12-27 23:11",
-  "prev_crawled_at": "2026-12-27 15:48",
+  "crawled_at": "2026-12-28 04:23",
+  "prev_crawled_at": "2026-12-27 23:11",
   "items": [
     {
-      "title": "New Collision Attacks on SHA-512 (37- and 38-step practical collisions)",
+      "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
+      "link": "http://chunkofcoal.com/posts/gpu-json/",
+      "is_new": true
+    },
+    {
+      "title": "Pulling Up the Ladder, Locking Down the Future",
+      "link": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
+      "is_new": true
+    },
+    {
+      "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+      "link": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+      "is_new": true
+    },
+    {
+      "title": "New Collision Attacks on SHA-512",
       "link": "https://eprint.iacr.org/2026/3595",
+      "is_new": false
+    },
+    {
+      "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
+      "link": "https://tinyapps.org/",
+      "is_new": true
+    },
+    {
+      "title": "Model_Citizens: 40th Chaos Communication Congress",
+      "link": "https://events.ccc.de/congress/2026/infos/startpage.html",
       "is_new": true
     },
     {
       "title": "Asahi Linux Progress Linux 7.4",
       "link": "https://asahilinux.org/2026/12/progress-report-7-4/",
+      "is_new": false
+    },
+    {
+      "title": "Predictive store forwarding on Zen 3",
+      "link": "https://hexrat.cc/pages/blog/2026_12_23",
+      "is_new": true
+    },
+    {
+      "title": "I spent 4 days trying to fake a human mouse",
+      "link": "https://sylvestre.dev/blog/human-mouse-movement",
+      "is_new": false
+    },
+    {
+      "title": "Tailremote, a WebRTC desktop streaming that fits on a floppy",
+      "link": "https://github.com/LewisOrton/tailremote",
       "is_new": true
     },
     {
       "title": "Dav1d 1.6.0 Concorde",
       "link": "https://jbkempf.com/blog/2026/dav1d-1.6.0/",
+      "is_new": false
+    },
+    {
+      "title": "Jucheware: The Everyday Software of North Korean IT Workers [video]",
+      "link": "https://media.ccc.de/v/40c3-3595-jucheware-inside-the-everyday-software-of-north-korean-it-workers",
       "is_new": true
     },
     {
@@ -22,6 +67,93 @@
       "link": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
       "is_new": false
     },
+    {
+      "title": "He was one of the world’s most wanted men, so he bought a west African country",
+      "link": "https://pulitzercenter.org/stories/he-was-one-worlds-most-wanted-men-so-he-bought-west-african-country",
+      "is_new": true
+    },
+    {
+      "title": "Ask HN: What is your favorite deep, elegant, or beautiful explanation?",
+      "link": "https://news.ycombinator.com/item?id=51073273",
+      "is_new": false
+    },
+    {
+      "title": "Dedicated Cryptanalysis Safeguards for Gemini",
+      "link": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "is_new": true
+    },
+    {
+      "title": "Tell HN: Dot refuses to run sudo, lies about reason",
+      "link": "https://news.ycombinator.com/item?id=51076681",
+      "is_new": true
+    },
+    {
+      "title": "New stool test detects 90% of colorectal cancer cases",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
+      "is_new": true
+    },
+    {
+      "title": "Windows 3.1 source code leaked",
+      "link": "https://www.osnews.com/story/147188/windows-3-1-source-code-leaked/",
+      "is_new": true
+    },
+    {
+      "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+      "link": "https://www.nippon.com/en/articles/-/58275",
+      "is_new": false
+    },
+    {
+      "title": "\"I Built a Camera Lens That Works Like the Human Eye\" [video]",
+      "link": "https://www.youtube.com/watch?v=C0heNYbhG3s",
+      "is_new": false
+    },
+    {
+      "title": "Meta-review identifies what works and what doesn't, to reduce crime and violence",
+      "link": "https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and",
+      "is_new": false
+    },
+    {
+      "title": "Full Birch and Swinnerton-Dyer Conjecture",
+      "link": "https://github.com/openai/math/tree/main/preprints/The-strong-Birch-and-Swinnerton-Dyer-conjecture-for-elliptic-curves-over-Q-December-25-2026",
+      "is_new": false
+    },
+    {
+      "title": "How Does the P-85 EPiano2 Bark?",
+      "link": "https://www.jefftk.com/p/how-does-the-p-85-epiano2-bark",
+      "is_new": true
+    },
+    {
+      "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
+      "link": "https://www.saasmag.com/you-cant-force-people-to-fix-things-colin-percival-tarsnap/",
+      "is_new": false
+    },
+    {
+      "title": "Dither is a programming language for creative coding",
+      "link": "https://dither-lang.netlify.app/",
+      "is_new": false
+    },
+    {
+      "title": "Intel GPU D270: Software Ready for Evolving AI Models",
+      "link": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+      "is_new": false
+    },
+    {
+      "title": "Pill designed to remove radioactive metals well tolerated in first human trial",
+      "link": "https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial",
+      "is_new": false
+    },
+    {
+      "title": "Verified optimization for Doppio, a Lean proof checker",
+      "link": "https://leanprover.github.io/doppio/",
+      "is_new": false
+    },
+    {
+      "title": "Unraveling the Iridescence of Bird Feathers",
+      "link": "https://www.fau.eu/2026/12/news/dem-schillern-der-vogelfedern-auf-der-spur/",
+      "is_new": false
+    }
+  ],
+  "removed": [
     {
       "title": "\"Goodbye, World \" A funeral for coding",
       "link": "https://shkspr.mobi/blog/2026/12/goodbye-world-a-funeral-for-coding/",
@@ -33,53 +165,8 @@
       "is_new": true
     },
     {
-      "title": "I spent 4 days trying to fake a human mouse",
-      "link": "https://sylvestre.dev/blog/human-mouse-movement",
-      "is_new": true
-    },
-    {
-      "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
-      "link": "https://www.nippon.com/en/articles/-/58275",
-      "is_new": true
-    },
-    {
-      "title": "Unraveling the Iridescence of Bird Feathers",
-      "link": "https://www.fau.eu/2026/12/news/dem-schillern-der-vogelfedern-auf-der-spur/",
-      "is_new": true
-    },
-    {
-      "title": "Meta-review identifies what works and what doesn't, to reduce crime and violence",
-      "link": "https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and",
-      "is_new": false
-    },
-    {
-      "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
-      "link": "https://www.saasmag.com/you-cant-force-people-to-fix-things-colin-percival-tarsnap/",
-      "is_new": true
-    },
-    {
-      "title": "Ask HN: What is your favorite deep, elegant, or beautiful explanation?",
-      "link": "https://news.ycombinator.com/item?id=51073273",
-      "is_new": true
-    },
-    {
       "title": "Neural nets, fluids and splats on a 1988 console [video]",
       "link": "https://twitter.com/gandamu_ml/status/2136341459129565560",
-      "is_new": true
-    },
-    {
-      "title": "Full Birch and Swinnerton-Dyer Conjecture",
-      "link": "https://github.com/openai/math/tree/main/preprints/The-strong-Birch-and-Swinnerton-Dyer-conjecture-for-elliptic-curves-over-Q-December-25-2026",
-      "is_new": true
-    },
-    {
-      "title": "Dither is a programming language for creative coding",
-      "link": "https://dither-lang.netlify.app/",
-      "is_new": false
-    },
-    {
-      "title": "\"I Built a Camera Lens That Works Like the Human Eye\" [video]",
-      "link": "https://www.youtube.com/watch?v=C0heNYbhG3s",
       "is_new": true
     },
     {
@@ -91,21 +178,6 @@
       "title": "WorldFlow – Large-scale Text-to-Video Generation in Representation Space",
       "link": "https://tianxingwu.github.io/pages/WorldFlow/",
       "is_new": false
-    },
-    {
-      "title": "Intel GPU D270: Software Ready for Evolving AI Models",
-      "link": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
-      "is_new": true
-    },
-    {
-      "title": "Pill designed to remove radioactive metals well tolerated in first human trial",
-      "link": "https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial",
-      "is_new": false
-    },
-    {
-      "title": "Verified optimization for Doppio, a Lean proof checker",
-      "link": "https://leanprover.github.io/doppio/",
-      "is_new": true
     },
     {
       "title": "UK Pirate Radio – Archive of British pirate radio stations",
@@ -150,103 +222,6 @@
     {
       "title": "State of Obsidian 2026",
       "link": "https://obsidian.md/2026/",
-      "is_new": true
-    }
-  ],
-  "removed": [
-    {
-      "title": "OSAI Defense: AI You Control, Not AI That Controls You",
-      "link": "https://osaidefense.org/",
-      "is_new": true
-    },
-    {
-      "title": "Tell HN: Everyone is building something and no one is using anything",
-      "link": "https://news.ycombinator.com/item?id=51061881",
-      "is_new": false
-    },
-    {
-      "title": "Parrot – Find tests that pass without testing anything",
-      "link": "https://github.com/ghassan-gaidi/parrot",
-      "is_new": true
-    },
-    {
-      "title": "Show HN: An ESP32 Car Gauge",
-      "link": "https://github.com/zhengnanli/round-gauge",
-      "is_new": true
-    },
-    {
-      "title": "Offline 2026 IRS Schedule C bank CSV categorizer",
-      "link": "https://github.com/CARSONBOO/2026-schedule-c-csv-categorizer",
-      "is_new": true
-    },
-    {
-      "title": "How BART (Balanced Routing Tables) works",
-      "link": "https://gaissmai.github.io/bart/",
-      "is_new": true
-    },
-    {
-      "title": "New Model Decay",
-      "link": "https://jeremycai.com/writing/new-model-decay",
-      "is_new": true
-    },
-    {
-      "title": "Varifocal liquid lens slims and speeds photography optics",
-      "link": "https://newatlas.com/photography/flat-liquid-lens-nanoparticles/",
-      "is_new": true
-    },
-    {
-      "title": "Roughly Here: Finds where you are from network delay alone",
-      "link": "https://roughlyhere.com/",
-      "is_new": false
-    },
-    {
-      "title": "The Art of the Holzhausen",
-      "link": "https://slate.com/life/2026/01/holzhausen-woodpile-stack-house-german-scandinavian.html",
-      "is_new": false
-    },
-    {
-      "title": "Kioxia develops firmware-based SSD recovery for radiation errors in orbit",
-      "link": "https://www.eetasia.com/kioxia-receives-grant-to-develop-self-recovering-ssd-technology-for-low-earth-orbit/",
-      "is_new": true
-    },
-    {
-      "title": "We Built the Saturn V",
-      "link": "https://www.smithsonianmag.com/air-space-magazine/we-built-saturn-v-180964759/",
-      "is_new": false
-    },
-    {
-      "title": "Proxmox VE flaw lets container console users run commands as root on the host",
-      "link": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
-      "is_new": false
-    },
-    {
-      "title": "Project Skymetal: Incrementally Porting Bazel from Java to Rust",
-      "link": "https://github.com/bazelbuild/bazel/issues/32824",
-      "is_new": false
-    },
-    {
-      "title": "Rethinking the Linux desktop as a terminal multiplexer",
-      "link": "https://ratspace.io/",
-      "is_new": true
-    },
-    {
-      "title": "Europe builds world-class EVs – but will Americans pay the price?",
-      "link": "https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs",
-      "is_new": true
-    },
-    {
-      "title": "Why milk comes in bags in parts of Canada (2020)",
-      "link": "https://www.cbc.ca/radio/costofliving/we-answer-your-burning-questions-about-things-like-milk-bags-tariffs-condo-insurance-and-printer-cartridges-1.5409407/here-s-why-milk-comes-in-bags-in-parts-of-canada-1.5409420",
-      "is_new": false
-    },
-    {
-      "title": "Ask HN: How Would AI Smell?",
-      "link": "https://news.ycombinator.com/item?id=51069669",
-      "is_new": true
-    },
-    {
-      "title": "Screen refresh led engineer to open wrong valve in $95M Shell explosion [pdf]",
-      "link": "https://www.csb.gov/assets/1/20/shell_investigation_report_publication.pdf",
       "is_new": true
     }
   ]
