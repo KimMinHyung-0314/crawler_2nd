@@ -1,6 +1,6 @@
 {
-  "crawled_at": "2026-12-27 09:19",
-  "prev_crawled_at": "2026-12-27 05:00",
+  "crawled_at": "2026-12-27 15:48",
+  "prev_crawled_at": "2026-12-27 09:19",
   "items": [
     {
       "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
@@ -8,13 +8,48 @@
       "is_new": false
     },
     {
-      "title": "Is buffer overflow detection already clean in Qwen3-32B?",
-      "link": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b",
+      "title": "OSAI Defense: AI You Control, Not AI That Controls You",
+      "link": "https://osaidefense.org/",
+      "is_new": true
+    },
+    {
+      "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
+      "link": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
+      "is_new": true
+    },
+    {
+      "title": "Revisiting Windows NT circa April 1991",
+      "link": "https://www.pcjs.org/blog/2026/12/21/",
+      "is_new": true
+    },
+    {
+      "title": "WorldFlow – Large-scale Text-to-Video Generation in Representation Space",
+      "link": "https://tianxingwu.github.io/pages/WorldFlow/",
+      "is_new": true
+    },
+    {
+      "title": "Dither is a programming language for creative coding",
+      "link": "https://dither-lang.netlify.app/",
+      "is_new": true
+    },
+    {
+      "title": "Tell HN: Everyone is building something and no one is using anything",
+      "link": "https://news.ycombinator.com/item?id=51061881",
+      "is_new": false
+    },
+    {
+      "title": "Parrot – Find tests that pass without testing anything",
+      "link": "https://github.com/ghassan-gaidi/parrot",
       "is_new": true
     },
     {
       "title": "UK Pirate Radio – Archive of British pirate radio stations",
       "link": "https://ukpirateradio.co.uk/",
+      "is_new": false
+    },
+    {
+      "title": "Show HN: An ESP32 Car Gauge",
+      "link": "https://github.com/zhengnanli/round-gauge",
       "is_new": true
     },
     {
@@ -23,15 +58,102 @@
       "is_new": false
     },
     {
-      "title": "Tell HN: Everyone is building something and no one is using anything",
-      "link": "https://news.ycombinator.com/item?id=51061881",
+      "title": "Is buffer overflow detection already clean in Qwen3-32B?",
+      "link": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b",
+      "is_new": false
+    },
+    {
+      "title": "Offline 2026 IRS Schedule C bank CSV categorizer",
+      "link": "https://github.com/CARSONBOO/2026-schedule-c-csv-categorizer",
+      "is_new": true
+    },
+    {
+      "title": "How BART (Balanced Routing Tables) works",
+      "link": "https://gaissmai.github.io/bart/",
+      "is_new": true
+    },
+    {
+      "title": "Meta-Review Identifies What Works and What Doesn't, to Reduce Crime and Violence",
+      "link": "https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and",
+      "is_new": true
+    },
+    {
+      "title": "The bitter lesson of biology: Compute doesn’t always win",
+      "link": "https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology",
+      "is_new": false
+    },
+    {
+      "title": "Pebble mosaic found at the school where Aristotle taught Alexander the Great",
+      "link": "https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/",
+      "is_new": false
+    },
+    {
+      "title": "New Model Decay",
+      "link": "https://jeremycai.com/writing/new-model-decay",
+      "is_new": true
+    },
+    {
+      "title": "Varifocal liquid lens slims and speeds photography optics",
+      "link": "https://newatlas.com/photography/flat-liquid-lens-nanoparticles/",
+      "is_new": true
+    },
+    {
+      "title": "Roughly Here: Finds where you are from network delay alone",
+      "link": "https://roughlyhere.com/",
       "is_new": false
     },
     {
       "title": "The Art of the Holzhausen",
       "link": "https://slate.com/life/2026/01/holzhausen-woodpile-stack-house-german-scandinavian.html",
+      "is_new": false
+    },
+    {
+      "title": "Kioxia develops firmware-based SSD recovery for radiation errors in orbit",
+      "link": "https://www.eetasia.com/kioxia-receives-grant-to-develop-self-recovering-ssd-technology-for-low-earth-orbit/",
       "is_new": true
     },
+    {
+      "title": "We Built the Saturn V",
+      "link": "https://www.smithsonianmag.com/air-space-magazine/we-built-saturn-v-180964759/",
+      "is_new": false
+    },
+    {
+      "title": "Proxmox VE flaw lets container console users run commands as root on the host",
+      "link": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
+      "is_new": false
+    },
+    {
+      "title": "Project Skymetal: Incrementally Porting Bazel from Java to Rust",
+      "link": "https://github.com/bazelbuild/bazel/issues/32824",
+      "is_new": false
+    },
+    {
+      "title": "Rethinking the Linux desktop as a terminal multiplexer",
+      "link": "https://ratspace.io/",
+      "is_new": true
+    },
+    {
+      "title": "Europe builds world-class EVs – but will Americans pay the price?",
+      "link": "https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs",
+      "is_new": true
+    },
+    {
+      "title": "Why milk comes in bags in parts of Canada (2020)",
+      "link": "https://www.cbc.ca/radio/costofliving/we-answer-your-burning-questions-about-things-like-milk-bags-tariffs-condo-insurance-and-printer-cartridges-1.5409407/here-s-why-milk-comes-in-bags-in-parts-of-canada-1.5409420",
+      "is_new": false
+    },
+    {
+      "title": "Ask HN: How Would AI Smell?",
+      "link": "https://news.ycombinator.com/item?id=51069669",
+      "is_new": true
+    },
+    {
+      "title": "Screen refresh led engineer to open wrong valve in $95M Shell explosion [pdf]",
+      "link": "https://www.csb.gov/assets/1/20/shell_investigation_report_publication.pdf",
+      "is_new": true
+    }
+  ],
+  "removed": [
     {
       "title": "C/C++: Faster Than Light Compiler",
       "link": "https://rysana.com/ftlc",
@@ -41,26 +163,6 @@
       "title": "State of Obsidian 2026",
       "link": "https://obsidian.md/2026/",
       "is_new": true
-    },
-    {
-      "title": "Proxmox VE flaw lets container console users run commands as root on the host",
-      "link": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
-      "is_new": false
-    },
-    {
-      "title": "Pebble mosaic found at the school where Aristotle taught Alexander the Great",
-      "link": "https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/",
-      "is_new": false
-    },
-    {
-      "title": "The bitter lesson of biology: Compute doesn’t always win",
-      "link": "https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology",
-      "is_new": false
-    },
-    {
-      "title": "We Built the Saturn V",
-      "link": "https://www.smithsonianmag.com/air-space-magazine/we-built-saturn-v-180964759/",
-      "is_new": false
     },
     {
       "title": "Can AI Do Your Taxes? Not Quite Yet",
@@ -73,23 +175,8 @@
       "is_new": true
     },
     {
-      "title": "Roughly Here: Finds where you are from network delay alone",
-      "link": "https://roughlyhere.com/",
-      "is_new": false
-    },
-    {
       "title": "Simpler, Faster, Alternative to Nix",
       "link": "https://namios.dev/",
-      "is_new": false
-    },
-    {
-      "title": "Why milk comes in bags in parts of Canada (2020)",
-      "link": "https://www.cbc.ca/radio/costofliving/we-answer-your-burning-questions-about-things-like-milk-bags-tariffs-condo-insurance-and-printer-cartridges-1.5409407/here-s-why-milk-comes-in-bags-in-parts-of-canada-1.5409420",
-      "is_new": true
-    },
-    {
-      "title": "Project Skymetal: Incrementally Porting Bazel from Java to Rust",
-      "link": "https://github.com/bazelbuild/bazel/issues/32824",
       "is_new": false
     },
     {
@@ -151,68 +238,6 @@
       "title": "My blog does not have DNSSEC any more",
       "link": "https://www.ralfj.de/blog/2026/12/22/dnssec.html",
       "is_new": false
-    }
-  ],
-  "removed": [
-    {
-      "title": "We are investigating a security incident affecting the Gem platform",
-      "link": "https://status.gem.com",
-      "is_new": false
-    },
-    {
-      "title": "Ask HN: How are you hoping to build a business in the AI era?",
-      "link": "https://news.ycombinator.com/item?id=51063812",
-      "is_new": true
-    },
-    {
-      "title": "Why biology won't fall to AI the way math did",
-      "link": "https://bartkolendowski.com/writing/biology-is-not-math.html",
-      "is_new": true
-    },
-    {
-      "title": "If using Opus 5.6, check your projects and skills with a different provider",
-      "link": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/",
-      "is_new": false
-    },
-    {
-      "title": "Freenet 1.0",
-      "link": "https://freenet.org/about/news/freenet-1-0/",
-      "is_new": false
-    },
-    {
-      "title": "9 Mothers (YC P26) Is Hiring in Austin, TX",
-      "link": "https://9mothers.com/careers",
-      "is_new": false
-    },
-    {
-      "title": "Global Blackboard service outage due to security incident",
-      "link": "https://status.blackboard.com/incidents/c35ypdd8l8zq",
-      "is_new": true
-    },
-    {
-      "title": "Ask HN: What is with the whole stop reading code posts?",
-      "link": "https://news.ycombinator.com/item?id=51063238",
-      "is_new": true
-    },
-    {
-      "title": "End of an Era",
-      "link": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era",
-      "is_new": false
-    },
-    {
-      "title": "Ask HN: What fiction books have you been reading in 2026?",
-      "link": "https://news.ycombinator.com/item?id=51053147",
-      "is_new": false
-    },
-    {
-      "title": "Superintelligence 1: 72.9M SOTA frontier reasoning language model",
-      "link": "https://github.com/CyberTofue/Superintelligence-1",
-      "is_new": false
-    },
-    {
-      "title": "Opus had silently removed full protein sequences from our mutation SFT data",
-      "link": "https://twitter.com/wufang40615703/status/2136311263143874671",
-      "is_new": true
     }
   ]
 }
