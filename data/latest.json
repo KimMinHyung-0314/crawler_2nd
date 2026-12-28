@@ -1,15 +1,125 @@
 {
-  "crawled_at": "2026-12-28 13:36",
-  "prev_crawled_at": "2026-12-28 08:27",
+  "crawled_at": "2026-12-28 22:52",
+  "prev_crawled_at": "2026-12-28 13:36",
   "items": [
     {
-      "title": "M4 Max on Linux: up to 2.8× the battery life",
-      "link": "https://axxzywastaken.github.io/aurora-feed/",
+      "title": "I'm Exhausted",
+      "link": "https://news.ycombinator.com/item?id=51083345",
       "is_new": true
     },
     {
-      "title": "Writing Leads to Thinking (and Not the Other Way Around)",
+      "title": "OpenSSH 10.7 Released",
+      "link": "https://www.openssh.org/releasenotes.html",
+      "is_new": true
+    },
+    {
+      "title": "SomebodyGPT – Humans Replace AI",
+      "link": "https://somebodygpt.com/",
+      "is_new": true
+    },
+    {
+      "title": "Writing Leads to Thinking",
       "link": "https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/",
+      "is_new": false
+    },
+    {
+      "title": "M4 Max on Linux: up to 2.8× the battery life",
+      "link": "https://axxzywastaken.github.io/aurora-feed/",
+      "is_new": false
+    },
+    {
+      "title": "NetHack 5.0.1",
+      "link": "https://www.nethack.org/common/index.html",
+      "is_new": true
+    },
+    {
+      "title": "I Give Up on Games",
+      "link": "https://ivysly.com/blog/i-give-up-on-games",
+      "is_new": true
+    },
+    {
+      "title": "Joining Thinking Machines",
+      "link": "https://www.andyrdt.com/posts/joining-thinking-machines",
+      "is_new": true
+    },
+    {
+      "title": "A SpaceX Odyssey: Hacking the Starlink User Terminal",
+      "link": "https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/",
+      "is_new": true
+    },
+    {
+      "title": "Fsend – Computer-to-computer file transfer",
+      "link": "https://github.com/polius/fsend",
+      "is_new": true
+    },
+    {
+      "title": "FastAPI now supports MCP (powered by FastMCP)",
+      "link": "https://fastapi.tiangolo.com/tutorial/mcp/",
+      "is_new": true
+    },
+    {
+      "title": "Using Codex for echolocation on a Pixel 8",
+      "link": "https://corlin.io/echo-orbit",
+      "is_new": true
+    },
+    {
+      "title": "Scientists found the missing nutrients bees need, boosting colonies up to 15x",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261220203223.htm",
+      "is_new": true
+    },
+    {
+      "title": "University of Arizona Systems Down After Cybersecurity Incident",
+      "link": "https://it.arizona.edu/incident",
+      "is_new": true
+    },
+    {
+      "title": "Insecure RSA Keys in China's Passport-Issuing Certificates",
+      "link": "https://blog.hboeck.de/archives/911-Insecure-RSA-Keys-in-Chinas-Passport-issuing-certificates.html",
+      "is_new": true
+    },
+    {
+      "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+      "link": "https://twitter.com/addyosmani/status/2137276318526148657",
+      "is_new": false
+    },
+    {
+      "title": "Simulating audio effects with SPICE (2013)",
+      "link": "https://hforsten.com/simulating-audio-effects-with-spice.html",
+      "is_new": true
+    },
+    {
+      "title": "Ansible Galaxy down over 24 hours, no ETA for recovery",
+      "link": "https://status.ansible.community",
+      "is_new": false
+    },
+    {
+      "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
+      "link": "http://chunkofcoal.com/posts/gpu-json/",
+      "is_new": false
+    },
+    {
+      "title": "Ask HN: What are you building in your Christmas holidays?",
+      "link": "https://news.ycombinator.com/item?id=51080177",
+      "is_new": true
+    },
+    {
+      "title": "AI in 2050: Three obsessions and a utopia",
+      "link": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
+      "is_new": false
+    },
+    {
+      "title": "New Collision Attacks on SHA-512",
+      "link": "https://eprint.iacr.org/2026/3595",
+      "is_new": false
+    },
+    {
+      "title": "Exploring CPU Caches",
+      "link": "https://david.alvarezrosa.com/posts/exploring-cpu-caches/",
+      "is_new": true
+    },
+    {
+      "title": "A 3.7B-year-old continental core in Botswana is rewriting plate tectonics",
+      "link": "https://www.theguardian.com/science/2026/dec/23/a-37bn-year-old-continental-core-in-botswana-is-rewriting-plate-tectonics",
       "is_new": true
     },
     {
@@ -18,25 +128,32 @@
       "is_new": false
     },
     {
-      "title": "Ansible Galaxy down over 24 hours, no ETA for recovery",
-      "link": "https://status.ansible.community",
+      "title": "Playing Chess with Astra and Fable",
+      "link": "https://alexandershov.github.io/playing-chess-with-astra-and-fable/",
       "is_new": true
     },
     {
-      "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
-      "link": "https://twitter.com/addyosmani/status/2137276318526148657",
+      "title": "FM Radio Cartridge for Game Boy",
+      "link": "https://epbarger.github.io/electronics/2026/08/25/game-boy-fm-radio-cartridge.html",
       "is_new": true
     },
     {
-      "title": "AI in 2050: Three obsessions and a utopia",
-      "link": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
-      "is_new": true
-    },
-    {
-      "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
-      "link": "http://chunkofcoal.com/posts/gpu-json/",
+      "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
+      "link": "https://tinyapps.org/",
       "is_new": false
     },
+    {
+      "title": "U.S. Has Launched Military Strike on Cuba",
+      "link": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
+      "is_new": true
+    },
+    {
+      "title": "My Most Ambitious Christmas Present Runs on a 13-Year-Old Kindle",
+      "link": "https://fabian-kuebler.com/posts/ambitious-christmas-present/",
+      "is_new": true
+    }
+  ],
+  "removed": [
     {
       "title": "Researchers use RH lean formalization to leap frog Qwens's math abilities",
       "link": "https://arxiv.org/abs/2612.32252",
@@ -63,11 +180,6 @@
       "is_new": true
     },
     {
-      "title": "New Collision Attacks on SHA-512",
-      "link": "https://eprint.iacr.org/2026/3595",
-      "is_new": false
-    },
-    {
       "title": "Show HN: Multiplayer ADE for Teams Alignment",
       "link": "https://chord.xerus.ai",
       "is_new": true
@@ -75,11 +187,6 @@
     {
       "title": "Everything I know about arithmetic tensor geometry",
       "link": "http://blog.sigfpe.com/2026/12/everything-i-know-about-arithmetic.html",
-      "is_new": false
-    },
-    {
-      "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
-      "link": "https://tinyapps.org/",
       "is_new": false
     },
     {
@@ -151,88 +258,6 @@
       "title": "I spent 4 days trying to fake a human mouse",
       "link": "https://sylvestre.dev/blog/human-mouse-movement",
       "is_new": false
-    }
-  ],
-  "removed": [
-    {
-      "title": "US AI Compute to More Than Quintuple by 2028",
-      "link": "https://www.apollo.com/wealth/insights-news/insights/daily-spark/us-ai-compute-to-more-than-quintuple-by-2028",
-      "is_new": true
-    },
-    {
-      "title": "Everything Wrong With Anubis('s default configuration)",
-      "link": "https://hackerdude.tech/vault/Anubis/",
-      "is_new": true
-    },
-    {
-      "title": "Anthropic engineer argues Claude should have conditional lethal authority",
-      "link": "https://x.com/nicodalporto/status/2137242152950452287?Dk=A8h1U4g3ClTyuvbKEsk&s=20",
-      "is_new": true
-    },
-    {
-      "title": "AI debt insurance cost surges to record level",
-      "link": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
-      "is_new": true
-    },
-    {
-      "title": "Jucheware: The Everyday Software of North Korean IT Workers [video]",
-      "link": "https://media.ccc.de/v/40c3-3595-jucheware-inside-the-everyday-software-of-north-korean-it-workers",
-      "is_new": false
-    },
-    {
-      "title": "My framework for AI-free game dev",
-      "link": "https://www.joelotter.com/posts/2026/12/ai-free-dev/",
-      "is_new": true
-    },
-    {
-      "title": "Predictive store forwarding on Zen 3",
-      "link": "https://hexrat.cc/pages/blog/2026_12_23",
-      "is_new": false
-    },
-    {
-      "title": "Tailremote, a WebRTC desktop streaming that fits on a floppy",
-      "link": "https://github.com/LewisOrton/tailremote",
-      "is_new": false
-    },
-    {
-      "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
-      "link": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
-      "is_new": false
-    },
-    {
-      "title": "Dav1d 1.6.0 Concorde",
-      "link": "https://jbkempf.com/blog/2026/dav1d-1.6.0/",
-      "is_new": false
-    },
-    {
-      "title": "Ask HN: What is your favorite deep, elegant, or beautiful explanation?",
-      "link": "https://news.ycombinator.com/item?id=51073273",
-      "is_new": false
-    },
-    {
-      "title": "The anime girl blocking bots from websites",
-      "link": "https://www.keyspace.blog/p/the-anime-girl-protecting-websites",
-      "is_new": true
-    },
-    {
-      "title": "Windows 3.1 source code leaked",
-      "link": "https://www.osnews.com/story/147188/windows-3-1-source-code-leaked/",
-      "is_new": false
-    },
-    {
-      "title": "Meta-review identifies what works and what doesn't, to reduce crime and violence",
-      "link": "https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and",
-      "is_new": false
-    },
-    {
-      "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
-      "link": "https://www.nippon.com/en/articles/-/58275",
-      "is_new": false
-    },
-    {
-      "title": "Chinese Puzzle Ball",
-      "link": "https://en.wikipedia.org/wiki/Chinese_puzzle_ball",
-      "is_new": true
     }
   ]
 }
