@@ -1,11 +1,36 @@
 {
-  "crawled_at": "2026-12-28 08:27",
-  "prev_crawled_at": "2026-12-28 04:23",
+  "crawled_at": "2026-12-28 13:36",
+  "prev_crawled_at": "2026-12-28 08:27",
   "items": [
     {
-      "title": "Pulling Up the Ladder, Locking Down the Future",
+      "title": "M4 Max on Linux: up to 2.8× the battery life",
+      "link": "https://axxzywastaken.github.io/aurora-feed/",
+      "is_new": true
+    },
+    {
+      "title": "Writing Leads to Thinking (and Not the Other Way Around)",
+      "link": "https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/",
+      "is_new": true
+    },
+    {
+      "title": "Pulling up the ladder, locking down the future",
       "link": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
       "is_new": false
+    },
+    {
+      "title": "Ansible Galaxy down over 24 hours, no ETA for recovery",
+      "link": "https://status.ansible.community",
+      "is_new": true
+    },
+    {
+      "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+      "link": "https://twitter.com/addyosmani/status/2137276318526148657",
+      "is_new": true
+    },
+    {
+      "title": "AI in 2050: Three obsessions and a utopia",
+      "link": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
+      "is_new": true
     },
     {
       "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
@@ -13,8 +38,28 @@
       "is_new": false
     },
     {
-      "title": "Everything I know about arithmetic tensor geometry",
-      "link": "http://blog.sigfpe.com/2026/12/everything-i-know-about-arithmetic.html",
+      "title": "Researchers use RH lean formalization to leap frog Qwens's math abilities",
+      "link": "https://arxiv.org/abs/2612.32252",
+      "is_new": true
+    },
+    {
+      "title": "Running neural nets in Super Mario Bros. via arbitrary code execution",
+      "link": "https://echo.ls/smb1-ace/",
+      "is_new": true
+    },
+    {
+      "title": "My Little Software Factory",
+      "link": "https://obryant.dev/p/little-software-factory/",
+      "is_new": true
+    },
+    {
+      "title": "Why people don't use RSS readers",
+      "link": "https://dynomight.net/feed-readers/",
+      "is_new": true
+    },
+    {
+      "title": "Ask HN: Why don't tech workers have a strong union?",
+      "link": "https://news.ycombinator.com/item?id=51081228",
       "is_new": true
     },
     {
@@ -23,13 +68,13 @@
       "is_new": false
     },
     {
-      "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
-      "link": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
-      "is_new": false
+      "title": "Show HN: Multiplayer ADE for Teams Alignment",
+      "link": "https://chord.xerus.ai",
+      "is_new": true
     },
     {
-      "title": "Model_Citizens: 40th Chaos Communication Congress",
-      "link": "https://events.ccc.de/congress/2026/infos/startpage.html",
+      "title": "Everything I know about arithmetic tensor geometry",
+      "link": "http://blog.sigfpe.com/2026/12/everything-i-know-about-arithmetic.html",
       "is_new": false
     },
     {
@@ -37,6 +82,78 @@
       "link": "https://tinyapps.org/",
       "is_new": false
     },
+    {
+      "title": "Ove-the-Air Computation Uses Interference to Crunch Data",
+      "link": "https://spectrum.ieee.org/wireless-network-over-air-computation",
+      "is_new": true
+    },
+    {
+      "title": "Model_Citizens: 40th Chaos Communication Congress",
+      "link": "https://events.ccc.de/congress/2026/infos/startpage.html",
+      "is_new": false
+    },
+    {
+      "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+      "link": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+      "is_new": false
+    },
+    {
+      "title": "Claude Desktop for Windows device checks: An analysis of Umber Finch",
+      "link": "https://github.com/LiteLoaderCC/LiteloaderCC/blob/main/docs/device-check-umber-finch-conclusions.md",
+      "is_new": true
+    },
+    {
+      "title": "Asahi Linux Progress Linux 7.4",
+      "link": "https://asahilinux.org/2026/12/progress-report-7-4/",
+      "is_new": false
+    },
+    {
+      "title": "The Fate of Classics",
+      "link": "https://acoup.blog/2026/12/04/collections-the-fate-of-classics/",
+      "is_new": true
+    },
+    {
+      "title": "The Art and Architecture of the Temporary Barricade (2016)",
+      "link": "https://placesjournal.org/article/architecture-of-barricades/",
+      "is_new": true
+    },
+    {
+      "title": "New stool test detects 90% of colorectal cancer cases",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
+      "is_new": false
+    },
+    {
+      "title": "Optimizing DeepSeek-v4.1-Flash-1214 inference on a single GB10",
+      "link": "https://runtimenotes.com/blog/optimizing-deepseek-v4-1-flash-1214-inference-on-a-single-gb10/",
+      "is_new": true
+    },
+    {
+      "title": "I built a camera lens that works like the human eye [video]",
+      "link": "https://www.youtube.com/watch?v=C0heNYbhG3s",
+      "is_new": false
+    },
+    {
+      "title": "Multimedia patents: MPEG-1, MPEG-2 and MPEG-4 Visual",
+      "link": "https://jbkempf.com/blog/2026/multimedia-patents-mpeg-1-2-4/",
+      "is_new": false
+    },
+    {
+      "title": "Frequency Modulation Synthesis",
+      "link": "https://blog.spencersalazar.com/archive/frequency-modulation-synthesis/",
+      "is_new": false
+    },
+    {
+      "title": "He was one of the world’s most wanted men, so he bought a west African country",
+      "link": "https://pulitzercenter.org/stories/he-was-one-worlds-most-wanted-men-so-he-bought-west-african-country",
+      "is_new": false
+    },
+    {
+      "title": "I spent 4 days trying to fake a human mouse",
+      "link": "https://sylvestre.dev/blog/human-mouse-movement",
+      "is_new": false
+    }
+  ],
+  "removed": [
     {
       "title": "US AI Compute to More Than Quintuple by 2028",
       "link": "https://www.apollo.com/wealth/insights-news/insights/daily-spark/us-ai-compute-to-more-than-quintuple-by-2028",
@@ -48,23 +165,8 @@
       "is_new": true
     },
     {
-      "title": "Asahi Linux Progress Linux 7.4",
-      "link": "https://asahilinux.org/2026/12/progress-report-7-4/",
-      "is_new": false
-    },
-    {
-      "title": "New stool test detects 90% of colorectal cancer cases",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
-      "is_new": false
-    },
-    {
       "title": "Anthropic engineer argues Claude should have conditional lethal authority",
       "link": "https://x.com/nicodalporto/status/2137242152950452287?Dk=A8h1U4g3ClTyuvbKEsk&s=20",
-      "is_new": true
-    },
-    {
-      "title": "Multimedia patents: MPEG-1, MPEG-2 and MPEG-4 Visual",
-      "link": "https://jbkempf.com/blog/2026/multimedia-patents-mpeg-1-2-4/",
       "is_new": true
     },
     {
@@ -83,18 +185,8 @@
       "is_new": true
     },
     {
-      "title": "Frequency Modulation Synthesis",
-      "link": "https://blog.spencersalazar.com/archive/frequency-modulation-synthesis/",
-      "is_new": true
-    },
-    {
       "title": "Predictive store forwarding on Zen 3",
       "link": "https://hexrat.cc/pages/blog/2026_12_23",
-      "is_new": false
-    },
-    {
-      "title": "I spent 4 days trying to fake a human mouse",
-      "link": "https://sylvestre.dev/blog/human-mouse-movement",
       "is_new": false
     },
     {
@@ -105,11 +197,6 @@
     {
       "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
       "link": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
-      "is_new": false
-    },
-    {
-      "title": "He was one of the world’s most wanted men, so he bought a west African country",
-      "link": "https://pulitzercenter.org/stories/he-was-one-worlds-most-wanted-men-so-he-bought-west-african-country",
       "is_new": false
     },
     {
@@ -133,11 +220,6 @@
       "is_new": false
     },
     {
-      "title": "\"I Built a Camera Lens That Works Like the Human Eye\" [video]",
-      "link": "https://www.youtube.com/watch?v=C0heNYbhG3s",
-      "is_new": false
-    },
-    {
       "title": "Meta-review identifies what works and what doesn't, to reduce crime and violence",
       "link": "https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and",
       "is_new": false
@@ -151,58 +233,6 @@
       "title": "Chinese Puzzle Ball",
       "link": "https://en.wikipedia.org/wiki/Chinese_puzzle_ball",
       "is_new": true
-    }
-  ],
-  "removed": [
-    {
-      "title": "Dedicated Cryptanalysis Safeguards for Gemini",
-      "link": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
-      "is_new": true
-    },
-    {
-      "title": "Tell HN: Dot refuses to run sudo, lies about reason",
-      "link": "https://news.ycombinator.com/item?id=51076681",
-      "is_new": true
-    },
-    {
-      "title": "Full Birch and Swinnerton-Dyer Conjecture",
-      "link": "https://github.com/openai/math/tree/main/preprints/The-strong-Birch-and-Swinnerton-Dyer-conjecture-for-elliptic-curves-over-Q-December-25-2026",
-      "is_new": false
-    },
-    {
-      "title": "How Does the P-85 EPiano2 Bark?",
-      "link": "https://www.jefftk.com/p/how-does-the-p-85-epiano2-bark",
-      "is_new": true
-    },
-    {
-      "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
-      "link": "https://www.saasmag.com/you-cant-force-people-to-fix-things-colin-percival-tarsnap/",
-      "is_new": false
-    },
-    {
-      "title": "Dither is a programming language for creative coding",
-      "link": "https://dither-lang.netlify.app/",
-      "is_new": false
-    },
-    {
-      "title": "Intel GPU D270: Software Ready for Evolving AI Models",
-      "link": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
-      "is_new": false
-    },
-    {
-      "title": "Pill designed to remove radioactive metals well tolerated in first human trial",
-      "link": "https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial",
-      "is_new": false
-    },
-    {
-      "title": "Verified optimization for Doppio, a Lean proof checker",
-      "link": "https://leanprover.github.io/doppio/",
-      "is_new": false
-    },
-    {
-      "title": "Unraveling the Iridescence of Bird Feathers",
-      "link": "https://www.fau.eu/2026/12/news/dem-schillern-der-vogelfedern-auf-der-spur/",
-      "is_new": false
     }
   ]
 }
