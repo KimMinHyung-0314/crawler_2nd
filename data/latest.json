@@ -1,40 +1,50 @@
 {
-  "crawled_at": "2026-12-29 14:48",
-  "prev_crawled_at": "2026-12-29 08:37",
+  "crawled_at": "2026-12-29 23:28",
+  "prev_crawled_at": "2026-12-29 14:48",
   "items": [
     {
-      "title": "Not One Case: How Every Single \"Rogue AI\" Incident Was Prompted to Go Rogue",
-      "link": "https://emeraldbook.org/news/dec-2526-2/",
+      "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+      "link": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+      "is_new": true
+    },
+    {
+      "title": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
+      "link": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+      "is_new": true
+    },
+    {
+      "title": "Claimed Lean Proofs of Langlands Reciprocity, Grand Riemann, etc.",
+      "link": "https://github.com/constantterm/gln/tree/main",
+      "is_new": true
+    },
+    {
+      "title": "Taming Reward Seeking in Inkling 2 Small and Mini",
+      "link": "https://thinkingmachines.ai/blog/taming-reward-seeking/",
+      "is_new": true
+    },
+    {
+      "title": "Those times the US military tried to shoot down the planet Venus",
+      "link": "https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html",
       "is_new": true
     },
     {
       "title": "Removing a fraud prevention test from Claude",
       "link": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
-      "is_new": true
-    },
-    {
-      "title": "rm -rf /usr (2011)",
-      "link": "https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123",
-      "is_new": true
-    },
-    {
-      "title": "Humane",
-      "link": "https://www.yanirnulman.com/humane",
-      "is_new": true
-    },
-    {
-      "title": "NetBSD: The operating system that refuses to retire",
-      "link": "https://yespress.io/netbsd",
-      "is_new": true
-    },
-    {
-      "title": "Claymation with Three.js",
-      "link": "https://github.com/fournarin/claymation",
       "is_new": false
     },
     {
-      "title": "What will enter the public domain in 2027?",
-      "link": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
+      "title": "Langlands reciprocity for GLₙ over number fields and Grand Riemann Hypothesis",
+      "link": "https://github.com/constantterm/gln",
+      "is_new": true
+    },
+    {
+      "title": "Anthropic removes Claude feature that silently scanned your devices",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+      "is_new": true
+    },
+    {
+      "title": "OpenRouter for Uncensored Models",
+      "link": "https://openuncensored.com",
       "is_new": false
     },
     {
@@ -43,8 +53,18 @@
       "is_new": false
     },
     {
-      "title": "Major breach of Ansible's official registry",
-      "link": "https://lava.security/blog/ansible-galaxy-compromise",
+      "title": "Claymation with Three.js",
+      "link": "https://github.com/fournarin/claymation",
+      "is_new": false
+    },
+    {
+      "title": "ReBIOS: Get legacy BIOS back on UEFI-only systems",
+      "link": "https://github.com/ReBIOS-Project/ReBIOS",
+      "is_new": true
+    },
+    {
+      "title": "What will enter the public domain in 2027?",
+      "link": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
       "is_new": false
     },
     {
@@ -53,8 +73,38 @@
       "is_new": false
     },
     {
+      "title": "Major breach of Ansible's official registry",
+      "link": "https://lava.security/blog/ansible-galaxy-compromise",
+      "is_new": false
+    },
+    {
+      "title": "Humane",
+      "link": "https://www.yanirnulman.com/humane",
+      "is_new": false
+    },
+    {
+      "title": "Medical Imaging: How X-Ray, CT, Ultrasound, Pet and MRI Work",
+      "link": "https://iamtechartist.com/medical-imaging/",
+      "is_new": true
+    },
+    {
+      "title": "Gratitude in the Time of Private Equity",
+      "link": "https://zeldman.com/2026/12/28/gratitude-in-the-time-of-private-equity/",
+      "is_new": false
+    },
+    {
       "title": "Time to DeClaude",
       "link": "https://de-claude.net/",
+      "is_new": false
+    },
+    {
+      "title": "Orbit verticality and size as predictors of vertical pupils in nocturnal mammals",
+      "link": "https://royalsocietypublishing.org/rspb/article/293/2085/20260990/484710/Orbit-verticality-and-body-size-as-predictors-of",
+      "is_new": true
+    },
+    {
+      "title": "NetBSD: The operating system that refuses to retire",
+      "link": "https://yespress.io/netbsd",
       "is_new": false
     },
     {
@@ -63,8 +113,13 @@
       "is_new": false
     },
     {
-      "title": "OpenRouter for Uncensored Models",
-      "link": "https://openuncensored.com",
+      "title": "ESPC386: An ESP32-Powered PC Emulator",
+      "link": "https://unixism.net/2026/12/espc386-an-esp32-powered-pc-emulator/",
+      "is_new": true
+    },
+    {
+      "title": "Sinclair's Mysterious Japanese Laptop",
+      "link": "https://nemanjatrifunovic.substack.com/p/sinclairs-mysterious-japanese-laptop",
       "is_new": true
     },
     {
@@ -73,13 +128,35 @@
       "is_new": false
     },
     {
+      "title": "rm -rf /usr (2011)",
+      "link": "https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123",
+      "is_new": false
+    },
+    {
+      "title": "Milk and Cookies: An Abstract Algebra",
+      "link": "https://xorvoid.com/milk_and_cookies.html",
+      "is_new": true
+    },
+    {
       "title": "Mosquito biting preferences at a large music festival",
       "link": "https://journals.plos.org/plosntds/article?id=10.1371/journal.pntd.0014875",
       "is_new": false
     },
     {
-      "title": "Gratitude in the Time of Private Equity",
-      "link": "https://zeldman.com/2026/12/28/gratitude-in-the-time-of-private-equity/",
+      "title": "Lockfree Programming: A Mental Model",
+      "link": "https://xorvoid.com/lockfree_programming_a_mental_model.html",
+      "is_new": false
+    },
+    {
+      "title": "Show HN: gpucc – An experimental fully GPU-based C compiler",
+      "link": "https://github.com/kklemon/gpucc",
+      "is_new": true
+    }
+  ],
+  "removed": [
+    {
+      "title": "Not One Case: How Every Single \"Rogue AI\" Incident Was Prompted to Go Rogue",
+      "link": "https://emeraldbook.org/news/dec-2526-2/",
       "is_new": true
     },
     {
@@ -90,11 +167,6 @@
     {
       "title": "DOS64SMP – x86-64 DOS Extender",
       "link": "https://github.com/TheWhiteAmbit/dos64smp",
-      "is_new": true
-    },
-    {
-      "title": "Lockfree Programming: A Mental Model",
-      "link": "https://xorvoid.com/lockfree_programming_a_mental_model.html",
       "is_new": true
     },
     {
@@ -150,88 +222,6 @@
     {
       "title": "The future of electronics is European: A sovereign factory in Hamburg [video]",
       "link": "https://media.ccc.de/v/40c3-3515-the-future-of-electronics-is-european-a-sovereign-factory-in-hamburg",
-      "is_new": true
-    }
-  ],
-  "removed": [
-    {
-      "title": "Fraude – Anthropic Wall of Shame",
-      "link": "https://edison-land.github.io/fraude/?lang=en",
-      "is_new": true
-    },
-    {
-      "title": "Regulators Blamed Brain Injuries Related to Six Flags' Roller Coaster on Riders",
-      "link": "https://lamaterial.com/p/x2-six-flags-investigation",
-      "is_new": true
-    },
-    {
-      "title": "The CIA's Covert Playbook in Cuba: An \"Amtrunk\" Precedent",
-      "link": "https://nsarchive.gwu.edu/briefing-book/cuba/2026-11-17/cias-covert-playbook-cuba-amtrunk-precedent",
-      "is_new": true
-    },
-    {
-      "title": "New Polymarket accounts tripled to 32.5% of YES buyers before the Cuba strike",
-      "link": "https://www.petervijeh.com/projects/cuba-strike",
-      "is_new": true
-    },
-    {
-      "title": "OpenSSH 10.7",
-      "link": "https://www.openssh.org/releasenotes.html",
-      "is_new": false
-    },
-    {
-      "title": "Beyond the Git bottleneck: scaling Git on any server",
-      "link": "https://www.source.dev/journal/beyond-the-git-bottleneck",
-      "is_new": true
-    },
-    {
-      "title": "Show HN: Learn to crew and skipper a yacht - theory and 3D simulated exercises",
-      "link": "https://yacht-simulator.up.railway.app",
-      "is_new": true
-    },
-    {
-      "title": "A SpaceX Odyssey: Hacking the Starlink User Terminal",
-      "link": "https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/",
-      "is_new": false
-    },
-    {
-      "title": "Breaking AES for the Price of a Kebab: DIY Side-Channel Power Analysis [video]",
-      "link": "https://media.ccc.de/v/40c3-2800-breaking-aes-for-the-price-of-a-kebab-diy-side-channel-power-analysis-without-a-chipwhisperer",
-      "is_new": true
-    },
-    {
-      "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
-      "link": "https://twitter.com/addyosmani/status/2137276318526148657",
-      "is_new": false
-    },
-    {
-      "title": "OWASP LLM v2.0 and NIST AI 600-1 vendor procurement kit and CLI",
-      "link": "https://github.com/Aligned-Institute/owasp-llm-procurement-checklist",
-      "is_new": true
-    },
-    {
-      "title": "Tell HN: Read more \"noob\" stories and comments",
-      "link": "https://news.ycombinator.com/item?id=51093184",
-      "is_new": true
-    },
-    {
-      "title": "Biology won't fall to AI the way math did",
-      "link": "https://bartkolendowski.com/writing/biology-is-not-math.html",
-      "is_new": true
-    },
-    {
-      "title": "Show HN: Macbeth as Puppet Theater",
-      "link": "https://macbeth.10kilobyte.com/",
-      "is_new": true
-    },
-    {
-      "title": "FastAPI now supports MCP (powered by FastMCP)",
-      "link": "https://fastapi.tiangolo.com/tutorial/mcp/",
-      "is_new": false
-    },
-    {
-      "title": "US launches airstrikes on Cuba",
-      "link": "https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1",
       "is_new": true
     }
   ]
