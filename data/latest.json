@@ -1,11 +1,26 @@
 {
-  "crawled_at": "2026-12-30 06:42",
-  "prev_crawled_at": "2026-12-29 23:28",
+  "crawled_at": "2026-12-30 11:23",
+  "prev_crawled_at": "2026-12-30 06:42",
   "items": [
     {
       "title": "A 26-year-old glibc bug that gives you root without a password",
       "link": "https://wakefield.co/research/glibc-local-privilege-escalation",
+      "is_new": false
+    },
+    {
+      "title": "ChatGPT is not your friend",
+      "link": "http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html",
       "is_new": true
+    },
+    {
+      "title": "Happy 17th Birthday to Krebsonsecurity.com",
+      "link": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+      "is_new": true
+    },
+    {
+      "title": "Ask HN: Best short but information dense books?",
+      "link": "https://news.ycombinator.com/item?id=51109767",
+      "is_new": false
     },
     {
       "title": "Unauthorized exfiltration from a testing environment",
@@ -15,43 +30,130 @@
     {
       "title": "Europe's Electricity, Live",
       "link": "https://380kv.eu/",
+      "is_new": false
+    },
+    {
+      "title": "Japan engineer behind QR code drew inspiration from Go board games with father",
+      "link": "https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c",
+      "is_new": true
+    },
+    {
+      "title": "Why is everyone making the same game?",
+      "link": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/",
+      "is_new": true
+    },
+    {
+      "title": "The next wave of software innovation will come from removing layers",
+      "link": "https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers",
+      "is_new": true
+    },
+    {
+      "title": "A £6 radar motion sensor that detects people through a closed door",
+      "link": "https://shkspr.mobi/blog/2026/12/feeling-the-motion-a-4-in-1-zigbee-sensor-_tze284_gnpflcoq-ts0601/",
       "is_new": true
     },
     {
       "title": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
       "link": "https://www.openwall.com/lists/oss-security/2026/12/29/9",
+      "is_new": false
+    },
+    {
+      "title": "Building a joyful and extensive font-testing machine",
+      "link": "https://lucassifoni.info/blog/building-a-typographic-tester-station-with-elixir/",
       "is_new": true
     },
     {
       "title": "We have forgotten that privacy is a means, not a goal [video]",
       "link": "https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal",
-      "is_new": true
+      "is_new": false
+    },
+    {
+      "title": "1700 rave tapes uploaded to the Internet Archive",
+      "link": "https://boingboing.net/2026/12/27/1700-rave-tapes-uploaded-to-the-internet-archive.html",
+      "is_new": false
     },
     {
       "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
       "link": "https://github.com/simeronAI/marlin",
+      "is_new": false
+    },
+    {
+      "title": "Langlands reciprocity for GL_n over number fields and Grand Riemann Hypothesis",
+      "link": "https://github.com/constantterm/gln",
+      "is_new": false
+    },
+    {
+      "title": "String operations are evil",
+      "link": "https://boppreh.com/strings",
+      "is_new": true
+    },
+    {
+      "title": "Troomi: “Military-grade security” for kids, zero-grade security in practice",
+      "link": "https://pentester.ca/blog/troomi",
+      "is_new": false
+    },
+    {
+      "title": "Show HN: Windows 3.1 ported to WebAssembly, no emulator or VM",
+      "link": "https://john-leitch.github.io/win31.html",
       "is_new": true
     },
     {
       "title": "Small, quirky, needy: building language models from scratch [video]",
       "link": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
+      "is_new": false
+    },
+    {
+      "title": "TexFont: A font that typesets LaTeX",
+      "link": "https://theblazehen.github.io/texfont/",
       "is_new": true
     },
     {
-      "title": "1700 rave tapes uploaded to the Internet Archive",
-      "link": "https://boingboing.net/2026/12/27/1700-rave-tapes-uploaded-to-the-internet-archive.html",
+      "title": "Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX",
+      "link": "https://github.com/colombo-77/trapman",
+      "is_new": true
+    },
+    {
+      "title": "EWM – Emacs Wayland Manager",
+      "link": "https://codeberg.org/ezemtsov/ewm",
       "is_new": true
     },
     {
       "title": "5.4M Solar Panels",
       "link": "https://tech.marksblogg.com/american-solar-farms-v3.html",
+      "is_new": false
+    },
+    {
+      "title": "Scientists turned fish cells into lasers",
+      "link": "https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/",
       "is_new": true
     },
     {
-      "title": "Ask HN: Best short but information dense books?",
-      "link": "https://news.ycombinator.com/item?id=51109767",
+      "title": "Show HN: Melbourne in 3D, with its real trams, trains and buses moving live",
+      "link": "https://melb.now/",
       "is_new": true
     },
+    {
+      "title": "How Postgres Gets Developed",
+      "link": "https://www.snowflake.com/en/blog/engineering/how-postgres-actually-gets-built/",
+      "is_new": true
+    },
+    {
+      "title": "Oooops they did it again",
+      "link": "https://streaming.media.ccc.de/40c3/relive/d9a83535-ae20-5d7c-bef6-634fcabc78d6",
+      "is_new": true
+    },
+    {
+      "title": "Using Merkle trees as a final line of defense and a challenge",
+      "link": "https://blog.magnolia-ca.eu/signer/",
+      "is_new": true
+    },
+    {
+      "title": "Terry A. Davis",
+      "link": "https://en.wikipedia.org/wiki/Terry_A._Davis",
+      "is_new": false
+    }
+  ],
+  "removed": [
     {
       "title": "Discovery of auroral radio emission from the exoplanet β Pictoris b",
       "link": "https://arxiv.org/abs/2609.16720",
@@ -85,21 +187,6 @@
     {
       "title": "Building a C++ build system with C++ modules support",
       "link": "https://ozgurakkurt.com/blog/cpp-build-system/",
-      "is_new": true
-    },
-    {
-      "title": "Langlands reciprocity for GL_n over number fields and Grand Riemann Hypothesis",
-      "link": "https://github.com/constantterm/gln",
-      "is_new": false
-    },
-    {
-      "title": "Troomi: \"Military-grade security\" for kids, zero-grade security in practice",
-      "link": "https://pentester.ca/blog/troomi",
-      "is_new": true
-    },
-    {
-      "title": "Terry A. Davis",
-      "link": "https://en.wikipedia.org/wiki/Terry_A._Davis",
       "is_new": true
     },
     {
@@ -150,128 +237,6 @@
     {
       "title": "Medical Imaging: How X-Ray, CT, Ultrasound, Pet and MRI Work",
       "link": "https://iamtechartist.com/medical-imaging/",
-      "is_new": false
-    }
-  ],
-  "removed": [
-    {
-      "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
-      "link": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
-      "is_new": true
-    },
-    {
-      "title": "Claimed Lean Proofs of Langlands Reciprocity, Grand Riemann, etc.",
-      "link": "https://github.com/constantterm/gln/tree/main",
-      "is_new": true
-    },
-    {
-      "title": "Taming Reward Seeking in Inkling 2 Small and Mini",
-      "link": "https://thinkingmachines.ai/blog/taming-reward-seeking/",
-      "is_new": true
-    },
-    {
-      "title": "Removing a fraud prevention test from Claude",
-      "link": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
-      "is_new": false
-    },
-    {
-      "title": "Anthropic removes Claude feature that silently scanned your devices",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
-      "is_new": true
-    },
-    {
-      "title": "OpenRouter for Uncensored Models",
-      "link": "https://openuncensored.com",
-      "is_new": false
-    },
-    {
-      "title": "The Mind of a DeepSeek Engineer",
-      "link": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
-      "is_new": false
-    },
-    {
-      "title": "Claymation with Three.js",
-      "link": "https://github.com/fournarin/claymation",
-      "is_new": false
-    },
-    {
-      "title": "What will enter the public domain in 2027?",
-      "link": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
-      "is_new": false
-    },
-    {
-      "title": "The recovery of the Morris Worm's original source code, after 38 years",
-      "link": "https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm",
-      "is_new": false
-    },
-    {
-      "title": "Major breach of Ansible's official registry",
-      "link": "https://lava.security/blog/ansible-galaxy-compromise",
-      "is_new": false
-    },
-    {
-      "title": "Humane",
-      "link": "https://www.yanirnulman.com/humane",
-      "is_new": false
-    },
-    {
-      "title": "Gratitude in the Time of Private Equity",
-      "link": "https://zeldman.com/2026/12/28/gratitude-in-the-time-of-private-equity/",
-      "is_new": false
-    },
-    {
-      "title": "Time to DeClaude",
-      "link": "https://de-claude.net/",
-      "is_new": false
-    },
-    {
-      "title": "Orbit verticality and size as predictors of vertical pupils in nocturnal mammals",
-      "link": "https://royalsocietypublishing.org/rspb/article/293/2085/20260990/484710/Orbit-verticality-and-body-size-as-predictors-of",
-      "is_new": true
-    },
-    {
-      "title": "NetBSD: The operating system that refuses to retire",
-      "link": "https://yespress.io/netbsd",
-      "is_new": false
-    },
-    {
-      "title": "Check if Claude Desktop's hidden device check ran on your computer",
-      "link": "https://github.com/LayoutXML/Umber-Finch-check",
-      "is_new": false
-    },
-    {
-      "title": "ESPC386: An ESP32-Powered PC Emulator",
-      "link": "https://unixism.net/2026/12/espc386-an-esp32-powered-pc-emulator/",
-      "is_new": true
-    },
-    {
-      "title": "Sinclair's Mysterious Japanese Laptop",
-      "link": "https://nemanjatrifunovic.substack.com/p/sinclairs-mysterious-japanese-laptop",
-      "is_new": true
-    },
-    {
-      "title": "Linux man-pages are no longer maintained due to lack of funding",
-      "link": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
-      "is_new": false
-    },
-    {
-      "title": "rm -rf /usr (2011)",
-      "link": "https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123",
-      "is_new": false
-    },
-    {
-      "title": "Milk and Cookies: An Abstract Algebra",
-      "link": "https://xorvoid.com/milk_and_cookies.html",
-      "is_new": true
-    },
-    {
-      "title": "Mosquito biting preferences at a large music festival",
-      "link": "https://journals.plos.org/plosntds/article?id=10.1371/journal.pntd.0014875",
-      "is_new": false
-    },
-    {
-      "title": "Lockfree Programming: A Mental Model",
-      "link": "https://xorvoid.com/lockfree_programming_a_mental_model.html",
       "is_new": false
     }
   ]
