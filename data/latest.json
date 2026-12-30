@@ -1,20 +1,30 @@
 {
-  "crawled_at": "2026-12-30 11:23",
-  "prev_crawled_at": "2026-12-30 06:42",
+  "crawled_at": "2026-12-30 19:14",
+  "prev_crawled_at": "2026-12-30 11:23",
   "items": [
+    {
+      "title": "Ask HN: Is requiring Full Disk Access for a coding test normal now?",
+      "link": "https://news.ycombinator.com/item?id=51090202",
+      "is_new": true
+    },
     {
       "title": "A 26-year-old glibc bug that gives you root without a password",
       "link": "https://wakefield.co/research/glibc-local-privilege-escalation",
       "is_new": false
     },
     {
-      "title": "ChatGPT is not your friend",
-      "link": "http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html",
+      "title": "A fast, formally verified, and trustworthy Wasm compiler",
+      "link": "https://arxiv.org/abs/2612.42643",
       "is_new": true
     },
     {
-      "title": "Happy 17th Birthday to Krebsonsecurity.com",
-      "link": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+      "title": "Surging electricity investment is transforming life in the global south",
+      "link": "https://economist.com/business/2026/12/29/surging-electricity-investment-is-transforming-life-in-the-global-south",
+      "is_new": true
+    },
+    {
+      "title": "Beating Neural Nets with Code",
+      "link": "https://trinkle23897.github.io/beating-neural-nets/",
       "is_new": true
     },
     {
@@ -23,8 +33,13 @@
       "is_new": false
     },
     {
-      "title": "Unauthorized exfiltration from a testing environment",
-      "link": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+      "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+      "link": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
+      "is_new": true
+    },
+    {
+      "title": "Happy 17th Birthday to Krebsonsecurity.com",
+      "link": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
       "is_new": false
     },
     {
@@ -35,22 +50,37 @@
     {
       "title": "Japan engineer behind QR code drew inspiration from Go board games with father",
       "link": "https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c",
-      "is_new": true
-    },
-    {
-      "title": "Why is everyone making the same game?",
-      "link": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/",
-      "is_new": true
+      "is_new": false
     },
     {
       "title": "The next wave of software innovation will come from removing layers",
       "link": "https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers",
+      "is_new": false
+    },
+    {
+      "title": "1700 rave tapes from 1988-1995 uploaded to Internet Archive",
+      "link": "https://www.reddit.com/r/jungle/comments/1ysho3i/1700_rave_tapes_from_19881995_uploaded_to",
+      "is_new": true
+    },
+    {
+      "title": "Si4825-A10 Broadcast Mechanical Tuning Am/FM/SW Radio Receiver [pdf]",
+      "link": "https://www.skyworksinc.com/-/media/Skyworks/SL/documents/public/data-sheets/Si4825-A10.pdf",
+      "is_new": true
+    },
+    {
+      "title": "Unauthorized exfiltration from a testing environment",
+      "link": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+      "is_new": false
+    },
+    {
+      "title": "Beating Super Mario Bros. In Under 1 Minute",
+      "link": "https://0fps.net/2026/12/30/finding-code-execution-in-world-1-2-of-super-mario-bros/",
       "is_new": true
     },
     {
       "title": "A £6 radar motion sensor that detects people through a closed door",
       "link": "https://shkspr.mobi/blog/2026/12/feeling-the-motion-a-4-in-1-zigbee-sensor-_tze284_gnpflcoq-ts0601/",
-      "is_new": true
+      "is_new": false
     },
     {
       "title": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
@@ -58,18 +88,8 @@
       "is_new": false
     },
     {
-      "title": "Building a joyful and extensive font-testing machine",
-      "link": "https://lucassifoni.info/blog/building-a-typographic-tester-station-with-elixir/",
-      "is_new": true
-    },
-    {
       "title": "We have forgotten that privacy is a means, not a goal [video]",
       "link": "https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal",
-      "is_new": false
-    },
-    {
-      "title": "1700 rave tapes uploaded to the Internet Archive",
-      "link": "https://boingboing.net/2026/12/27/1700-rave-tapes-uploaded-to-the-internet-archive.html",
       "is_new": false
     },
     {
@@ -78,14 +98,19 @@
       "is_new": false
     },
     {
-      "title": "Langlands reciprocity for GL_n over number fields and Grand Riemann Hypothesis",
-      "link": "https://github.com/constantterm/gln",
+      "title": "Show HN: Windows 3.1 ported to WebAssembly, no emulator or VM",
+      "link": "https://john-leitch.github.io/win31.html",
       "is_new": false
     },
     {
       "title": "String operations are evil",
       "link": "https://boppreh.com/strings",
-      "is_new": true
+      "is_new": false
+    },
+    {
+      "title": "Why is everyone making the same game?",
+      "link": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/",
+      "is_new": false
     },
     {
       "title": "Troomi: “Military-grade security” for kids, zero-grade security in practice",
@@ -93,8 +118,8 @@
       "is_new": false
     },
     {
-      "title": "Show HN: Windows 3.1 ported to WebAssembly, no emulator or VM",
-      "link": "https://john-leitch.github.io/win31.html",
+      "title": "The Usefulness of Useless Knowledge",
+      "link": "https://www.ias.edu/ideas/usefulness-useless-knowledge",
       "is_new": true
     },
     {
@@ -103,24 +128,61 @@
       "is_new": false
     },
     {
-      "title": "TexFont: A font that typesets LaTeX",
-      "link": "https://theblazehen.github.io/texfont/",
-      "is_new": true
-    },
-    {
       "title": "Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX",
       "link": "https://github.com/colombo-77/trapman",
-      "is_new": true
+      "is_new": false
     },
     {
-      "title": "EWM – Emacs Wayland Manager",
-      "link": "https://codeberg.org/ezemtsov/ewm",
+      "title": "Wayeb'",
+      "link": "https://mossyskull.com/precolombians/wayeb/",
       "is_new": true
     },
     {
       "title": "5.4M Solar Panels",
       "link": "https://tech.marksblogg.com/american-solar-farms-v3.html",
       "is_new": false
+    },
+    {
+      "title": "Building a Statically Typed Shell",
+      "link": "https://crowdhailer.me/2026-12-29/statically-typed-shell/",
+      "is_new": true
+    },
+    {
+      "title": "An image diffusion model inside a font",
+      "link": "https://glyphs.maxbridgland.com/",
+      "is_new": true
+    }
+  ],
+  "removed": [
+    {
+      "title": "ChatGPT is not your friend",
+      "link": "http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html",
+      "is_new": true
+    },
+    {
+      "title": "Building a joyful and extensive font-testing machine",
+      "link": "https://lucassifoni.info/blog/building-a-typographic-tester-station-with-elixir/",
+      "is_new": true
+    },
+    {
+      "title": "1700 rave tapes uploaded to the Internet Archive",
+      "link": "https://boingboing.net/2026/12/27/1700-rave-tapes-uploaded-to-the-internet-archive.html",
+      "is_new": false
+    },
+    {
+      "title": "Langlands reciprocity for GL_n over number fields and Grand Riemann Hypothesis",
+      "link": "https://github.com/constantterm/gln",
+      "is_new": false
+    },
+    {
+      "title": "TexFont: A font that typesets LaTeX",
+      "link": "https://theblazehen.github.io/texfont/",
+      "is_new": true
+    },
+    {
+      "title": "EWM – Emacs Wayland Manager",
+      "link": "https://codeberg.org/ezemtsov/ewm",
+      "is_new": true
     },
     {
       "title": "Scientists turned fish cells into lasers",
@@ -150,93 +212,6 @@
     {
       "title": "Terry A. Davis",
       "link": "https://en.wikipedia.org/wiki/Terry_A._Davis",
-      "is_new": false
-    }
-  ],
-  "removed": [
-    {
-      "title": "Discovery of auroral radio emission from the exoplanet β Pictoris b",
-      "link": "https://arxiv.org/abs/2609.16720",
-      "is_new": true
-    },
-    {
-      "title": "The First Collisions for MD5 + SHA-1 and MD5 + SHA-0",
-      "link": "https://github.com/kpdyer/dualcoll",
-      "is_new": true
-    },
-    {
-      "title": "Counting large numbers of events in small floating point registers",
-      "link": "https://dotat.at/@/2026-12-02-approx-count.html",
-      "is_new": true
-    },
-    {
-      "title": "3D globe showing where 12,000 movies were filmed",
-      "link": "https://tenthrow.com/places/",
-      "is_new": true
-    },
-    {
-      "title": "A rare look inside the shuttered San Francisco Centre mall",
-      "link": "https://www.mrericsir.com/blog/local/its-christmas-lets-visit-the-westfield-san-francisco-centre-mall/",
-      "is_new": true
-    },
-    {
-      "title": "Why Anthropic is a bad company",
-      "link": "https://osano.ai/words/anthropic-is-evil",
-      "is_new": true
-    },
-    {
-      "title": "Building a C++ build system with C++ modules support",
-      "link": "https://ozgurakkurt.com/blog/cpp-build-system/",
-      "is_new": true
-    },
-    {
-      "title": "Unbricking a Fiio Echo Mini",
-      "link": "https://anarc.at/blog/2026-12-26-fiio-unbrick/",
-      "is_new": true
-    },
-    {
-      "title": "BamboUI: C++20 UI Framework",
-      "link": "https://bamboui.art/",
-      "is_new": true
-    },
-    {
-      "title": "SBCL 2.7",
-      "link": "https://sbcl.org/news.html#2.7.0",
-      "is_new": true
-    },
-    {
-      "title": "Times the US military tried to shoot down the planet Venus",
-      "link": "https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html",
-      "is_new": false
-    },
-    {
-      "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
-      "link": "https://twitter.com/dennisivy11/status/2137618379943084101",
-      "is_new": true
-    },
-    {
-      "title": "What is \"Glistening Summit\"? Evidence of more fingerprinting inside Claude?",
-      "link": "https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening/",
-      "is_new": true
-    },
-    {
-      "title": "Show HN: gpucc – An experimental fully GPU-based C compiler",
-      "link": "https://github.com/kklemon/gpucc",
-      "is_new": false
-    },
-    {
-      "title": "ReBIOS: Get legacy BIOS back on UEFI-only systems",
-      "link": "https://github.com/ReBIOS-Project/ReBIOS",
-      "is_new": false
-    },
-    {
-      "title": "Human Clock",
-      "link": "https://humanclock.com/",
-      "is_new": true
-    },
-    {
-      "title": "Medical Imaging: How X-Ray, CT, Ultrasound, Pet and MRI Work",
-      "link": "https://iamtechartist.com/medical-imaging/",
       "is_new": false
     }
   ]
