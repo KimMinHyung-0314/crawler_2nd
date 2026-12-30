@@ -1,10 +1,45 @@
 {
-  "crawled_at": "2026-12-30 19:14",
-  "prev_crawled_at": "2026-12-30 11:23",
+  "crawled_at": "2026-12-31 03:13",
+  "prev_crawled_at": "2026-12-30 19:14",
   "items": [
+    {
+      "title": "Ladybird is now available for Windows",
+      "link": "https://ladybird.org/posts/windows-alpha/",
+      "is_new": true
+    },
+    {
+      "title": "How LLMs work, an intuitive and visual guide",
+      "link": "https://www.jonathanlhuang.com/llms/",
+      "is_new": true
+    },
+    {
+      "title": "Embracing USB-C",
+      "link": "https://chuck.is/usb-c/",
+      "is_new": true
+    },
     {
       "title": "Ask HN: Is requiring Full Disk Access for a coding test normal now?",
       "link": "https://news.ycombinator.com/item?id=51090202",
+      "is_new": false
+    },
+    {
+      "title": "Show HN: Websites that closed for the holidays for security reasons",
+      "link": "https://www.adriankrebs.ch/blog/holiday-shutdowns/",
+      "is_new": true
+    },
+    {
+      "title": "Shrooms.md – recreational drugs for your agent",
+      "link": "https://github.com/xraymemory/shrooms.md",
+      "is_new": true
+    },
+    {
+      "title": "Fingerprinting the Terminally Online: Lies, Damned Lies, and Term=Xterm-256color [video]",
+      "link": "https://media.ccc.de/v/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color",
+      "is_new": true
+    },
+    {
+      "title": "'I'd like to speak to a human.' In California, that will soon be a right",
+      "link": "https://www.washingtonpost.com/nation/2026/12/30/california-is-giving-customers-right-speak-human/",
       "is_new": true
     },
     {
@@ -13,18 +48,33 @@
       "is_new": false
     },
     {
-      "title": "A fast, formally verified, and trustworthy Wasm compiler",
-      "link": "https://arxiv.org/abs/2612.42643",
+      "title": "Who Gets the Moon's Radio Spectrum?",
+      "link": "https://spectrum.ieee.org/moon-radio-spectrum",
       "is_new": true
     },
     {
-      "title": "Surging electricity investment is transforming life in the global south",
-      "link": "https://economist.com/business/2026/12/29/surging-electricity-investment-is-transforming-life-in-the-global-south",
+      "title": "A Rare Portrait of the New York Times Newsroom on the Night the Titanic Sank",
+      "link": "https://www.nytimes.com/interactive/2026/12/09/world/titanic-sinking-news-coverage-1912.html",
       "is_new": true
     },
     {
-      "title": "Beating Neural Nets with Code",
-      "link": "https://trinkle23897.github.io/beating-neural-nets/",
+      "title": "Software Isn't Having a Comeback. Cybersecurity Is",
+      "link": "https://money.bearblog.dev/software-isnt-having-a-comeback-cybersecurity-is/",
+      "is_new": true
+    },
+    {
+      "title": "SectorC: A C Compiler that fits in the 512 byte boot sector",
+      "link": "https://github.com/xorvoid/sectorc",
+      "is_new": true
+    },
+    {
+      "title": "Debunking the cats vs. snakes response time myth",
+      "link": "https://reptilis.net/2026/12/29/debunking-the-cats-vs-snakes-response-time-myth/",
+      "is_new": true
+    },
+    {
+      "title": "Spooky False Sharing at a Distance",
+      "link": "https://orlp.net/blog/spooky-false-sharing/",
       "is_new": true
     },
     {
@@ -33,8 +83,58 @@
       "is_new": false
     },
     {
+      "title": "'Artificial' Is the True, Terrifying Sequel to 'The Social Network'",
+      "link": "https://www.gq.com/story/artificial-movie-the-social-network",
+      "is_new": true
+    },
+    {
+      "title": "IBM Ends Visa Sponsorship, Gives Workers Until Dec 31 to Relocate or Leave",
+      "link": "https://www.lawcommentary.com/articles/ibm-visa-green-card-sponsorship-december-31-deadline",
+      "is_new": true
+    },
+    {
+      "title": "A fast, formally verified, and trustworthy Wasm compiler",
+      "link": "https://arxiv.org/abs/2612.42643",
+      "is_new": false
+    },
+    {
+      "title": "Beating Neural Nets with Code",
+      "link": "https://trinkle23897.github.io/beating-neural-nets/",
+      "is_new": false
+    },
+    {
+      "title": "'I'd rather go to prison than let anyone buy my art' Theodore Major",
+      "link": "https://www.theguardian.com/artanddesign/2026/dec/27/theodore-major-revival-wigan-forgotten-english-master",
+      "is_new": true
+    },
+    {
       "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
       "link": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
+      "is_new": false
+    },
+    {
+      "title": "Europe's Electricity, Live",
+      "link": "https://380kv.eu/",
+      "is_new": false
+    },
+    {
+      "title": "Withings' reverses banning GrapheneOS after pressure",
+      "link": "https://support.withings.com/hc/en-us/community/posts/54581480694033",
+      "is_new": true
+    },
+    {
+      "title": "1700 rave tapes from 1988-1995 uploaded to Internet Archive",
+      "link": "https://www.reddit.com/r/jungle/comments/1ysho3i/1700_rave_tapes_from_19881995_uploaded_to",
+      "is_new": false
+    },
+    {
+      "title": "ARMing Java: digging into an obscure hardware JVM",
+      "link": "https://fractalfir.github.io/generated_html/jazelle.html",
+      "is_new": true
+    },
+    {
+      "title": "Spain arrests man suspected of AI-powered cyberattack on traffic authority",
+      "link": "https://www.reuters.com/technology/spain-arrests-man-suspected-ai-powered-cyberattack-traffic-authority-2026-12-30/",
       "is_new": true
     },
     {
@@ -43,9 +143,21 @@
       "is_new": false
     },
     {
-      "title": "Europe's Electricity, Live",
-      "link": "https://380kv.eu/",
-      "is_new": false
+      "title": "Show HN: Much Faster Rust Compiles",
+      "link": "https://github.com/eisbaw/rustc-brr",
+      "is_new": true
+    },
+    {
+      "title": "Anansi: Infinitely extensible web browser, keyboard+mouse-driven, hackable Lisp",
+      "link": "https://github.com/jjba23/anansi",
+      "is_new": true
+    }
+  ],
+  "removed": [
+    {
+      "title": "Surging electricity investment is transforming life in the global south",
+      "link": "https://economist.com/business/2026/12/29/surging-electricity-investment-is-transforming-life-in-the-global-south",
+      "is_new": true
     },
     {
       "title": "Japan engineer behind QR code drew inspiration from Go board games with father",
@@ -56,11 +168,6 @@
       "title": "The next wave of software innovation will come from removing layers",
       "link": "https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers",
       "is_new": false
-    },
-    {
-      "title": "1700 rave tapes from 1988-1995 uploaded to Internet Archive",
-      "link": "https://www.reddit.com/r/jungle/comments/1ysho3i/1700_rave_tapes_from_19881995_uploaded_to",
-      "is_new": true
     },
     {
       "title": "Si4825-A10 Broadcast Mechanical Tuning Am/FM/SW Radio Receiver [pdf]",
@@ -151,68 +258,6 @@
       "title": "An image diffusion model inside a font",
       "link": "https://glyphs.maxbridgland.com/",
       "is_new": true
-    }
-  ],
-  "removed": [
-    {
-      "title": "ChatGPT is not your friend",
-      "link": "http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html",
-      "is_new": true
-    },
-    {
-      "title": "Building a joyful and extensive font-testing machine",
-      "link": "https://lucassifoni.info/blog/building-a-typographic-tester-station-with-elixir/",
-      "is_new": true
-    },
-    {
-      "title": "1700 rave tapes uploaded to the Internet Archive",
-      "link": "https://boingboing.net/2026/12/27/1700-rave-tapes-uploaded-to-the-internet-archive.html",
-      "is_new": false
-    },
-    {
-      "title": "Langlands reciprocity for GL_n over number fields and Grand Riemann Hypothesis",
-      "link": "https://github.com/constantterm/gln",
-      "is_new": false
-    },
-    {
-      "title": "TexFont: A font that typesets LaTeX",
-      "link": "https://theblazehen.github.io/texfont/",
-      "is_new": true
-    },
-    {
-      "title": "EWM – Emacs Wayland Manager",
-      "link": "https://codeberg.org/ezemtsov/ewm",
-      "is_new": true
-    },
-    {
-      "title": "Scientists turned fish cells into lasers",
-      "link": "https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/",
-      "is_new": true
-    },
-    {
-      "title": "Show HN: Melbourne in 3D, with its real trams, trains and buses moving live",
-      "link": "https://melb.now/",
-      "is_new": true
-    },
-    {
-      "title": "How Postgres Gets Developed",
-      "link": "https://www.snowflake.com/en/blog/engineering/how-postgres-actually-gets-built/",
-      "is_new": true
-    },
-    {
-      "title": "Oooops they did it again",
-      "link": "https://streaming.media.ccc.de/40c3/relive/d9a83535-ae20-5d7c-bef6-634fcabc78d6",
-      "is_new": true
-    },
-    {
-      "title": "Using Merkle trees as a final line of defense and a challenge",
-      "link": "https://blog.magnolia-ca.eu/signer/",
-      "is_new": true
-    },
-    {
-      "title": "Terry A. Davis",
-      "link": "https://en.wikipedia.org/wiki/Terry_A._Davis",
-      "is_new": false
     }
   ]
 }
