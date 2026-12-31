@@ -1,25 +1,140 @@
 {
-  "crawled_at": "2026-12-31 16:38",
-  "prev_crawled_at": "2026-12-31 09:17",
+  "crawled_at": "2027-01-01 00:56",
+  "prev_crawled_at": "2026-12-31 16:38",
   "items": [
+    {
+      "title": "ChatGPT Desktop uploads local code with training and analytics off",
+      "link": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+      "is_new": true
+    },
+    {
+      "title": "Claude Sift Beacon Evidence",
+      "link": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+      "is_new": true
+    },
+    {
+      "title": "\"Good Enough\" Local Inference on Mac",
+      "link": "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/",
+      "is_new": true
+    },
+    {
+      "title": "Home Assistant, beyond the light switch",
+      "link": "https://dr-knz.net/ha/",
+      "is_new": true
+    },
+    {
+      "title": "Niri 26.12 Released",
+      "link": "https://lwn.net/Articles/1117144/",
+      "is_new": true
+    },
+    {
+      "title": "Performance Prompts",
+      "link": "https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html",
+      "is_new": true
+    },
+    {
+      "title": "JD.com to train 100k engineers to run robots remotely",
+      "link": "https://heavytechasia.com/jd-com-to-train-100-000-engineers-to-run-robots-remotely/",
+      "is_new": true
+    },
+    {
+      "title": "Tell HN: Happy New Year",
+      "link": "https://news.ycombinator.com/item?id=51130763",
+      "is_new": true
+    },
+    {
+      "title": "Researcher Used an iPhone Camera and AI to Reconstruct Sound from a Vinyl Record",
+      "link": "https://petapixel.com/2026/12/28/researcher-used-an-iphone-camera-and-ai-to-reconstruct-sound-from-a-vinyl-record/",
+      "is_new": true
+    },
+    {
+      "title": "Maybe We're All a Bit Liable?",
+      "link": "https://leejo.github.io/2026/12/31/liability/",
+      "is_new": true
+    },
+    {
+      "title": "Chromium, The open-source web browser Google Chrome is built from, is in F-Droid",
+      "link": "https://f-droid.org/packages/org.chromium.chrome.fdroid/",
+      "is_new": true
+    },
+    {
+      "title": "9,502 programming languages in one self-reproducing loop",
+      "link": "https://ghuntley.com/quine/",
+      "is_new": true
+    },
+    {
+      "title": "Titanium Cutting Boards Tested – Worst for Knife Dulling",
+      "link": "https://prudentreviews.com/titanium-stainless-steel-cutting-boards-review/",
+      "is_new": true
+    },
+    {
+      "title": "US enacts first law banning prediction market contracts tied to war, terrorism",
+      "link": "https://finance.yahoo.com/markets/article/us-enacts-first-law-regulating-prediction-market-bets-banning-contracts-tied-to-war-terrorism-203922227.html",
+      "is_new": true
+    },
+    {
+      "title": "Goodbye EC-256",
+      "link": "https://www.feistyduck.com/newsletter/issue_144_goodbye_ec-256",
+      "is_new": true
+    },
+    {
+      "title": "Nice Plaintext Formats",
+      "link": "https://aartaka.me/plaintext-formats.html",
+      "is_new": true
+    },
     {
       "title": "Cryptographic Algorithm Transitions",
       "link": "https://csrc.nist.gov/projects/crypto-transitions",
       "is_new": false
     },
     {
-      "title": "Ladybird is now available for Windows",
-      "link": "https://ladybird.org/posts/windows-alpha/",
-      "is_new": false
+      "title": "OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History",
+      "link": "https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/",
+      "is_new": true
     },
     {
-      "title": "How LLMs work, an intuitive and visual guide",
-      "link": "https://www.jonathanlhuang.com/llms/",
-      "is_new": false
+      "title": "4chan has now banned real pornography site-wide",
+      "link": "https://news.ycombinator.com/item?id=51131916",
+      "is_new": true
+    },
+    {
+      "title": "Show HN: Picgrep – ripgrep for images: cat{2} on sofa -dog, OCR, CLIP",
+      "link": "https://github.com/sunmodza/picgrep",
+      "is_new": true
+    },
+    {
+      "title": "ARTEX attacks and how to stop them",
+      "link": "https://stopartex.com/ttps",
+      "is_new": true
+    },
+    {
+      "title": "Kimi 3.2 Flash (332B)",
+      "link": "https://twitter.com/casper_hansen_/status/2138353458055131327",
+      "is_new": true
+    },
+    {
+      "title": "Dark Magic with Matrix",
+      "link": "https://www.nijho.lt/post/dark-magic-with-matrix/",
+      "is_new": true
+    },
+    {
+      "title": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
+      "link": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
+      "is_new": true
     },
     {
       "title": "Computer, Please",
       "link": "https://computerplease.dev/",
+      "is_new": false
+    },
+    {
+      "title": "I just stole $960 from the lemmy.1095.me spambots",
+      "link": "https://fedia.io/m/fediverse@lemmy.world/t/4716636",
+      "is_new": true
+    },
+    {
+      "title": "WhatsApp's metadata collection undermines end-to-end encryption",
+      "link": "https://symbolic.software/blog/2026-12-30-whatsapp/",
       "is_new": true
     },
     {
@@ -35,7 +150,19 @@
     {
       "title": "Why I love Julia",
       "link": "https://blog.ofdisorder.de/blogs/006.html",
-      "is_new": true
+      "is_new": false
+    }
+  ],
+  "removed": [
+    {
+      "title": "Ladybird is now available for Windows",
+      "link": "https://ladybird.org/posts/windows-alpha/",
+      "is_new": false
+    },
+    {
+      "title": "How LLMs work, an intuitive and visual guide",
+      "link": "https://www.jonathanlhuang.com/llms/",
+      "is_new": false
     },
     {
       "title": "BBB(3, 3) > 10 ↑↑↑ 3",
@@ -151,88 +278,6 @@
       "title": "Debunking the cats vs. snakes response time myth",
       "link": "https://reptilis.net/2026/12/29/debunking-the-cats-vs-snakes-response-time-myth/",
       "is_new": false
-    }
-  ],
-  "removed": [
-    {
-      "title": "Cryptography's Main-Character-Syndrome Problem",
-      "link": "https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html",
-      "is_new": true
-    },
-    {
-      "title": "How to install Anubis on SteamOS",
-      "link": "https://xeiaso.net/blog/2026/anubis-steam-deck/",
-      "is_new": true
-    },
-    {
-      "title": "When models prefer what humans strongly reject: Revision in open-ended domains",
-      "link": "https://arxiv.org/abs/2612.40127",
-      "is_new": true
-    },
-    {
-      "title": "What Are Humans Worth in a Post-AI World?",
-      "link": "https://www.geopolitechs.org/p/what-are-humans-worth-in-a-post-ai",
-      "is_new": true
-    },
-    {
-      "title": "Two disjoint Riemann Hypothesis proofs in constantterm/gln, no Challenge.lean",
-      "link": "https://massr.net/maths/two-synthetic-rh/",
-      "is_new": true
-    },
-    {
-      "title": "SpaceX used Anthropic AI to train Grok",
-      "link": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
-      "is_new": true
-    },
-    {
-      "title": "Effective ML Revisited (2011)",
-      "link": "https://blog.janestreet.com/effective-ml-revisited/",
-      "is_new": true
-    },
-    {
-      "title": "My Dinner with Rasputin (1924)",
-      "link": "https://longreads.com/2016/05/03/my-dinner-with-rasputin-2/",
-      "is_new": true
-    },
-    {
-      "title": "A list of websites that are closed for the holidays",
-      "link": "https://www.adriankrebs.ch/blog/holiday-shutdowns/",
-      "is_new": false
-    },
-    {
-      "title": "Past Imperfect: The art of telling the full story",
-      "link": "https://yalereview.org/article/yiyun-li-past-imperfect",
-      "is_new": true
-    },
-    {
-      "title": "AI is taking away my vacation",
-      "link": "https://mikolajbiernat.com/blog/ai-is-taking-away-my-vacation",
-      "is_new": true
-    },
-    {
-      "title": "The Most Important Question of the Post-AI Era",
-      "link": "https://www.fredgao.com/p/black-myth-wukongs-creator-just-wrote",
-      "is_new": true
-    },
-    {
-      "title": "Surging electricity investment is transforming life in the global south",
-      "link": "https://economist.com/business/2026/12/29/surging-electricity-investment-is-transforming-life-in-the-global-south",
-      "is_new": true
-    },
-    {
-      "title": "A Forge for Fossil Repositories",
-      "link": "https://zeitforge.app/r/dmestas/quarry",
-      "is_new": true
-    },
-    {
-      "title": "Why Copenhagen is the coolest place to knit",
-      "link": "https://www.ft.com/content/6ebd4c64-5dfc-4386-baca-1c495d3d1027",
-      "is_new": true
-    },
-    {
-      "title": "Show HN: Strict – Peer-to-peer Mac screen sharing powered by Tailscale",
-      "link": "https://strict.ai/blog/peer-to-peer-mac-screen-sharing",
-      "is_new": true
     }
   ]
 }
