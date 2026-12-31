@@ -1,11 +1,11 @@
 {
-  "crawled_at": "2026-12-31 09:17",
-  "prev_crawled_at": "2026-12-31 03:13",
+  "crawled_at": "2026-12-31 16:38",
+  "prev_crawled_at": "2026-12-31 09:17",
   "items": [
     {
-      "title": "NIST – Cryptographic Algorithm Transitions",
+      "title": "Cryptographic Algorithm Transitions",
       "link": "https://csrc.nist.gov/projects/crypto-transitions",
-      "is_new": true
+      "is_new": false
     },
     {
       "title": "Ladybird is now available for Windows",
@@ -18,28 +18,8 @@
       "is_new": false
     },
     {
-      "title": "Cryptography's Main-Character-Syndrome Problem",
-      "link": "https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html",
-      "is_new": true
-    },
-    {
-      "title": "BBB(3, 3) > 10 ↑↑↑ 3",
-      "link": "https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html",
-      "is_new": true
-    },
-    {
-      "title": "How to install Anubis on SteamOS",
-      "link": "https://xeiaso.net/blog/2026/anubis-steam-deck/",
-      "is_new": true
-    },
-    {
-      "title": "Down the USB-C rabbit hole",
-      "link": "https://chuck.is/usb-c/",
-      "is_new": false
-    },
-    {
-      "title": "RSS is the best social media network/platform/protocol, here's why",
-      "link": "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html",
+      "title": "Computer, Please",
+      "link": "https://computerplease.dev/",
       "is_new": true
     },
     {
@@ -48,23 +28,150 @@
       "is_new": false
     },
     {
-      "title": "When models prefer what humans strongly reject: Revision in open-ended domains",
-      "link": "https://arxiv.org/abs/2612.40127",
+      "title": "Down the USB-C rabbit hole",
+      "link": "https://chuck.is/usb-c/",
+      "is_new": false
+    },
+    {
+      "title": "Why I love Julia",
+      "link": "https://blog.ofdisorder.de/blogs/006.html",
+      "is_new": true
+    },
+    {
+      "title": "BBB(3, 3) > 10 ↑↑↑ 3",
+      "link": "https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html",
+      "is_new": false
+    },
+    {
+      "title": "Card skimmer hiding inside an icon as an invisible 1px image",
+      "link": "https://twitter.com/Scott_Helme/status/2138230239595503641",
+      "is_new": true
+    },
+    {
+      "title": "Vegetables are now half as nutritious than 60 years ago?",
+      "link": "https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html",
+      "is_new": true
+    },
+    {
+      "title": "RSS is the modern web at a more sensible pace",
+      "link": "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html",
+      "is_new": false
+    },
+    {
+      "title": "Running Windows NT on a PlayStation 2",
+      "link": "https://rgsilva.com/blog/ps2-nt/",
+      "is_new": true
+    },
+    {
+      "title": "We live in a poorly written sci-fi movie",
+      "link": "https://galshaya.com/sci-fi",
+      "is_new": true
+    },
+    {
+      "title": "We liberated WiFi-based distance measurement on the ESP32-C3 [video]",
+      "link": "https://media.ccc.de/v/40c3-2680-how-we-liberated-wifi-based-distance-measurement-on-proprietary-hardware-esp32-c3",
+      "is_new": false
+    },
+    {
+      "title": "ARMing Java: digging into an obscure hardware JVM",
+      "link": "https://fractalfir.github.io/generated_html/jazelle.html",
+      "is_new": false
+    },
+    {
+      "title": "A lightweight and fast UDP to TCP obfuscator in Rust",
+      "link": "https://github.com/dndx/phantun",
+      "is_new": true
+    },
+    {
+      "title": "Omnifixo: A Different Design Approach to \"Helping Hands\" for Soldering",
+      "link": "https://www.core77.com/posts/146083/Omnifixo-A-Different-Design-Approach-to-Helping-Hands-for-Soldering",
       "is_new": true
     },
     {
       "title": "Terminal Graphics Kit",
       "link": "https://www.tgk.dev/",
+      "is_new": false
+    },
+    {
+      "title": "The stubborn genius of Theodore Major",
+      "link": "https://www.theguardian.com/artanddesign/2026/dec/27/theodore-major-revival-wigan-forgotten-english-master",
       "is_new": true
     },
     {
-      "title": "What Are Humans Worth in a Post-AI World?",
-      "link": "https://www.geopolitechs.org/p/what-are-humans-worth-in-a-post-ai",
+      "title": "Ask HN: Is requiring Full Disk Access for a coding test normal now?",
+      "link": "https://news.ycombinator.com/item?id=51090202",
+      "is_new": false
+    },
+    {
+      "title": "Oooops they did it again [video]",
+      "link": "https://streaming.media.ccc.de/40c3/relive/d9a83535-ae20-5d7c-bef6-634fcabc78d6",
+      "is_new": true
+    },
+    {
+      "title": "Who gets the moon's radio spectrum?",
+      "link": "https://spectrum.ieee.org/moon-radio-spectrum",
+      "is_new": false
+    },
+    {
+      "title": "Request Your Claude Data",
+      "link": "https://declauding.org/",
+      "is_new": true
+    },
+    {
+      "title": "What's Under VLC's Santa Hat?",
+      "link": "https://priyavr.at/blog/vlc-santa-hat/",
       "is_new": true
     },
     {
       "title": "USG Follow-Up Joint Statement on Post Quantum Cryptography",
       "link": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/",
+      "is_new": false
+    },
+    {
+      "title": "A rare portrait of the newsroom on the night the Titanic sank",
+      "link": "https://www.nytimes.com/interactive/2026/12/09/world/titanic-sinking-news-coverage-1912.html",
+      "is_new": true
+    },
+    {
+      "title": "Reverse engineering the Loona pet robot's local protocol",
+      "link": "https://github.com/AndreiAvadanei/loona-robot/blob/main/docs/re/app-protocol/README.md",
+      "is_new": true
+    },
+    {
+      "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
+      "link": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
+      "is_new": true
+    },
+    {
+      "title": "IBM ends U.S. visa sponsorship for most positions in its consulting division",
+      "link": "https://www.lawcommentary.com/articles/ibm-visa-green-card-sponsorship-december-31-deadline",
+      "is_new": true
+    },
+    {
+      "title": "Debunking the cats vs. snakes response time myth",
+      "link": "https://reptilis.net/2026/12/29/debunking-the-cats-vs-snakes-response-time-myth/",
+      "is_new": false
+    }
+  ],
+  "removed": [
+    {
+      "title": "Cryptography's Main-Character-Syndrome Problem",
+      "link": "https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html",
+      "is_new": true
+    },
+    {
+      "title": "How to install Anubis on SteamOS",
+      "link": "https://xeiaso.net/blog/2026/anubis-steam-deck/",
+      "is_new": true
+    },
+    {
+      "title": "When models prefer what humans strongly reject: Revision in open-ended domains",
+      "link": "https://arxiv.org/abs/2612.40127",
+      "is_new": true
+    },
+    {
+      "title": "What Are Humans Worth in a Post-AI World?",
+      "link": "https://www.geopolitechs.org/p/what-are-humans-worth-in-a-post-ai",
       "is_new": true
     },
     {
@@ -78,18 +185,8 @@
       "is_new": true
     },
     {
-      "title": "Who gets the moon's radio spectrum?",
-      "link": "https://spectrum.ieee.org/moon-radio-spectrum",
-      "is_new": false
-    },
-    {
       "title": "Effective ML Revisited (2011)",
       "link": "https://blog.janestreet.com/effective-ml-revisited/",
-      "is_new": true
-    },
-    {
-      "title": "We liberated WiFi-based distance measurement on the ESP32-C3 [video]",
-      "link": "https://media.ccc.de/v/40c3-2680-how-we-liberated-wifi-based-distance-measurement-on-proprietary-hardware-esp32-c3",
       "is_new": true
     },
     {
@@ -103,19 +200,9 @@
       "is_new": false
     },
     {
-      "title": "ARMing Java: digging into an obscure hardware JVM",
-      "link": "https://fractalfir.github.io/generated_html/jazelle.html",
-      "is_new": false
-    },
-    {
       "title": "Past Imperfect: The art of telling the full story",
       "link": "https://yalereview.org/article/yiyun-li-past-imperfect",
       "is_new": true
-    },
-    {
-      "title": "Debunking the cats vs. snakes response time myth",
-      "link": "https://reptilis.net/2026/12/29/debunking-the-cats-vs-snakes-response-time-myth/",
-      "is_new": false
     },
     {
       "title": "AI is taking away my vacation",
@@ -138,11 +225,6 @@
       "is_new": true
     },
     {
-      "title": "Ask HN: Is requiring Full Disk Access for a coding test normal now?",
-      "link": "https://news.ycombinator.com/item?id=51090202",
-      "is_new": false
-    },
-    {
       "title": "Why Copenhagen is the coolest place to knit",
       "link": "https://www.ft.com/content/6ebd4c64-5dfc-4386-baca-1c495d3d1027",
       "is_new": true
@@ -150,113 +232,6 @@
     {
       "title": "Show HN: Strict – Peer-to-peer Mac screen sharing powered by Tailscale",
       "link": "https://strict.ai/blog/peer-to-peer-mac-screen-sharing",
-      "is_new": true
-    }
-  ],
-  "removed": [
-    {
-      "title": "Fingerprinting the Terminally Online: Lies, Damned Lies, and Term=Xterm-256color [video]",
-      "link": "https://media.ccc.de/v/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color",
-      "is_new": true
-    },
-    {
-      "title": "'I'd like to speak to a human.' In California, that will soon be a right",
-      "link": "https://www.washingtonpost.com/nation/2026/12/30/california-is-giving-customers-right-speak-human/",
-      "is_new": true
-    },
-    {
-      "title": "A 26-year-old glibc bug that gives you root without a password",
-      "link": "https://wakefield.co/research/glibc-local-privilege-escalation",
-      "is_new": false
-    },
-    {
-      "title": "A Rare Portrait of the New York Times Newsroom on the Night the Titanic Sank",
-      "link": "https://www.nytimes.com/interactive/2026/12/09/world/titanic-sinking-news-coverage-1912.html",
-      "is_new": true
-    },
-    {
-      "title": "Software Isn't Having a Comeback. Cybersecurity Is",
-      "link": "https://money.bearblog.dev/software-isnt-having-a-comeback-cybersecurity-is/",
-      "is_new": true
-    },
-    {
-      "title": "SectorC: A C Compiler that fits in the 512 byte boot sector",
-      "link": "https://github.com/xorvoid/sectorc",
-      "is_new": true
-    },
-    {
-      "title": "Spooky False Sharing at a Distance",
-      "link": "https://orlp.net/blog/spooky-false-sharing/",
-      "is_new": true
-    },
-    {
-      "title": "Ask HN: Best short but information dense books?",
-      "link": "https://news.ycombinator.com/item?id=51109767",
-      "is_new": false
-    },
-    {
-      "title": "'Artificial' Is the True, Terrifying Sequel to 'The Social Network'",
-      "link": "https://www.gq.com/story/artificial-movie-the-social-network",
-      "is_new": true
-    },
-    {
-      "title": "IBM Ends Visa Sponsorship, Gives Workers Until Dec 31 to Relocate or Leave",
-      "link": "https://www.lawcommentary.com/articles/ibm-visa-green-card-sponsorship-december-31-deadline",
-      "is_new": true
-    },
-    {
-      "title": "A fast, formally verified, and trustworthy Wasm compiler",
-      "link": "https://arxiv.org/abs/2612.42643",
-      "is_new": false
-    },
-    {
-      "title": "Beating Neural Nets with Code",
-      "link": "https://trinkle23897.github.io/beating-neural-nets/",
-      "is_new": false
-    },
-    {
-      "title": "'I'd rather go to prison than let anyone buy my art' Theodore Major",
-      "link": "https://www.theguardian.com/artanddesign/2026/dec/27/theodore-major-revival-wigan-forgotten-english-master",
-      "is_new": true
-    },
-    {
-      "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
-      "link": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
-      "is_new": false
-    },
-    {
-      "title": "Europe's Electricity, Live",
-      "link": "https://380kv.eu/",
-      "is_new": false
-    },
-    {
-      "title": "Withings' reverses banning GrapheneOS after pressure",
-      "link": "https://support.withings.com/hc/en-us/community/posts/54581480694033",
-      "is_new": true
-    },
-    {
-      "title": "1700 rave tapes from 1988-1995 uploaded to Internet Archive",
-      "link": "https://www.reddit.com/r/jungle/comments/1ysho3i/1700_rave_tapes_from_19881995_uploaded_to",
-      "is_new": false
-    },
-    {
-      "title": "Spain arrests man suspected of AI-powered cyberattack on traffic authority",
-      "link": "https://www.reuters.com/technology/spain-arrests-man-suspected-ai-powered-cyberattack-traffic-authority-2026-12-30/",
-      "is_new": true
-    },
-    {
-      "title": "Happy 17th Birthday to Krebsonsecurity.com",
-      "link": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
-      "is_new": false
-    },
-    {
-      "title": "Show HN: Much Faster Rust Compiles",
-      "link": "https://github.com/eisbaw/rustc-brr",
-      "is_new": true
-    },
-    {
-      "title": "Anansi: Infinitely extensible web browser, keyboard+mouse-driven, hackable Lisp",
-      "link": "https://github.com/jjba23/anansi",
       "is_new": true
     }
   ]
