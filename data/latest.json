@@ -1,50 +1,162 @@
 {
-  "crawled_at": "2027-01-01 00:56",
-  "prev_crawled_at": "2026-12-31 16:38",
+  "crawled_at": "2027-01-01 06:43",
+  "prev_crawled_at": "2027-01-01 00:56",
   "items": [
     {
-      "title": "ChatGPT Desktop uploads local code with training and analytics off",
-      "link": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+      "title": "River-1-Base: 2.66T-parameter open-weight model",
+      "link": "https://river.ai/river-1-base",
       "is_new": true
     },
     {
       "title": "Claude Sift Beacon Evidence",
       "link": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+      "is_new": false
+    },
+    {
+      "title": "Grok 5",
+      "link": "https://spacexsi.com/news/grok-5",
       "is_new": true
     },
     {
-      "title": "\"Good Enough\" Local Inference on Mac",
-      "link": "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/",
+      "title": "Humans will walk on the Moon again before HS2 is finished",
+      "link": "https://keithbradnam.com/posts/humans-will-walk-on-the-moon-again-before-hs2-is-finished",
       "is_new": true
     },
     {
-      "title": "Home Assistant, beyond the light switch",
-      "link": "https://dr-knz.net/ha/",
+      "title": "ChatGPT Desktop uploads local code with training and analytics off",
+      "link": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+      "is_new": false
+    },
+    {
+      "title": "Explosions, Fires, and Toxic Ethylene Oxide Release at Dow Louisiana [pdf]",
+      "link": "https://www.csb.gov/assets/1/20/dow_investigation_report-final_(002).pdf",
+      "is_new": true
+    },
+    {
+      "title": "Nimony 6.0.0 – The final evolution of Nim",
+      "link": "https://nimony.org/version_6_0_0.html",
+      "is_new": true
+    },
+    {
+      "title": "Anchorsort: Simple Stable In-Place O(n log n) Sorting",
+      "link": "https://orlp.net/blog/anchorsort/",
       "is_new": true
     },
     {
       "title": "Niri 26.12 Released",
       "link": "https://lwn.net/Articles/1117144/",
-      "is_new": true
+      "is_new": false
+    },
+    {
+      "title": "\"Good Enough\" Local Inference on Mac",
+      "link": "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/",
+      "is_new": false
     },
     {
       "title": "Performance Prompts",
       "link": "https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html",
-      "is_new": true
-    },
-    {
-      "title": "JD.com to train 100k engineers to run robots remotely",
-      "link": "https://heavytechasia.com/jd-com-to-train-100-000-engineers-to-run-robots-remotely/",
-      "is_new": true
+      "is_new": false
     },
     {
       "title": "Tell HN: Happy New Year",
       "link": "https://news.ycombinator.com/item?id=51130763",
+      "is_new": false
+    },
+    {
+      "title": "US enacts first law banning prediction market contracts tied to war, terrorism",
+      "link": "https://finance.yahoo.com/markets/article/us-enacts-first-law-regulating-prediction-market-bets-banning-contracts-tied-to-war-terrorism-203922227.html",
+      "is_new": false
+    },
+    {
+      "title": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
+      "link": "https://twitter.com/thdxr/status/2138493207973376212",
       "is_new": true
+    },
+    {
+      "title": "End-to-End Encryption Is Not the End of the Story: Signal, WhatsApp [video]",
+      "link": "https://media.ccc.de/v/40c3-2718-end-to-end-encryption-is-not-the-end-of-the-story-security-and-privacy-issues-in-signal-whatsapp-co",
+      "is_new": true
+    },
+    {
+      "title": "Chromium, The open-source web browser Google Chrome is built from, is in F-Droid",
+      "link": "https://f-droid.org/packages/org.chromium.chrome.fdroid/",
+      "is_new": false
     },
     {
       "title": "Researcher Used an iPhone Camera and AI to Reconstruct Sound from a Vinyl Record",
       "link": "https://petapixel.com/2026/12/28/researcher-used-an-iphone-camera-and-ai-to-reconstruct-sound-from-a-vinyl-record/",
+      "is_new": false
+    },
+    {
+      "title": "Google treated consent as a 'speed bump' in the AI race – a $1B miscalculation",
+      "link": "https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent",
+      "is_new": true
+    },
+    {
+      "title": "Show HN: Raxis – I rebuilt PyTorch's core to understand how it works",
+      "link": "https://github.com/pgmesa/raxis",
+      "is_new": true
+    },
+    {
+      "title": "Goodbye EC-256",
+      "link": "https://www.feistyduck.com/newsletter/issue_144_goodbye_ec-256",
+      "is_new": false
+    },
+    {
+      "title": "Packages.ubuntu.com certificate expired on 12/30/2026",
+      "link": "https://packages.ubuntu.com/",
+      "is_new": true
+    },
+    {
+      "title": "Cyclone vs. the file cache: Benchmarking a memory-mapped page cache",
+      "link": "https://modpagespeed.com/blog/cyclone-cache-vs-file-cache-benchmark/",
+      "is_new": true
+    },
+    {
+      "title": "9,502 programming languages in one self-reproducing loop",
+      "link": "https://ghuntley.com/quine/",
+      "is_new": false
+    },
+    {
+      "title": "Most frontier labs are tracking you, and you cannot stop them",
+      "link": "https://awfulaitools.com/blog",
+      "is_new": true
+    },
+    {
+      "title": "Show HN: Picgrep – ripgrep for images: cat{2} on sofa -dog, OCR, CLIP",
+      "link": "https://github.com/sunmodza/picgrep",
+      "is_new": false
+    },
+    {
+      "title": "Nice Plaintext Formats",
+      "link": "https://aartaka.me/plaintext-formats.html",
+      "is_new": false
+    },
+    {
+      "title": "ARTEX attacks and how to stop them",
+      "link": "https://stopartex.com/ttps",
+      "is_new": false
+    },
+    {
+      "title": "Simulation of Gravitation",
+      "link": "https://www.wedesoft.de/simulation/2026/12/13/simulation-of-gravitation/",
+      "is_new": true
+    },
+    {
+      "title": "Foldnano: Extensible open web platform for DNA nanostructure design",
+      "link": "https://www.biorxiv.org/content/10.64898/2026.12.18.775071v2",
+      "is_new": true
+    },
+    {
+      "title": "Home Assistant, beyond the light switch",
+      "link": "https://dr-knz.net/ha/",
+      "is_new": false
+    }
+  ],
+  "removed": [
+    {
+      "title": "JD.com to train 100k engineers to run robots remotely",
+      "link": "https://heavytechasia.com/jd-com-to-train-100-000-engineers-to-run-robots-remotely/",
       "is_new": true
     },
     {
@@ -53,33 +165,8 @@
       "is_new": true
     },
     {
-      "title": "Chromium, The open-source web browser Google Chrome is built from, is in F-Droid",
-      "link": "https://f-droid.org/packages/org.chromium.chrome.fdroid/",
-      "is_new": true
-    },
-    {
-      "title": "9,502 programming languages in one self-reproducing loop",
-      "link": "https://ghuntley.com/quine/",
-      "is_new": true
-    },
-    {
       "title": "Titanium Cutting Boards Tested – Worst for Knife Dulling",
       "link": "https://prudentreviews.com/titanium-stainless-steel-cutting-boards-review/",
-      "is_new": true
-    },
-    {
-      "title": "US enacts first law banning prediction market contracts tied to war, terrorism",
-      "link": "https://finance.yahoo.com/markets/article/us-enacts-first-law-regulating-prediction-market-bets-banning-contracts-tied-to-war-terrorism-203922227.html",
-      "is_new": true
-    },
-    {
-      "title": "Goodbye EC-256",
-      "link": "https://www.feistyduck.com/newsletter/issue_144_goodbye_ec-256",
-      "is_new": true
-    },
-    {
-      "title": "Nice Plaintext Formats",
-      "link": "https://aartaka.me/plaintext-formats.html",
       "is_new": true
     },
     {
@@ -95,16 +182,6 @@
     {
       "title": "4chan has now banned real pornography site-wide",
       "link": "https://news.ycombinator.com/item?id=51131916",
-      "is_new": true
-    },
-    {
-      "title": "Show HN: Picgrep – ripgrep for images: cat{2} on sofa -dog, OCR, CLIP",
-      "link": "https://github.com/sunmodza/picgrep",
-      "is_new": true
-    },
-    {
-      "title": "ARTEX attacks and how to stop them",
-      "link": "https://stopartex.com/ttps",
       "is_new": true
     },
     {
@@ -150,133 +227,6 @@
     {
       "title": "Why I love Julia",
       "link": "https://blog.ofdisorder.de/blogs/006.html",
-      "is_new": false
-    }
-  ],
-  "removed": [
-    {
-      "title": "Ladybird is now available for Windows",
-      "link": "https://ladybird.org/posts/windows-alpha/",
-      "is_new": false
-    },
-    {
-      "title": "How LLMs work, an intuitive and visual guide",
-      "link": "https://www.jonathanlhuang.com/llms/",
-      "is_new": false
-    },
-    {
-      "title": "BBB(3, 3) > 10 ↑↑↑ 3",
-      "link": "https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html",
-      "is_new": false
-    },
-    {
-      "title": "Card skimmer hiding inside an icon as an invisible 1px image",
-      "link": "https://twitter.com/Scott_Helme/status/2138230239595503641",
-      "is_new": true
-    },
-    {
-      "title": "Vegetables are now half as nutritious than 60 years ago?",
-      "link": "https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html",
-      "is_new": true
-    },
-    {
-      "title": "RSS is the modern web at a more sensible pace",
-      "link": "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html",
-      "is_new": false
-    },
-    {
-      "title": "Running Windows NT on a PlayStation 2",
-      "link": "https://rgsilva.com/blog/ps2-nt/",
-      "is_new": true
-    },
-    {
-      "title": "We live in a poorly written sci-fi movie",
-      "link": "https://galshaya.com/sci-fi",
-      "is_new": true
-    },
-    {
-      "title": "We liberated WiFi-based distance measurement on the ESP32-C3 [video]",
-      "link": "https://media.ccc.de/v/40c3-2680-how-we-liberated-wifi-based-distance-measurement-on-proprietary-hardware-esp32-c3",
-      "is_new": false
-    },
-    {
-      "title": "ARMing Java: digging into an obscure hardware JVM",
-      "link": "https://fractalfir.github.io/generated_html/jazelle.html",
-      "is_new": false
-    },
-    {
-      "title": "A lightweight and fast UDP to TCP obfuscator in Rust",
-      "link": "https://github.com/dndx/phantun",
-      "is_new": true
-    },
-    {
-      "title": "Omnifixo: A Different Design Approach to \"Helping Hands\" for Soldering",
-      "link": "https://www.core77.com/posts/146083/Omnifixo-A-Different-Design-Approach-to-Helping-Hands-for-Soldering",
-      "is_new": true
-    },
-    {
-      "title": "Terminal Graphics Kit",
-      "link": "https://www.tgk.dev/",
-      "is_new": false
-    },
-    {
-      "title": "The stubborn genius of Theodore Major",
-      "link": "https://www.theguardian.com/artanddesign/2026/dec/27/theodore-major-revival-wigan-forgotten-english-master",
-      "is_new": true
-    },
-    {
-      "title": "Ask HN: Is requiring Full Disk Access for a coding test normal now?",
-      "link": "https://news.ycombinator.com/item?id=51090202",
-      "is_new": false
-    },
-    {
-      "title": "Oooops they did it again [video]",
-      "link": "https://streaming.media.ccc.de/40c3/relive/d9a83535-ae20-5d7c-bef6-634fcabc78d6",
-      "is_new": true
-    },
-    {
-      "title": "Who gets the moon's radio spectrum?",
-      "link": "https://spectrum.ieee.org/moon-radio-spectrum",
-      "is_new": false
-    },
-    {
-      "title": "Request Your Claude Data",
-      "link": "https://declauding.org/",
-      "is_new": true
-    },
-    {
-      "title": "What's Under VLC's Santa Hat?",
-      "link": "https://priyavr.at/blog/vlc-santa-hat/",
-      "is_new": true
-    },
-    {
-      "title": "USG Follow-Up Joint Statement on Post Quantum Cryptography",
-      "link": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/",
-      "is_new": false
-    },
-    {
-      "title": "A rare portrait of the newsroom on the night the Titanic sank",
-      "link": "https://www.nytimes.com/interactive/2026/12/09/world/titanic-sinking-news-coverage-1912.html",
-      "is_new": true
-    },
-    {
-      "title": "Reverse engineering the Loona pet robot's local protocol",
-      "link": "https://github.com/AndreiAvadanei/loona-robot/blob/main/docs/re/app-protocol/README.md",
-      "is_new": true
-    },
-    {
-      "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
-      "link": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
-      "is_new": true
-    },
-    {
-      "title": "IBM ends U.S. visa sponsorship for most positions in its consulting division",
-      "link": "https://www.lawcommentary.com/articles/ibm-visa-green-card-sponsorship-december-31-deadline",
-      "is_new": true
-    },
-    {
-      "title": "Debunking the cats vs. snakes response time myth",
-      "link": "https://reptilis.net/2026/12/29/debunking-the-cats-vs-snakes-response-time-myth/",
       "is_new": false
     }
   ]
