@@ -1,35 +1,162 @@
 {
-  "crawled_at": "2027-01-01 11:23",
-  "prev_crawled_at": "2027-01-01 06:43",
+  "crawled_at": "2027-01-01 19:38",
+  "prev_crawled_at": "2027-01-01 11:23",
   "items": [
+    {
+      "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
+      "link": "https://github.com/openai/codex/issues/71902",
+      "is_new": true
+    },
+    {
+      "title": "The Last Shelf – A Project to Decentralize Anna's Archive",
+      "link": "https://thelastshelf.org/",
+      "is_new": true
+    },
+    {
+      "title": "Dow dumped record amount of likely cancer-causing toxin into Mississippi River",
+      "link": "https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/",
+      "is_new": true
+    },
     {
       "title": "River-1-Base: 2.66T-parameter open-weight model",
       "link": "https://river.ai/river-1-base",
       "is_new": false
     },
     {
-      "title": "What Do People Do All Day?",
-      "link": "https://bcantrill.dtrace.org/2026/12/31/what-do-people-do-all-day/",
+      "title": "A toy phone sold on Amazon had a hidden program in it to check in and send texts",
+      "link": "https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home",
+      "is_new": true
+    },
+    {
+      "title": "Welp, my thesis problem is probably solved now",
+      "link": "https://juliptic.github.io/posts/2026/12/welp/",
+      "is_new": true
+    },
+    {
+      "title": "Tell HN: Opus 5.5 is aggressively checking licenses",
+      "link": "https://news.ycombinator.com/item?id=51139671",
+      "is_new": false
+    },
+    {
+      "title": "Another jaguar spotted in Arizona, raising hope for species in US",
+      "link": "https://apnews.com/article/jaguar-cat-arizona-mexico-habitat-wildlife-e240d2941b9e2d561b449fbe5e732c91",
+      "is_new": true
+    },
+    {
+      "title": "Squid reveal a different evolutionary route to complex nervous systems",
+      "link": "https://scitechdaily.com/squid-are-breaking-the-rules-of-how-brains-grow/",
+      "is_new": true
+    },
+    {
+      "title": "Bliss lies on the other side of boredom",
+      "link": "https://www.henrikkarlsson.xyz/p/boredom",
+      "is_new": true
+    },
+    {
+      "title": "Optimus Gen 3 plays soccer [video]",
+      "link": "https://www.youtube.com/watch?v=QdqXwaX1sqg",
+      "is_new": true
+    },
+    {
+      "title": "First year of Paseo, and what's next",
+      "link": "https://paseo.sh/blog/first-year-of-paseo",
+      "is_new": true
+    },
+    {
+      "title": "Open Problems in History",
+      "link": "https://historyproblems.com/about",
+      "is_new": false
+    },
+    {
+      "title": "Espix: A small Unix-like operating system for the ESP32",
+      "link": "https://github.com/RoanBrand/espix",
+      "is_new": true
+    },
+    {
+      "title": "The Joy of Kintsugi",
+      "link": "https://www.autodidacts.io/the-joy-of-kintsugi/",
+      "is_new": true
+    },
+    {
+      "title": "\"Read Kierkegaard. and Flush.\"",
+      "link": "https://oldster.substack.com/p/read-kierkegaard-and-flush",
+      "is_new": true
+    },
+    {
+      "title": "Show HN: Uncraq – Put Humpty Dumpty back together with AI in the browser",
+      "link": "https://omalled.com/projects/apps/uncraq/",
+      "is_new": true
+    },
+    {
+      "title": "Keeping SSH keys off my laptop",
+      "link": "https://gavin.carothers.name/2026/12/31/keeping-ssh-keys-off-my-laptop/",
+      "is_new": true
+    },
+    {
+      "title": "Grok 5",
+      "link": "https://spacexsi.com/news/grok-5",
+      "is_new": false
+    },
+    {
+      "title": "When Dennis Hopper learned his father faked his death to spy in WWII",
+      "link": "https://faroutmagazine.co.uk/day-dennis-hopper-found-out-his-father-faked-his-death/",
+      "is_new": true
+    },
+    {
+      "title": "TinyGo on a Macintosh Plus",
+      "link": "https://dave.cheney.net/tinygo-m68k/",
+      "is_new": true
+    },
+    {
+      "title": "1950s television – 6 channels, live streaming",
+      "link": "https://1950stelevision.com/",
+      "is_new": true
+    },
+    {
+      "title": "A new generation of futexes",
+      "link": "https://lwn.net/Articles/1102988/",
+      "is_new": true
+    },
+    {
+      "title": "Humans will walk on the moon again before HS2 is finished",
+      "link": "https://keithbradnam.com/posts/humans-will-walk-on-the-moon-again-before-hs2-is-finished",
+      "is_new": true
+    },
+    {
+      "title": "Ask HN: Good alternatives to Claude?",
+      "link": "https://news.ycombinator.com/item?id=51139409",
+      "is_new": false
+    },
+    {
+      "title": "Home Assistant, beyond the light switch",
+      "link": "https://dr-knz.net/ha/",
+      "is_new": true
+    },
+    {
+      "title": "Nice Plaintext Formats",
+      "link": "https://aartaka.me/plaintext-formats.html",
+      "is_new": true
+    },
+    {
+      "title": "The $25B Eigenvector (2006) [pdf]",
+      "link": "https://www.rose-hulman.edu/~bryan/googleFinalVersionFixed.pdf",
+      "is_new": false
+    },
+    {
+      "title": "Show HN: PhotoBomb3D – Print any image and fold it into a 3D cube",
+      "link": "https://henrygetz.github.io/PhotoBomb3D/",
       "is_new": true
     },
     {
       "title": "Claude Sift Beacon Evidence",
       "link": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
       "is_new": false
-    },
+    }
+  ],
+  "removed": [
     {
-      "title": "The $25B Eigenvector [pdf]",
-      "link": "https://www.rose-hulman.edu/~bryan/googleFinalVersionFixed.pdf",
-      "is_new": true
-    },
-    {
-      "title": "Tattle HN: Opus 5.5 is aggressivly checking licenses",
-      "link": "https://news.ycombinator.com/item?id=51139671",
-      "is_new": true
-    },
-    {
-      "title": "Open Problems in History",
-      "link": "https://historyproblems.com/about",
+      "title": "What Do People Do All Day?",
+      "link": "https://bcantrill.dtrace.org/2026/12/31/what-do-people-do-all-day/",
       "is_new": true
     },
     {
@@ -43,11 +170,6 @@
       "is_new": true
     },
     {
-      "title": "Grok 5",
-      "link": "https://spacexsi.com/news/grok-5",
-      "is_new": false
-    },
-    {
       "title": "Fil-C Forks",
       "link": "https://fil-c.org/forks",
       "is_new": true
@@ -55,11 +177,6 @@
     {
       "title": "Interesting Research from 1926",
       "link": "https://bcmullins.github.io/research-from-1926/",
-      "is_new": true
-    },
-    {
-      "title": "Ask HN: Good Alternatives to Claude?",
-      "link": "https://news.ycombinator.com/item?id=51139409",
       "is_new": true
     },
     {
@@ -150,108 +267,6 @@
     {
       "title": "Niri 26.12 Released",
       "link": "https://lwn.net/Articles/1117144/",
-      "is_new": false
-    }
-  ],
-  "removed": [
-    {
-      "title": "Humans will walk on the Moon again before HS2 is finished",
-      "link": "https://keithbradnam.com/posts/humans-will-walk-on-the-moon-again-before-hs2-is-finished",
-      "is_new": true
-    },
-    {
-      "title": "Tell HN: Happy New Year",
-      "link": "https://news.ycombinator.com/item?id=51130763",
-      "is_new": false
-    },
-    {
-      "title": "US enacts first law banning prediction market contracts tied to war, terrorism",
-      "link": "https://finance.yahoo.com/markets/article/us-enacts-first-law-regulating-prediction-market-bets-banning-contracts-tied-to-war-terrorism-203922227.html",
-      "is_new": false
-    },
-    {
-      "title": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
-      "link": "https://twitter.com/thdxr/status/2138493207973376212",
-      "is_new": true
-    },
-    {
-      "title": "End-to-End Encryption Is Not the End of the Story: Signal, WhatsApp [video]",
-      "link": "https://media.ccc.de/v/40c3-2718-end-to-end-encryption-is-not-the-end-of-the-story-security-and-privacy-issues-in-signal-whatsapp-co",
-      "is_new": true
-    },
-    {
-      "title": "Chromium, The open-source web browser Google Chrome is built from, is in F-Droid",
-      "link": "https://f-droid.org/packages/org.chromium.chrome.fdroid/",
-      "is_new": false
-    },
-    {
-      "title": "Researcher Used an iPhone Camera and AI to Reconstruct Sound from a Vinyl Record",
-      "link": "https://petapixel.com/2026/12/28/researcher-used-an-iphone-camera-and-ai-to-reconstruct-sound-from-a-vinyl-record/",
-      "is_new": false
-    },
-    {
-      "title": "Google treated consent as a 'speed bump' in the AI race – a $1B miscalculation",
-      "link": "https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent",
-      "is_new": true
-    },
-    {
-      "title": "Show HN: Raxis – I rebuilt PyTorch's core to understand how it works",
-      "link": "https://github.com/pgmesa/raxis",
-      "is_new": true
-    },
-    {
-      "title": "Goodbye EC-256",
-      "link": "https://www.feistyduck.com/newsletter/issue_144_goodbye_ec-256",
-      "is_new": false
-    },
-    {
-      "title": "Packages.ubuntu.com certificate expired on 12/30/2026",
-      "link": "https://packages.ubuntu.com/",
-      "is_new": true
-    },
-    {
-      "title": "Cyclone vs. the file cache: Benchmarking a memory-mapped page cache",
-      "link": "https://modpagespeed.com/blog/cyclone-cache-vs-file-cache-benchmark/",
-      "is_new": true
-    },
-    {
-      "title": "9,502 programming languages in one self-reproducing loop",
-      "link": "https://ghuntley.com/quine/",
-      "is_new": false
-    },
-    {
-      "title": "Most frontier labs are tracking you, and you cannot stop them",
-      "link": "https://awfulaitools.com/blog",
-      "is_new": true
-    },
-    {
-      "title": "Show HN: Picgrep – ripgrep for images: cat{2} on sofa -dog, OCR, CLIP",
-      "link": "https://github.com/sunmodza/picgrep",
-      "is_new": false
-    },
-    {
-      "title": "Nice Plaintext Formats",
-      "link": "https://aartaka.me/plaintext-formats.html",
-      "is_new": false
-    },
-    {
-      "title": "ARTEX attacks and how to stop them",
-      "link": "https://stopartex.com/ttps",
-      "is_new": false
-    },
-    {
-      "title": "Simulation of Gravitation",
-      "link": "https://www.wedesoft.de/simulation/2026/12/13/simulation-of-gravitation/",
-      "is_new": true
-    },
-    {
-      "title": "Foldnano: Extensible open web platform for DNA nanostructure design",
-      "link": "https://www.biorxiv.org/content/10.64898/2026.12.18.775071v2",
-      "is_new": true
-    },
-    {
-      "title": "Home Assistant, beyond the light switch",
-      "link": "https://dr-knz.net/ha/",
       "is_new": false
     }
   ]
