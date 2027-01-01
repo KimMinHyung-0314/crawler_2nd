@@ -1,20 +1,75 @@
 {
-  "crawled_at": "2027-01-01 19:38",
-  "prev_crawled_at": "2027-01-01 11:23",
+  "crawled_at": "2027-01-02 03:42",
+  "prev_crawled_at": "2027-01-01 19:38",
   "items": [
     {
-      "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
-      "link": "https://github.com/openai/codex/issues/71902",
+      "title": "TRELLIS.3",
+      "link": "https://microsoft.github.io/TRELLIS.3/",
+      "is_new": true
+    },
+    {
+      "title": "localhost has automatic subdomains",
+      "link": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
+      "is_new": true
+    },
+    {
+      "title": "Newer Claude seems more willing to implement user tracking",
+      "link": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+      "is_new": true
+    },
+    {
+      "title": "What if the bottleneck is software demand, not supply?",
+      "link": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
+      "is_new": true
+    },
+    {
+      "title": "Chongqing on Cyberpunk 35mm",
+      "link": "https://shellzine.net/chongqing-on-cyberpunk-35mm/",
+      "is_new": true
+    },
+    {
+      "title": "Public Domain Day 2027 in Literature",
+      "link": "https://standardebooks.org/blog/public-domain-day-2027",
+      "is_new": true
+    },
+    {
+      "title": "The Bell: A Muon Detecting Christmas Ornament",
+      "link": "https://github.com/idlehandsdev/the-bell",
+      "is_new": true
+    },
+    {
+      "title": "Functor, Applicative, Monad",
+      "link": "https://vitez.me/functor-applicative-monad",
+      "is_new": true
+    },
+    {
+      "title": "Statular (YC S23) Is Hiring a Founding Legal Engineer",
+      "link": "https://www.workatastartup.com/jobs/130666",
+      "is_new": true
+    },
+    {
+      "title": "Ask HN: What career will you switch to when AI replaces developers?",
+      "link": "https://news.ycombinator.com/item?id=51146328",
       "is_new": true
     },
     {
       "title": "The Last Shelf – A Project to Decentralize Anna's Archive",
       "link": "https://thelastshelf.org/",
-      "is_new": true
+      "is_new": false
     },
     {
       "title": "Dow dumped record amount of likely cancer-causing toxin into Mississippi River",
       "link": "https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/",
+      "is_new": false
+    },
+    {
+      "title": "Silicon Valley's obsession with AI looks a lot like religion (2024)",
+      "link": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/",
+      "is_new": true
+    },
+    {
+      "title": "Show HN: Big Wide – A social network built on RSS",
+      "link": "https://bigwide.net/",
       "is_new": true
     },
     {
@@ -25,22 +80,89 @@
     {
       "title": "A toy phone sold on Amazon had a hidden program in it to check in and send texts",
       "link": "https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home",
+      "is_new": false
+    },
+    {
+      "title": "DINO.mp4: A tiny vision model compiled to H.264",
+      "link": "https://github.com/dimentary/dino-mp4",
       "is_new": true
     },
     {
       "title": "Welp, my thesis problem is probably solved now",
       "link": "https://juliptic.github.io/posts/2026/12/welp/",
+      "is_new": false
+    },
+    {
+      "title": "How not to release historic source code (2024)",
+      "link": "https://www.os2museum.com/wp/how-not-to-release-historic-source-code/",
+      "is_new": true
+    },
+    {
+      "title": "A list of disposable email domains",
+      "link": "https://github.com/disposable-email-domains/disposable-email-domains",
+      "is_new": true
+    },
+    {
+      "title": "FreeBSD Is Ready for 2038",
+      "link": "https://vivianvoss.net/blog/freebsd-2038",
+      "is_new": true
+    },
+    {
+      "title": "Blood on Z80: Porting a 2026 Systems Language to a 1976 Processor",
+      "link": "https://tinycomputers.io/posts/blood-on-z80-porting-a-systems-language-to-a-retroshield-emulator.html",
+      "is_new": true
+    },
+    {
+      "title": "Analysing 2048 on a 3×3 board",
+      "link": "https://www.chiark.greenend.org.uk/~sgtatham/quasiblog/small2048/",
+      "is_new": true
+    },
+    {
+      "title": "Alternative Firmware for Oasis Mini Sand Tables",
+      "link": "https://thrl.ing/",
+      "is_new": true
+    },
+    {
+      "title": "The frustrations of Show HN in the AI age",
+      "link": "https://timjansen.id/p/feed/post/21",
+      "is_new": true
+    },
+    {
+      "title": "Another jaguar spotted in Arizona, raising hope for species in US",
+      "link": "https://apnews.com/article/jaguar-cat-arizona-mexico-habitat-wildlife-e240d2941b9e2d561b449fbe5e732c91",
+      "is_new": false
+    },
+    {
+      "title": "Crusader Kings III and AI Use",
+      "link": "https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809/",
+      "is_new": true
+    },
+    {
+      "title": "Show HN: Plan all 12 months on one screen like a wall calendar, no scrolling",
+      "link": "https://github.com/ianchitdas/Cadence",
+      "is_new": true
+    },
+    {
+      "title": "Lisp Interpreter in SQL (2025)",
+      "link": "https://explainextended.com/2025/12/31/happy-new-year-17/",
+      "is_new": true
+    },
+    {
+      "title": "Tell HN: You can't ever change your Anthropic email",
+      "link": "https://news.ycombinator.com/item?id=51145835",
+      "is_new": true
+    }
+  ],
+  "removed": [
+    {
+      "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
+      "link": "https://github.com/openai/codex/issues/71902",
       "is_new": true
     },
     {
       "title": "Tell HN: Opus 5.5 is aggressively checking licenses",
       "link": "https://news.ycombinator.com/item?id=51139671",
       "is_new": false
-    },
-    {
-      "title": "Another jaguar spotted in Arizona, raising hope for species in US",
-      "link": "https://apnews.com/article/jaguar-cat-arizona-mexico-habitat-wildlife-e240d2941b9e2d561b449fbe5e732c91",
-      "is_new": true
     },
     {
       "title": "Squid reveal a different evolutionary route to complex nervous systems",
@@ -150,123 +272,6 @@
     {
       "title": "Claude Sift Beacon Evidence",
       "link": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
-      "is_new": false
-    }
-  ],
-  "removed": [
-    {
-      "title": "What Do People Do All Day?",
-      "link": "https://bcantrill.dtrace.org/2026/12/31/what-do-people-do-all-day/",
-      "is_new": true
-    },
-    {
-      "title": "Grok 5 and River-1-Base",
-      "link": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
-      "is_new": true
-    },
-    {
-      "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
-      "link": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
-      "is_new": true
-    },
-    {
-      "title": "Fil-C Forks",
-      "link": "https://fil-c.org/forks",
-      "is_new": true
-    },
-    {
-      "title": "Interesting Research from 1926",
-      "link": "https://bcmullins.github.io/research-from-1926/",
-      "is_new": true
-    },
-    {
-      "title": "Open Game Master – Self Hosted D&D Server with AI DM",
-      "link": "https://opengamemaster.com/",
-      "is_new": true
-    },
-    {
-      "title": "Cavity-fighting kisses inspire a toothpaste made with dead bacteria",
-      "link": "https://english.elpais.com/science-tech/2026-12-29/a-womans-cavity-fighting-kisses-inspire-a-toothpaste-made-with-dead-bacteria.html",
-      "is_new": true
-    },
-    {
-      "title": "Wriston, Havelock, and the Return of Orality",
-      "link": "https://nealstephenson.substack.com/p/wriston-havelock-and-the-return-of",
-      "is_new": true
-    },
-    {
-      "title": "Plaud – Cybersecurity Incident",
-      "link": "https://security.plaud.ai/notice",
-      "is_new": true
-    },
-    {
-      "title": "ChatGPT Desktop uploads local code with training and analytics off",
-      "link": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
-      "is_new": false
-    },
-    {
-      "title": "Firecracker for macOS",
-      "link": "https://github.com/exoharness/firecracker-macos",
-      "is_new": true
-    },
-    {
-      "title": "AI isn't out of control. Its CEOs are",
-      "link": "https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are",
-      "is_new": true
-    },
-    {
-      "title": "Satoshi's miner, the PS3, and a 17-year-old memory leak",
-      "link": "https://bitslog.com/2026/12/30/satoshis-miner-the-ps3-and-a-17-year-old-memory-leak/",
-      "is_new": true
-    },
-    {
-      "title": "From Requests to Programs: Agent-Aware Scheduling in vLLM-Router",
-      "link": "https://vllm.ai/blog/2026-12-28-vllm-router-agent-aware-scheduling",
-      "is_new": true
-    },
-    {
-      "title": "\"Good Enough\" Local Inference on Mac",
-      "link": "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/",
-      "is_new": false
-    },
-    {
-      "title": "Mating calls of black drum fish might be the source of Tampa’s thumping bass",
-      "link": "https://www.atlasobscura.com/articles/could-fish-sex-be-keeping-florida-residents-up-at-night",
-      "is_new": true
-    },
-    {
-      "title": "Ask HN: What explains Anthropic's recent string of unpopular decisions?",
-      "link": "https://news.ycombinator.com/item?id=51140488",
-      "is_new": true
-    },
-    {
-      "title": "Nimony 6.0.0 – The final evolution of Nim",
-      "link": "https://nimony.org/version_6_0_0.html",
-      "is_new": false
-    },
-    {
-      "title": "Performance Prompts",
-      "link": "https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html",
-      "is_new": false
-    },
-    {
-      "title": "Explosions, Fires, and Toxic Ethylene Oxide Release at Dow Louisiana [pdf] (2023)",
-      "link": "https://www.csb.gov/assets/1/20/dow_investigation_report-final_(002).pdf",
-      "is_new": false
-    },
-    {
-      "title": "Anchorsort: Simple Stable In-Place O(n log n) Sorting",
-      "link": "https://orlp.net/blog/anchorsort/",
-      "is_new": false
-    },
-    {
-      "title": "Eliminating Dead Code: Strategies and Risks",
-      "link": "https://www.sei.cmu.edu/blog/eliminating-dead-code-strategies-and-risks/",
-      "is_new": true
-    },
-    {
-      "title": "Niri 26.12 Released",
-      "link": "https://lwn.net/Articles/1117144/",
       "is_new": false
     }
   ]
