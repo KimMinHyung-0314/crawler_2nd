@@ -1,10 +1,15 @@
 {
-  "crawled_at": "2027-01-01 06:43",
-  "prev_crawled_at": "2027-01-01 00:56",
+  "crawled_at": "2027-01-01 11:23",
+  "prev_crawled_at": "2027-01-01 06:43",
   "items": [
     {
       "title": "River-1-Base: 2.66T-parameter open-weight model",
       "link": "https://river.ai/river-1-base",
+      "is_new": false
+    },
+    {
+      "title": "What Do People Do All Day?",
+      "link": "https://bcantrill.dtrace.org/2026/12/31/what-do-people-do-all-day/",
       "is_new": true
     },
     {
@@ -13,13 +18,68 @@
       "is_new": false
     },
     {
-      "title": "Grok 5",
-      "link": "https://spacexsi.com/news/grok-5",
+      "title": "The $25B Eigenvector [pdf]",
+      "link": "https://www.rose-hulman.edu/~bryan/googleFinalVersionFixed.pdf",
       "is_new": true
     },
     {
-      "title": "Humans will walk on the Moon again before HS2 is finished",
-      "link": "https://keithbradnam.com/posts/humans-will-walk-on-the-moon-again-before-hs2-is-finished",
+      "title": "Tattle HN: Opus 5.5 is aggressivly checking licenses",
+      "link": "https://news.ycombinator.com/item?id=51139671",
+      "is_new": true
+    },
+    {
+      "title": "Open Problems in History",
+      "link": "https://historyproblems.com/about",
+      "is_new": true
+    },
+    {
+      "title": "Grok 5 and River-1-Base",
+      "link": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+      "is_new": true
+    },
+    {
+      "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+      "link": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
+      "is_new": true
+    },
+    {
+      "title": "Grok 5",
+      "link": "https://spacexsi.com/news/grok-5",
+      "is_new": false
+    },
+    {
+      "title": "Fil-C Forks",
+      "link": "https://fil-c.org/forks",
+      "is_new": true
+    },
+    {
+      "title": "Interesting Research from 1926",
+      "link": "https://bcmullins.github.io/research-from-1926/",
+      "is_new": true
+    },
+    {
+      "title": "Ask HN: Good Alternatives to Claude?",
+      "link": "https://news.ycombinator.com/item?id=51139409",
+      "is_new": true
+    },
+    {
+      "title": "Open Game Master – Self Hosted D&D Server with AI DM",
+      "link": "https://opengamemaster.com/",
+      "is_new": true
+    },
+    {
+      "title": "Cavity-fighting kisses inspire a toothpaste made with dead bacteria",
+      "link": "https://english.elpais.com/science-tech/2026-12-29/a-womans-cavity-fighting-kisses-inspire-a-toothpaste-made-with-dead-bacteria.html",
+      "is_new": true
+    },
+    {
+      "title": "Wriston, Havelock, and the Return of Orality",
+      "link": "https://nealstephenson.substack.com/p/wriston-havelock-and-the-return-of",
+      "is_new": true
+    },
+    {
+      "title": "Plaud – Cybersecurity Incident",
+      "link": "https://security.plaud.ai/notice",
       "is_new": true
     },
     {
@@ -28,24 +88,24 @@
       "is_new": false
     },
     {
-      "title": "Explosions, Fires, and Toxic Ethylene Oxide Release at Dow Louisiana [pdf]",
-      "link": "https://www.csb.gov/assets/1/20/dow_investigation_report-final_(002).pdf",
+      "title": "Firecracker for macOS",
+      "link": "https://github.com/exoharness/firecracker-macos",
       "is_new": true
     },
     {
-      "title": "Nimony 6.0.0 – The final evolution of Nim",
-      "link": "https://nimony.org/version_6_0_0.html",
+      "title": "AI isn't out of control. Its CEOs are",
+      "link": "https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are",
       "is_new": true
     },
     {
-      "title": "Anchorsort: Simple Stable In-Place O(n log n) Sorting",
-      "link": "https://orlp.net/blog/anchorsort/",
+      "title": "Satoshi's miner, the PS3, and a 17-year-old memory leak",
+      "link": "https://bitslog.com/2026/12/30/satoshis-miner-the-ps3-and-a-17-year-old-memory-leak/",
       "is_new": true
     },
     {
-      "title": "Niri 26.12 Released",
-      "link": "https://lwn.net/Articles/1117144/",
-      "is_new": false
+      "title": "From Requests to Programs: Agent-Aware Scheduling in vLLM-Router",
+      "link": "https://vllm.ai/blog/2026-12-28-vllm-router-agent-aware-scheduling",
+      "is_new": true
     },
     {
       "title": "\"Good Enough\" Local Inference on Mac",
@@ -53,9 +113,51 @@
       "is_new": false
     },
     {
+      "title": "Mating calls of black drum fish might be the source of Tampa’s thumping bass",
+      "link": "https://www.atlasobscura.com/articles/could-fish-sex-be-keeping-florida-residents-up-at-night",
+      "is_new": true
+    },
+    {
+      "title": "Ask HN: What explains Anthropic's recent string of unpopular decisions?",
+      "link": "https://news.ycombinator.com/item?id=51140488",
+      "is_new": true
+    },
+    {
+      "title": "Nimony 6.0.0 – The final evolution of Nim",
+      "link": "https://nimony.org/version_6_0_0.html",
+      "is_new": false
+    },
+    {
       "title": "Performance Prompts",
       "link": "https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html",
       "is_new": false
+    },
+    {
+      "title": "Explosions, Fires, and Toxic Ethylene Oxide Release at Dow Louisiana [pdf] (2023)",
+      "link": "https://www.csb.gov/assets/1/20/dow_investigation_report-final_(002).pdf",
+      "is_new": false
+    },
+    {
+      "title": "Anchorsort: Simple Stable In-Place O(n log n) Sorting",
+      "link": "https://orlp.net/blog/anchorsort/",
+      "is_new": false
+    },
+    {
+      "title": "Eliminating Dead Code: Strategies and Risks",
+      "link": "https://www.sei.cmu.edu/blog/eliminating-dead-code-strategies-and-risks/",
+      "is_new": true
+    },
+    {
+      "title": "Niri 26.12 Released",
+      "link": "https://lwn.net/Articles/1117144/",
+      "is_new": false
+    }
+  ],
+  "removed": [
+    {
+      "title": "Humans will walk on the Moon again before HS2 is finished",
+      "link": "https://keithbradnam.com/posts/humans-will-walk-on-the-moon-again-before-hs2-is-finished",
+      "is_new": true
     },
     {
       "title": "Tell HN: Happy New Year",
@@ -150,83 +252,6 @@
     {
       "title": "Home Assistant, beyond the light switch",
       "link": "https://dr-knz.net/ha/",
-      "is_new": false
-    }
-  ],
-  "removed": [
-    {
-      "title": "JD.com to train 100k engineers to run robots remotely",
-      "link": "https://heavytechasia.com/jd-com-to-train-100-000-engineers-to-run-robots-remotely/",
-      "is_new": true
-    },
-    {
-      "title": "Maybe We're All a Bit Liable?",
-      "link": "https://leejo.github.io/2026/12/31/liability/",
-      "is_new": true
-    },
-    {
-      "title": "Titanium Cutting Boards Tested – Worst for Knife Dulling",
-      "link": "https://prudentreviews.com/titanium-stainless-steel-cutting-boards-review/",
-      "is_new": true
-    },
-    {
-      "title": "Cryptographic Algorithm Transitions",
-      "link": "https://csrc.nist.gov/projects/crypto-transitions",
-      "is_new": false
-    },
-    {
-      "title": "OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History",
-      "link": "https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/",
-      "is_new": true
-    },
-    {
-      "title": "4chan has now banned real pornography site-wide",
-      "link": "https://news.ycombinator.com/item?id=51131916",
-      "is_new": true
-    },
-    {
-      "title": "Kimi 3.2 Flash (332B)",
-      "link": "https://twitter.com/casper_hansen_/status/2138353458055131327",
-      "is_new": true
-    },
-    {
-      "title": "Dark Magic with Matrix",
-      "link": "https://www.nijho.lt/post/dark-magic-with-matrix/",
-      "is_new": true
-    },
-    {
-      "title": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
-      "link": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
-      "is_new": true
-    },
-    {
-      "title": "Computer, Please",
-      "link": "https://computerplease.dev/",
-      "is_new": false
-    },
-    {
-      "title": "I just stole $960 from the lemmy.1095.me spambots",
-      "link": "https://fedia.io/m/fediverse@lemmy.world/t/4716636",
-      "is_new": true
-    },
-    {
-      "title": "WhatsApp's metadata collection undermines end-to-end encryption",
-      "link": "https://symbolic.software/blog/2026-12-30-whatsapp/",
-      "is_new": true
-    },
-    {
-      "title": "Shrooms.md – recreational drugs for your agent",
-      "link": "https://github.com/xraymemory/shrooms.md",
-      "is_new": false
-    },
-    {
-      "title": "Down the USB-C rabbit hole",
-      "link": "https://chuck.is/usb-c/",
-      "is_new": false
-    },
-    {
-      "title": "Why I love Julia",
-      "link": "https://blog.ofdisorder.de/blogs/006.html",
       "is_new": false
     }
   ]
