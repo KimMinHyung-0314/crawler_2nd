@@ -1,10 +1,30 @@
 {
-  "crawled_at": "2027-01-02 09:26",
-  "prev_crawled_at": "2027-01-02 03:42",
+  "crawled_at": "2027-01-02 16:27",
+  "prev_crawled_at": "2027-01-02 09:26",
   "items": [
+    {
+      "title": "Stewart Brand has died",
+      "link": "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html",
+      "is_new": true
+    },
+    {
+      "title": "StarCraft Ghost Full Game Restored (Mostly)",
+      "link": "https://ghost.hack.build",
+      "is_new": true
+    },
     {
       "title": "Ask HN: What tools are you using to avoid AI lock in?",
       "link": "https://news.ycombinator.com/item?id=51147014",
+      "is_new": false
+    },
+    {
+      "title": "2026 in LLMs: The year of tools in a loop",
+      "link": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+      "is_new": true
+    },
+    {
+      "title": "3D printing: How we print our own server parts",
+      "link": "https://www.hetzner.com/blog/3-d-printing-how-we-print-our-own-server-parts/",
       "is_new": true
     },
     {
@@ -13,24 +33,24 @@
       "is_new": false
     },
     {
+      "title": "Blood language: More sweat and tears than proper benchmarking",
+      "link": "https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1",
+      "is_new": true
+    },
+    {
+      "title": "Fatal Runaway Reaction and Explosion at Givaudan Sense Colour [pdf]",
+      "link": "https://www.csb.gov/assets/1/20/givaudan_investigation_report_publication.pdf",
+      "is_new": true
+    },
+    {
       "title": "Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer",
       "link": "https://ooopsie.dev/",
-      "is_new": true
-    },
-    {
-      "title": "The 1931 Joy of Cooking’s ePub is ready for your phone or e-reader",
-      "link": "https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/",
-      "is_new": true
-    },
-    {
-      "title": "Detecting speech without AI in just 18 KiB of C",
-      "link": "https://arxiv.org/abs/2612.49265",
-      "is_new": true
+      "is_new": false
     },
     {
       "title": "Vim flaw allows Linux, macOS command execution when opening files",
       "link": "https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh",
-      "is_new": true
+      "is_new": false
     },
     {
       "title": "What if the bottleneck is software demand, not supply?",
@@ -38,39 +58,39 @@
       "is_new": false
     },
     {
-      "title": "localhost has automatic subdomains",
-      "link": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
+      "title": "The 1931 Joy of Cooking’s ePub is ready for your phone or e-reader",
+      "link": "https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/",
       "is_new": false
     },
     {
-      "title": "The Kernel is Optional: Running wi-fi drivers in userspace [video]",
-      "link": "https://media.ccc.de/v/40c3-2663-the-kernel-is-optional-running-wi-fi-drivers-in-userspace",
+      "title": "Turn your Mermaid architecture into claymotion",
+      "link": "https://suvirbhargav.github.io/claymaid/",
       "is_new": true
     },
     {
-      "title": "Is there anything left in the dream of cold fusion?",
-      "link": "https://www.quantamagazine.org/is-there-anything-left-in-the-dream-of-cold-fusion-20261102/",
-      "is_new": true
+      "title": "Detecting speech without AI in just 18 KiB of C",
+      "link": "https://arxiv.org/abs/2612.49265",
+      "is_new": false
     },
     {
-      "title": "Tell HN: Travis CI shutting down by July 2027",
-      "link": "https://news.ycombinator.com/item?id=51150413",
-      "is_new": true
+      "title": "Ask HN: What career will you switch to when AI replaces developers?",
+      "link": "https://news.ycombinator.com/item?id=51146328",
+      "is_new": false
     },
     {
       "title": "Ask HN: What hidden gems did you ship in 2026?",
       "link": "https://news.ycombinator.com/item?id=51144935",
+      "is_new": false
+    },
+    {
+      "title": "174 new Polymarket accounts bet 18.6x normal before the Iran strike",
+      "link": "https://www.petervijeh.com/projects/iran-strike",
       "is_new": true
     },
     {
-      "title": "Helios (YC F26) Is Hiring a Founding Engineer in Boston",
-      "link": "https://www.heliosinc.ai/engineer",
-      "is_new": true
-    },
-    {
-      "title": "Landing below final reserve fuel, Boeing 737-800, Manchester, 3 October 2025",
-      "link": "https://www.gov.uk/aaib-reports/aaib-investigation-to-boeing-737-800-9h-qbd",
-      "is_new": true
+      "title": "River-1-Base: 2.66T-parameter open-weight model",
+      "link": "https://river.ai/river-1-base",
+      "is_new": false
     },
     {
       "title": "The frustrations of Show HN in the AI age",
@@ -78,13 +98,28 @@
       "is_new": false
     },
     {
-      "title": "Weirdstuff Warehouse Reopens",
-      "link": "https://weirdstuff.com/",
+      "title": "Is there anything left in the dream of cold fusion?",
+      "link": "https://www.quantamagazine.org/is-there-anything-left-in-the-dream-of-cold-fusion-20261102/",
+      "is_new": false
+    },
+    {
+      "title": "Tell HN: Travis CI shutting down by July 2027",
+      "link": "https://news.ycombinator.com/item?id=51150413",
+      "is_new": false
+    },
+    {
+      "title": "The Art of Spying",
+      "link": "https://engelsbergideas.com/essays/the-art-of-spying/",
       "is_new": true
     },
     {
-      "title": "We got a copy of a scammer's computer drive",
-      "link": "https://techxplore.com/news/2026-12-scammer-revealed.html",
+      "title": "Ask HN: Print magazines worth supporting?",
+      "link": "https://news.ycombinator.com/item?id=51149801",
+      "is_new": false
+    },
+    {
+      "title": "OpenAudible has been discontinued",
+      "link": "https://openaudible.org/",
       "is_new": true
     },
     {
@@ -93,18 +128,45 @@
       "is_new": false
     },
     {
-      "title": "6K Monitors",
-      "link": "https://etbe.coker.com.au/2027/01/01/6k-monitors/",
-      "is_new": true
-    },
-    {
-      "title": "Ask HN: What career will you switch to when AI replaces developers?",
-      "link": "https://news.ycombinator.com/item?id=51146328",
+      "title": "Outperforming Rust's HashMap with 300 Lines of C",
+      "link": "https://fredric-cover.me/outperforming-rusts-hashmap-with-300-lines-of-c/",
       "is_new": false
     },
     {
-      "title": "Ask HN: Print magazines worth supporting?",
-      "link": "https://news.ycombinator.com/item?id=51149801",
+      "title": "Helios (YC F26) Is Hiring a Founding Engineer in Boston",
+      "link": "https://www.heliosinc.ai/engineer",
+      "is_new": false
+    },
+    {
+      "title": "Weirdstuff Warehouse Reopens",
+      "link": "https://weirdstuff.com/",
+      "is_new": false
+    },
+    {
+      "title": "The Kernel is Optional: Running wi-fi drivers in userspace [video]",
+      "link": "https://media.ccc.de/v/40c3-2663-the-kernel-is-optional-running-wi-fi-drivers-in-userspace",
+      "is_new": false
+    },
+    {
+      "title": "6K Monitors",
+      "link": "https://etbe.coker.com.au/2027/01/01/6k-monitors/",
+      "is_new": false
+    }
+  ],
+  "removed": [
+    {
+      "title": "localhost has automatic subdomains",
+      "link": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
+      "is_new": false
+    },
+    {
+      "title": "Landing below final reserve fuel, Boeing 737-800, Manchester, 3 October 2025",
+      "link": "https://www.gov.uk/aaib-reports/aaib-investigation-to-boeing-737-800-9h-qbd",
+      "is_new": true
+    },
+    {
+      "title": "We got a copy of a scammer's computer drive",
+      "link": "https://techxplore.com/news/2026-12-scammer-revealed.html",
       "is_new": true
     },
     {
@@ -120,11 +182,6 @@
     {
       "title": "How to squeeze a ballet into 64KiB",
       "link": "https://arnaud-carre.github.io/2026-12-30-64K-Silhouette/",
-      "is_new": true
-    },
-    {
-      "title": "Outperforming Rust's HashMap with 300 Lines of C",
-      "link": "https://fredric-cover.me/outperforming-rusts-hashmap-with-300-lines-of-c/",
       "is_new": true
     },
     {
@@ -145,118 +202,6 @@
     {
       "title": "Show HN: Big Dill – Pickleball in the browser",
       "link": "https://playbigdill.com/",
-      "is_new": true
-    },
-    {
-      "title": "River-1-Base: 2.66T-parameter open-weight model",
-      "link": "https://river.ai/river-1-base",
-      "is_new": false
-    }
-  ],
-  "removed": [
-    {
-      "title": "Public Domain Day 2027 in Literature",
-      "link": "https://standardebooks.org/blog/public-domain-day-2027",
-      "is_new": true
-    },
-    {
-      "title": "Functor, Applicative, Monad",
-      "link": "https://vitez.me/functor-applicative-monad",
-      "is_new": true
-    },
-    {
-      "title": "Statular (YC S23) Is Hiring a Founding Legal Engineer",
-      "link": "https://www.workatastartup.com/jobs/130666",
-      "is_new": true
-    },
-    {
-      "title": "The Last Shelf – A Project to Decentralize Anna's Archive",
-      "link": "https://thelastshelf.org/",
-      "is_new": false
-    },
-    {
-      "title": "Dow dumped record amount of likely cancer-causing toxin into Mississippi River",
-      "link": "https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/",
-      "is_new": false
-    },
-    {
-      "title": "Silicon Valley's obsession with AI looks a lot like religion (2024)",
-      "link": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/",
-      "is_new": true
-    },
-    {
-      "title": "Show HN: Big Wide – A social network built on RSS",
-      "link": "https://bigwide.net/",
-      "is_new": true
-    },
-    {
-      "title": "A toy phone sold on Amazon had a hidden program in it to check in and send texts",
-      "link": "https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home",
-      "is_new": false
-    },
-    {
-      "title": "DINO.mp4: A tiny vision model compiled to H.264",
-      "link": "https://github.com/dimentary/dino-mp4",
-      "is_new": true
-    },
-    {
-      "title": "Welp, my thesis problem is probably solved now",
-      "link": "https://juliptic.github.io/posts/2026/12/welp/",
-      "is_new": false
-    },
-    {
-      "title": "How not to release historic source code (2024)",
-      "link": "https://www.os2museum.com/wp/how-not-to-release-historic-source-code/",
-      "is_new": true
-    },
-    {
-      "title": "A list of disposable email domains",
-      "link": "https://github.com/disposable-email-domains/disposable-email-domains",
-      "is_new": true
-    },
-    {
-      "title": "FreeBSD Is Ready for 2038",
-      "link": "https://vivianvoss.net/blog/freebsd-2038",
-      "is_new": true
-    },
-    {
-      "title": "Blood on Z80: Porting a 2026 Systems Language to a 1976 Processor",
-      "link": "https://tinycomputers.io/posts/blood-on-z80-porting-a-systems-language-to-a-retroshield-emulator.html",
-      "is_new": true
-    },
-    {
-      "title": "Analysing 2048 on a 3×3 board",
-      "link": "https://www.chiark.greenend.org.uk/~sgtatham/quasiblog/small2048/",
-      "is_new": true
-    },
-    {
-      "title": "Alternative Firmware for Oasis Mini Sand Tables",
-      "link": "https://thrl.ing/",
-      "is_new": true
-    },
-    {
-      "title": "Another jaguar spotted in Arizona, raising hope for species in US",
-      "link": "https://apnews.com/article/jaguar-cat-arizona-mexico-habitat-wildlife-e240d2941b9e2d561b449fbe5e732c91",
-      "is_new": false
-    },
-    {
-      "title": "Crusader Kings III and AI Use",
-      "link": "https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809/",
-      "is_new": true
-    },
-    {
-      "title": "Show HN: Plan all 12 months on one screen like a wall calendar, no scrolling",
-      "link": "https://github.com/ianchitdas/Cadence",
-      "is_new": true
-    },
-    {
-      "title": "Lisp Interpreter in SQL (2025)",
-      "link": "https://explainextended.com/2025/12/31/happy-new-year-17/",
-      "is_new": true
-    },
-    {
-      "title": "Tell HN: You can't ever change your Anthropic email",
-      "link": "https://news.ycombinator.com/item?id=51145835",
       "is_new": true
     }
   ]
