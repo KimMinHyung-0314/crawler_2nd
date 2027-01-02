@@ -1,15 +1,35 @@
 {
-  "crawled_at": "2027-01-02 16:27",
-  "prev_crawled_at": "2027-01-02 09:26",
+  "crawled_at": "2027-01-03 00:01",
+  "prev_crawled_at": "2027-01-02 16:27",
   "items": [
     {
-      "title": "Stewart Brand has died",
-      "link": "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html",
+      "title": "CoMaps release 2026.12.27 – Indoor maps",
+      "link": "https://www.comaps.app/news/2026-12-27/Release-2026.12.27-release-notes/",
       "is_new": true
     },
     {
-      "title": "StarCraft Ghost Full Game Restored (Mostly)",
-      "link": "https://ghost.hack.build",
+      "title": "3D cutaway of the USS Enterprise (NCC-1701-D)",
+      "link": "https://42-decks.vercel.app/",
+      "is_new": true
+    },
+    {
+      "title": "Stewart Brand has died",
+      "link": "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html",
+      "is_new": false
+    },
+    {
+      "title": "I don't get the 'Weight-Space Programming' hype",
+      "link": "https://char.lt/blog/2027/01/on-weight-space-programming/",
+      "is_new": true
+    },
+    {
+      "title": "Blood language: More sweat and tears than proper benchmarking",
+      "link": "https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1",
+      "is_new": false
+    },
+    {
+      "title": "Maple Mono 8: open-source rounded monospace font with variable weight",
+      "link": "https://font.subf.dev/?v=8",
       "is_new": true
     },
     {
@@ -18,14 +38,44 @@
       "is_new": false
     },
     {
-      "title": "2026 in LLMs: The year of tools in a loop",
-      "link": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+      "title": "StarCraft Ghost Full Game Restored (Mostly)",
+      "link": "https://ghost.hack.build",
+      "is_new": false
+    },
+    {
+      "title": "Greece becomes first EU country to ban social media for children under 15",
+      "link": "https://knews.kathimerini.com.cy/en/news/greece-becomes-first-eu-country-to-ban-social-media-for-children-under-15",
+      "is_new": true
+    },
+    {
+      "title": "Fonts Can Do What?",
+      "link": "https://techiavellian.com/fonts-can-do-what",
       "is_new": true
     },
     {
       "title": "3D printing: How we print our own server parts",
       "link": "https://www.hetzner.com/blog/3-d-printing-how-we-print-our-own-server-parts/",
+      "is_new": false
+    },
+    {
+      "title": "Toronto Subway (Typeface)",
+      "link": "https://en.wikipedia.org/wiki/Toronto_Subway_(typeface)",
       "is_new": true
+    },
+    {
+      "title": "The Death of the Screen, for the Better",
+      "link": "https://vedtam.go.ro/blog/the-death-of-the-screen/",
+      "is_new": true
+    },
+    {
+      "title": "My 250-kilowatt home radar system",
+      "link": "https://beala.substack.com/p/my-250-kilowatt-home-radar-system",
+      "is_new": true
+    },
+    {
+      "title": "2026 in LLMs: The year of tools in a loop",
+      "link": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+      "is_new": false
     },
     {
       "title": "TRELLIS.3",
@@ -33,18 +83,33 @@
       "is_new": false
     },
     {
-      "title": "Blood language: More sweat and tears than proper benchmarking",
-      "link": "https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1",
+      "title": "Show HN: Japanese Bug Fights but it's just a signed distance field",
+      "link": "https://hellojomp.com/sdf/",
       "is_new": true
     },
     {
-      "title": "Fatal Runaway Reaction and Explosion at Givaudan Sense Colour [pdf]",
-      "link": "https://www.csb.gov/assets/1/20/givaudan_investigation_report_publication.pdf",
+      "title": "How many hours does it take to make a friend?",
+      "link": "https://journals.sagepub.com/doi/epub/10.1177/0265407518761225",
       "is_new": true
     },
     {
-      "title": "Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer",
-      "link": "https://ooopsie.dev/",
+      "title": "I built an open source brush that follows surfaces in a photo",
+      "link": "https://github.com/arunramana/photocraft",
+      "is_new": true
+    },
+    {
+      "title": "Grok TOU Claims Irrevocable Right to Use, Reproduce, and Redistribute Your Work",
+      "link": "https://spacexsi.com/legal/terms-of-service",
+      "is_new": true
+    },
+    {
+      "title": "CP/M 2.2 on Physical Hardware",
+      "link": "https://tinycomputers.io/posts/cpm-on-physical-retroshield-z80.html",
+      "is_new": true
+    },
+    {
+      "title": "What if the bottleneck is software demand, not supply?",
+      "link": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
       "is_new": false
     },
     {
@@ -53,8 +118,13 @@
       "is_new": false
     },
     {
-      "title": "What if the bottleneck is software demand, not supply?",
-      "link": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
+      "title": "Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer",
+      "link": "https://ooopsie.dev/",
+      "is_new": false
+    },
+    {
+      "title": "River-1-Base: 2.66T-parameter open-weight model",
+      "link": "https://river.ai/river-1-base",
       "is_new": false
     },
     {
@@ -65,7 +135,7 @@
     {
       "title": "Turn your Mermaid architecture into claymotion",
       "link": "https://suvirbhargav.github.io/claymaid/",
-      "is_new": true
+      "is_new": false
     },
     {
       "title": "Detecting speech without AI in just 18 KiB of C",
@@ -73,24 +143,31 @@
       "is_new": false
     },
     {
-      "title": "Ask HN: What career will you switch to when AI replaces developers?",
-      "link": "https://news.ycombinator.com/item?id=51146328",
-      "is_new": false
+      "title": "Ajax is a fine-tuned Qwen 3.5 9B from pewdiepie",
+      "link": "https://data.pewdiepie.com/",
+      "is_new": true
     },
     {
       "title": "Ask HN: What hidden gems did you ship in 2026?",
       "link": "https://news.ycombinator.com/item?id=51144935",
+      "is_new": false
+    }
+  ],
+  "removed": [
+    {
+      "title": "Fatal Runaway Reaction and Explosion at Givaudan Sense Colour [pdf]",
+      "link": "https://www.csb.gov/assets/1/20/givaudan_investigation_report_publication.pdf",
+      "is_new": true
+    },
+    {
+      "title": "Ask HN: What career will you switch to when AI replaces developers?",
+      "link": "https://news.ycombinator.com/item?id=51146328",
       "is_new": false
     },
     {
       "title": "174 new Polymarket accounts bet 18.6x normal before the Iran strike",
       "link": "https://www.petervijeh.com/projects/iran-strike",
       "is_new": true
-    },
-    {
-      "title": "River-1-Base: 2.66T-parameter open-weight model",
-      "link": "https://river.ai/river-1-base",
-      "is_new": false
     },
     {
       "title": "The frustrations of Show HN in the AI age",
@@ -151,58 +228,6 @@
       "title": "6K Monitors",
       "link": "https://etbe.coker.com.au/2027/01/01/6k-monitors/",
       "is_new": false
-    }
-  ],
-  "removed": [
-    {
-      "title": "localhost has automatic subdomains",
-      "link": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
-      "is_new": false
-    },
-    {
-      "title": "Landing below final reserve fuel, Boeing 737-800, Manchester, 3 October 2025",
-      "link": "https://www.gov.uk/aaib-reports/aaib-investigation-to-boeing-737-800-9h-qbd",
-      "is_new": true
-    },
-    {
-      "title": "We got a copy of a scammer's computer drive",
-      "link": "https://techxplore.com/news/2026-12-scammer-revealed.html",
-      "is_new": true
-    },
-    {
-      "title": "Italian Radio 1983: A technical discussion",
-      "link": "https://nihilarity.com/reconstructing-rock-time/",
-      "is_new": true
-    },
-    {
-      "title": "2026 Letter",
-      "link": "https://danwang.co/2026-letter/",
-      "is_new": true
-    },
-    {
-      "title": "How to squeeze a ballet into 64KiB",
-      "link": "https://arnaud-carre.github.io/2026-12-30-64K-Silhouette/",
-      "is_new": true
-    },
-    {
-      "title": "Chongqing on Cyberpunk 35mm",
-      "link": "https://shellzine.net/chongqing-on-cyberpunk-35mm/",
-      "is_new": false
-    },
-    {
-      "title": "Fil-C's Legacy Capability Models",
-      "link": "https://fil-c.org/legacy_capability_models",
-      "is_new": true
-    },
-    {
-      "title": "The Bell: A Muon Detecting Christmas Ornament",
-      "link": "https://github.com/idlehandsdev/the-bell",
-      "is_new": false
-    },
-    {
-      "title": "Show HN: Big Dill – Pickleball in the browser",
-      "link": "https://playbigdill.com/",
-      "is_new": true
     }
   ]
 }
